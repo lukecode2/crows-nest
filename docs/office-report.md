@@ -1,6 +1,6 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-11-28 04:42 UTC.
+Rebuilt automatically every feed run. Last run: 2026-11-28 18:53 UTC.
 
 ## Worth a look (34)
 
@@ -69,13 +69,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 91
+- Needs more experience: 90
 - Not an office/sales role: 31
 - Needs closing experience: 27
 - commission-only: 16
 - Far away, not remote: 9
-- junk-listing: 5
-- remote-abroad: 5
+- remote-abroad: 7
+- commission-insurance: 6
 - language: 3
 - abroad: 2
-- Duplicate: 1
