@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-11-29 03:42 UTC.
+Rebuilt automatically every feed run. Last run: 2026-11-29 19:12 UTC.
 
-## Worth a look (34)
+## Worth a look (36)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,8 +13,10 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Entry-Level Account Representative – Remote](https://career.io/job/remote-entry-level-account-representative-remote-tallahassee-spade-recruiting-97bc130ff18f1e5d9cbf57a9cc723419) | Spade Recruiting | — | — | On the site |
 | [Marketing Specialist](https://himalayas.app/companies/true-vet-solutions/jobs/marketing-specialist?utm_source=api) | True Vet Solutions | Remote — United States | $45,000–$55,000/annual | On the site |
 | [Digital Marketing Specialist - Remote Entry Level](https://www.writerremote.com/digital-marketing-specialist-remote-entry-level/) | Writer Remote | — | — | On the site |
+| [Content Coordinator - Entry Level, Full Time](https://www.writerremote.com/content-coordinator-entry-level-full-time-2/) | Writer Remote | — | — | On the site |
 | [Social Media Specialist](https://jobicy.com/jobs/164329-social-media-specialist) | Pacific Legal Foundation | Remote — USA | — | On the site |
 | [Administrative & Communications Coordinator](https://www.simplyhired.com/job/S_ScbavL0yTnwhqmi_Vgp4PZo1QxvX8NuWEAjYPEl3rwuwOlvr-KHg) | Waccamaw Community Foundation | Murrells Inlet, SC | $42,000 - $52,000 a year | On the site |
 | [Inside Sales Representative / Existing Customer Accounts](https://weworkremotely.com/remote-jobs/infinity-inside-sales-representative-existing-customer-accounts) | Infinity | Remote | — | On the site |
@@ -53,7 +55,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | GuidePoint Security | greenhouse | 15 |
 | Trace3 | greenhouse | 17 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 76 |
+| Axon | greenhouse | 75 |
 | SHI International | workday | 1 |
 | Connection (GovConnection) | vizi | 36 |
 | Iron Bow Technologies | greenhouse | 1 |
@@ -69,11 +71,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 90
-- Not an office/sales role: 29
+- Needs more experience: 89
+- Not an office/sales role: 31
 - Needs closing experience: 27
 - commission-only: 16
 - Far away, not remote: 9
-- remote-abroad: 7
+- remote-abroad: 6
+- junk-listing: 4
 - language: 3
+- commission-insurance: 2
 - abroad: 2
