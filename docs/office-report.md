@@ -1,13 +1,14 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-11-29 19:12 UTC.
+Rebuilt automatically every feed run. Last run: 2026-11-30 04:10 UTC.
 
-## Worth a look (36)
+## Worth a look (37)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
 | Job | Company | Location | Pay | Status |
 |---|---|---|---|---|
+| [Sales & Marketing Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-MA-Massachusetts-Remote-Employees/Sales---Marketing-Representative_R248388) | Arrow (immixGroup) | US-MA-Massachusetts (Remote Employees) | — | On the site |
 | [Government Account Representative](https://www.carahsoft.com/careers/sales-opportunity) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Marketing Coordinator](https://www.carahsoft.com/careers/marketing-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
@@ -15,8 +16,8 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Entry-Level Account Representative – Remote](https://career.io/job/remote-entry-level-account-representative-remote-tallahassee-spade-recruiting-97bc130ff18f1e5d9cbf57a9cc723419) | Spade Recruiting | — | — | On the site |
 | [Marketing Specialist](https://himalayas.app/companies/true-vet-solutions/jobs/marketing-specialist?utm_source=api) | True Vet Solutions | Remote — United States | $45,000–$55,000/annual | On the site |
-| [Digital Marketing Specialist - Remote Entry Level](https://www.writerremote.com/digital-marketing-specialist-remote-entry-level/) | Writer Remote | — | — | On the site |
 | [Content Coordinator - Entry Level, Full Time](https://www.writerremote.com/content-coordinator-entry-level-full-time-2/) | Writer Remote | — | — | On the site |
+| [Digital Marketing Specialist - Remote Entry Level](https://www.writerremote.com/digital-marketing-specialist-remote-entry-level/) | Writer Remote | — | — | On the site |
 | [Social Media Specialist](https://jobicy.com/jobs/164329-social-media-specialist) | Pacific Legal Foundation | Remote — USA | — | On the site |
 | [Administrative & Communications Coordinator](https://www.simplyhired.com/job/S_ScbavL0yTnwhqmi_Vgp4PZo1QxvX8NuWEAjYPEl3rwuwOlvr-KHg) | Waccamaw Community Foundation | Murrells Inlet, SC | $42,000 - $52,000 a year | On the site |
 | [Inside Sales Representative / Existing Customer Accounts](https://weworkremotely.com/remote-jobs/infinity-inside-sales-representative-existing-customer-accounts) | Infinity | Remote | — | On the site |
@@ -35,6 +36,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Part-Time Graphic Design & Social Media Specialist](https://himalayas.app/companies/vg-systems-llc-a-hubzone-company/jobs/part-time-graphic-design-social-media-specialist?utm_source=api) | VG Systems LLC, A HUBZone Company | Remote — United States | — | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
 | [Marketing and Sales Coordinator](https://www.simplyhired.com/job/TzYJoHKCqIo0IsMnix_Vh1BY_hEySIyCE0YUP2CBLwvRdbwqcOnCYA) | Healthcare Connect Personal Care Services | Myrtle Beach, SC | $100 - $500 a day | On the site |
+| [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Remote Entry-Level Sales - Flexible Hours & Base Pay](https://www.jobleads.com/us/job/remote-entry-level-sales-flexible-hours-base-pay--bosler--ea529ded57c63ce6c47b07a670cf0976d) | Vector Marketing | — | — | On the site |
 | [Account Representative](https://www.simplyhired.com/job/peQ7sTdRCLaKXxnQE4c6JcKikxFvr-Rh2wRIzaI4cpLnG90B2ZZKGg) | Coloplast | Remote — Coral Springs, FL | $49,360 - $60,904 a year | On the site |
 | [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
@@ -42,7 +44,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Client Sales Representative - (Entry Level and Fully Remote)](https://www.jobleads.com/us/job/client-sales-representative-entry-level-and-fully-remote--glendale--e491d1b736d2cdd176a0f48e38e01a4c9) | Summit Sky Consulting | — | $36,000–$54,000/year | On the site |
 | [Marketing Coordinator - Paid Media](https://weworkremotely.com/remote-jobs/zanda-health-marketing-coordinator-paid-media) | Zanda Health | Remote — United States of America, Victoria | — | On the site |
 | [Marketing Assistant](https://weworkremotely.com/remote-jobs/teamswell-marketing-assistant) | Teamswell | Remote | — | On the site |
-| [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [PubSec Field Inside Account Executive](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/US---Remote/PubSec-Field-Inside-Account-Executive_JR3558) | SHI International | US - Remote | — | On the site |
 
 ## Companies watched
@@ -51,13 +52,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 |---|---|---|
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
-| Arrow (immixGroup) | workday | 1 |
+| Arrow (immixGroup) | workday | 45 |
 | GuidePoint Security | greenhouse | 15 |
 | Trace3 | greenhouse | 17 |
 | OpenGov | ashby | 0 |
 | Axon | greenhouse | 75 |
 | SHI International | workday | 1 |
-| Connection (GovConnection) | vizi | 36 |
+| Connection (GovConnection) | vizi | 35 |
 | Iron Bow Technologies | greenhouse | 1 |
 
 ## Checked but not watchable
@@ -71,13 +72,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 89
-- Not an office/sales role: 31
+- Needs more experience: 96
+- Not an office/sales role: 30
 - Needs closing experience: 27
+- Far away, not remote: 22
 - commission-only: 16
-- Far away, not remote: 9
-- remote-abroad: 6
-- junk-listing: 4
-- language: 3
-- commission-insurance: 2
-- abroad: 2
+- abroad: 14
+- remote-abroad: 7
+- language: 6
+- generic-retail: 5
+- far-low-pay: 1
