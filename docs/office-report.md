@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-01 00:02 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-02 08:55 UTC.
 
-## Worth a look (38)
+## Worth a look (40)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,6 +13,8 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Digital Marketing Specialist](https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist) | Veta Virtual | Remote | — | On the site |
+| [Regional Marketing Associate / East or Central US / Remote](https://jobicy.com/jobs/158397-regional-marketing-associate-east-or-central-us-remote) | Grafana Labs | Remote — USA | — | On the site |
 | [Sales & Strategic Account Development Intern - GPSU/NE](https://boards.greenhouse.io/guidepointsecurity/jobs/6273899004?gh_jid=6273899004) | GuidePoint Security | Remote | $20/hr | On the site |
 | [Content Marketing Specialist](https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist) | TraceAir | Remote | — | On the site |
 | [Sales & Marketing Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-MA-Massachusetts-Remote-Employees/Sales---Marketing-Representative_R248388) | Arrow (immixGroup) | US-MA-Massachusetts (Remote Employees) | — | On the site |
@@ -55,9 +57,9 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 2 |
 | GuidePoint Security | greenhouse | 15 |
-| Trace3 | greenhouse | 17 |
+| Trace3 | greenhouse | 19 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 76 |
+| Axon | greenhouse | 78 |
 | SHI International | workday | 1 |
 | Connection (GovConnection) | vizi | 36 |
 | Iron Bow Technologies | greenhouse | 1 |
@@ -73,12 +75,11 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 89
-- Not an office/sales role: 30
+- Needs more experience: 99
+- Not an office/sales role: 29
 - Needs closing experience: 27
 - commission-only: 16
-- Far away, not remote: 9
+- Far away, not remote: 10
 - remote-abroad: 6
 - abroad: 3
 - language: 3
-- dead-link: 1
