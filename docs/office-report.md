@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-02 08:55 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-03 13:18 UTC.
 
-## Worth a look (40)
+## Worth a look (43)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,21 +13,25 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Remote Account Representative](https://weworkremotely.com/remote-jobs/bca-financial-services-remote-account-representative) | BCA Financial Services | Remote | $17 - $21/hour | On the site |
+| [Sales & Strategic Account Development Intern - GPSU/NE](https://boards.greenhouse.io/guidepointsecurity/jobs/6273899004?gh_jid=6273899004) | GuidePoint Security | Remote | $20/hr | On the site |
 | [Digital Marketing Specialist](https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist) | Veta Virtual | Remote | — | On the site |
 | [Regional Marketing Associate / East or Central US / Remote](https://jobicy.com/jobs/158397-regional-marketing-associate-east-or-central-us-remote) | Grafana Labs | Remote — USA | — | On the site |
-| [Sales & Strategic Account Development Intern - GPSU/NE](https://boards.greenhouse.io/guidepointsecurity/jobs/6273899004?gh_jid=6273899004) | GuidePoint Security | Remote | $20/hr | On the site |
 | [Content Marketing Specialist](https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist) | TraceAir | Remote | — | On the site |
 | [Sales & Marketing Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-MA-Massachusetts-Remote-Employees/Sales---Marketing-Representative_R248388) | Arrow (immixGroup) | US-MA-Massachusetts (Remote Employees) | — | On the site |
+| [Junior Marketing Coordinator - Full Time](https://www.writerremote.com/junior-marketing-coordinator-full-time-2/) | Writer Remote | — | — | On the site |
+| [Content Writer & Product Marketing Coordinator - Remote Entry Level](https://www.writerremote.com/content-writer-product-marketing-coordinator-remote-entry-level/) | Writer Remote | — | — | On the site |
+| [Content Writer & Marketing Coordinator - Full Time, Entry Level](https://virtual.up.railway.app/content-writer-marketing-coordinator-full-time-entry-level/) | Virtual Railway | — | — | On the site |
 | [Entry-Level Account Representative – Remote](https://career.io/job/remote-entry-level-account-representative-remote-tallahassee-spade-recruiting-97bc130ff18f1e5d9cbf57a9cc723419) | Spade Recruiting | — | — | On the site |
 | [Marketing Specialist](https://himalayas.app/companies/true-vet-solutions/jobs/marketing-specialist?utm_source=api) | True Vet Solutions | Remote — United States | $45,000–$55,000/annual | On the site |
 | [Content Coordinator - Entry Level, Full Time](https://www.writerremote.com/content-coordinator-entry-level-full-time-2/) | Writer Remote | — | — | On the site |
 | [Digital Marketing Specialist - Remote Entry Level](https://www.writerremote.com/digital-marketing-specialist-remote-entry-level/) | Writer Remote | — | — | On the site |
+| [Remote Marketing Assistant](https://www.talent.com/view?id=647989860381562469) | Burn Boot Camp | — | — | On the site |
 | [Social Media Specialist](https://jobicy.com/jobs/164329-social-media-specialist) | Pacific Legal Foundation | Remote — USA | — | On the site |
 | [Administrative & Communications Coordinator](https://www.simplyhired.com/job/S_ScbavL0yTnwhqmi_Vgp4PZo1QxvX8NuWEAjYPEl3rwuwOlvr-KHg) | Waccamaw Community Foundation | Murrells Inlet, SC | $42,000 - $52,000 a year | On the site |
 | [Inside Sales Representative / Existing Customer Accounts](https://weworkremotely.com/remote-jobs/infinity-inside-sales-representative-existing-customer-accounts) | Infinity | Remote | — | On the site |
 | [Field Marketing Coordinator, Upmarket](https://weworkremotely.com/remote-jobs/brex-field-marketing-coordinator-upmarket) | Brex | Remote | — | On the site |
 | [Technology Sales Representative (Entry Level) – SMB IT Solutions](https://vizi.vizirecruiter.com/CONNECTION-3063/389764/index.html) | Connection (GovConnection) | Remote, NC | — | On the site |
-| [Content Writer & Marketing Coordinator - Full Time, Entry Level](https://virtual.up.railway.app/content-writer-marketing-coordinator-full-time-entry-level/) | Virtual Railway | — | — | On the site |
 | [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163762-performance-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163743-growth-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Sales Assistant / Model Home Attendant](https://www.adzuna.com/details/5974768285?utm_medium=api&utm_source=ea9765bf) | Taleo Social Sourcing | Myrtle Beach, Horry County | — | On the site |
@@ -35,7 +39,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Remote Inbound Sales Representative - $16.00 Hourly + Commission](https://www.simplyhired.com/job/Ez0_0GhLRsKD8rWvzPAazgcnRjN2vefdcaP1b5FD8n9Rs5YPX9ot7w) | Extra Space Management, Inc | Remote — Myrtle Beach, SC | $16 an hour | On the site |
 | [Remote Account Representative (Full Training)](https://www.simplyhired.com/job/RJ-LkXpWEAHK4zfrNqeY9Wt_6da0odppdM-dQKLo0vY1sociU7-w3g) | Saivance | Remote | $67,000 - $87,000 a year | On the site |
-| [Business Development Representative (Mid-Atlantic)](https://boards.greenhouse.io/guidepointsecurity/jobs/6265329004?gh_jid=6265329004) | GuidePoint Security | Remote | — | On the site |
 | [Marketing Coordinator - Behavioral Health - Per Diem (As Needed)](https://www.simplyhired.com/job/EBdMPjbqJnTV9xBPPZdB5dKIm0KK-T6_ornlZvaAJe80XYme1hEvXg) | Lighthouse Behavioral Health Hospital | Conway, SC | — | On the site |
 | [Part-Time Graphic Design & Social Media Specialist](https://himalayas.app/companies/vg-systems-llc-a-hubzone-company/jobs/part-time-graphic-design-social-media-specialist?utm_source=api) | VG Systems LLC, A HUBZone Company | Remote — United States | — | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
@@ -56,12 +59,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 2 |
-| GuidePoint Security | greenhouse | 15 |
-| Trace3 | greenhouse | 19 |
+| GuidePoint Security | greenhouse | 14 |
+| Trace3 | greenhouse | 18 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 78 |
+| Axon | greenhouse | 87 |
 | SHI International | workday | 1 |
-| Connection (GovConnection) | vizi | 36 |
+| Connection (GovConnection) | vizi | 38 |
 | Iron Bow Technologies | greenhouse | 1 |
 
 ## Checked but not watchable
@@ -75,11 +78,14 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 99
-- Not an office/sales role: 29
-- Needs closing experience: 27
-- commission-only: 16
-- Far away, not remote: 10
+- Needs more experience: 100
+- Not an office/sales role: 31
+- Needs closing experience: 31
+- commission-only: 17
+- Far away, not remote: 9
 - remote-abroad: 6
+- junk-listing: 4
 - abroad: 3
-- language: 3
+- language: 1
+- commission-insurance: 1
+- dead-link: 1
