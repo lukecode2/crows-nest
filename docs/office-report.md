@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-05 04:15 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-05 19:13 UTC.
 
-## Worth a look (43)
+## Worth a look (44)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -14,6 +14,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://himalayas.app/companies/oneveracity/jobs/proposal-coordinator?utm_source=api) | OneVeracity | Remote — United States | — | On the site |
+| [Marketing Associate](https://jobicy.com/jobs/149941-marketing-associate) | Canonical | Remote — USA, APAC, EMEA, LATAM, Canada | — | On the site |
 | [Remote Account Representative](https://weworkremotely.com/remote-jobs/bca-financial-services-remote-account-representative) | BCA Financial Services | Remote | $17 - $21/hour | On the site |
 | [Digital Marketing Specialist](https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Veta Virtual | Remote | — | On the site |
 | [Regional Marketing Associate / East or Central US / Remote](https://jobicy.com/jobs/158397-regional-marketing-associate-east-or-central-us-remote) | Grafana Labs | Remote — USA | — | On the site |
@@ -63,7 +64,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Trace3 | greenhouse | 19 |
 | OpenGov | ashby | 0 |
 | Axon | greenhouse | 84 |
-| SHI International | workday | 1 |
+| SHI International | workday | 82 |
 | Connection (GovConnection) | vizi | 37 |
 | Iron Bow Technologies | greenhouse | 2 |
 
@@ -78,11 +79,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 101
-- Not an office/sales role: 31
-- Needs closing experience: 30
+- Needs more experience: 129
+- Needs closing experience: 65
+- Not an office/sales role: 36
+- Far away, not remote: 18
 - commission-only: 16
-- Far away, not remote: 8
-- remote-abroad: 5
-- abroad: 3
+- remote-abroad: 6
+- abroad: 4
+- Duplicate: 2
 - language: 1
+- commission-insurance: 1
