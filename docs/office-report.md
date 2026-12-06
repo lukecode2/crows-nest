@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-06 03:54 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-06 19:15 UTC.
 
-## Worth a look (47)
+## Worth a look (45)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,9 +13,9 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Field Marketing Coordinator](https://jobicy.com/jobs/154537-field-marketing-coordinator) | NetBox Labs | Remote — USA | — | On the site |
 | [Marketing Specialist - Fully Remote / Upto $160/hr](https://himalayas.app/companies/mercor/jobs/marketing-specialist-fully-remote-upto-160-hr?utm_source=api) | Mercor | Remote — United States, Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgi… | $80–$160/hourly | On the site |
 | [Channel Marketing Specialist, Pro Marketing & Events](https://himalayas.app/companies/westlake-royal-building-products/jobs/channel-marketing-specialist-pro-marketing-events?utm_source=api) | Westlake Royal Building Products | Remote — United States | — | On the site |
-| [Inside Sales Representative](https://www.adzuna.com/land/ad/5991866175?se=UvxZwijx8RGd66TepZIIPg&utm_medium=api&utm_source=ea9765bf&v=400742B1E0922C1B7A8C2C46EE54B428EDF4D610) | Hydrosmart Water Solutions Inc | Myrtle Beach, Horry County | — | On the site |
 | [Proposal Coordinator](https://himalayas.app/companies/oneveracity/jobs/proposal-coordinator?utm_source=api) | OneVeracity | Remote — United States | — | On the site |
 | [Marketing Associate](https://jobicy.com/jobs/149941-marketing-associate) | Canonical | Remote — USA, APAC, EMEA, LATAM, Canada | — | On the site |
 | [Remote Account Representative](https://weworkremotely.com/remote-jobs/bca-financial-services-remote-account-representative) | BCA Financial Services | Remote | $17 - $21/hour | On the site |
@@ -43,13 +43,11 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Remote Inbound Sales Representative - $16.00 Hourly + Commission](https://www.simplyhired.com/job/Ez0_0GhLRsKD8rWvzPAazgcnRjN2vefdcaP1b5FD8n9Rs5YPX9ot7w) | Extra Space Management, Inc | Remote — Myrtle Beach, SC | $16 an hour | On the site |
 | [Remote Account Representative (Full Training)](https://www.simplyhired.com/job/RJ-LkXpWEAHK4zfrNqeY9Wt_6da0odppdM-dQKLo0vY1sociU7-w3g) | Saivance | Remote | $67,000 - $87,000 a year | On the site |
-| [Marketing Coordinator - Behavioral Health - Per Diem (As Needed)](https://www.simplyhired.com/job/EBdMPjbqJnTV9xBPPZdB5dKIm0KK-T6_ornlZvaAJe80XYme1hEvXg) | Lighthouse Behavioral Health Hospital | Conway, SC | — | On the site |
 | [Part-Time Graphic Design & Social Media Specialist](https://himalayas.app/companies/vg-systems-llc-a-hubzone-company/jobs/part-time-graphic-design-social-media-specialist?utm_source=api) | VG Systems LLC, A HUBZone Company | Remote — United States | — | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
 | [Marketing and Sales Coordinator](https://www.simplyhired.com/job/TzYJoHKCqIo0IsMnix_Vh1BY_hEySIyCE0YUP2CBLwvRdbwqcOnCYA) | Healthcare Connect Personal Care Services | Myrtle Beach, SC | $100 - $500 a day | On the site |
 | [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Account Representative](https://www.simplyhired.com/job/peQ7sTdRCLaKXxnQE4c6JcKikxFvr-Rh2wRIzaI4cpLnG90B2ZZKGg) | Coloplast | Remote — Coral Springs, FL | $49,360 - $60,904 a year | On the site |
-| [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [Inside Sales Representative](https://jobicy.com/jobs/152775-inside-sales-representative-2) | Beyond Finance | Remote — USA | — | On the site |
 | [Client Sales Representative - (Entry Level and Fully Remote)](https://www.jobleads.com/us/job/client-sales-representative-entry-level-and-fully-remote--glendale--e491d1b736d2cdd176a0f48e38e01a4c9) | Summit Sky Consulting | — | $36,000–$54,000/year | On the site |
 | [Marketing Coordinator - Paid Media](https://weworkremotely.com/remote-jobs/zanda-health-marketing-coordinator-paid-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Zanda Health | Remote — United States of America, Victoria | — | On the site |
@@ -89,5 +87,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 - commission-only: 16
 - remote-abroad: 6
 - abroad: 4
-- Duplicate: 2
+- Duplicate: 3
+- dead-link: 3
 - language: 1
