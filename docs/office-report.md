@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-05 19:13 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-06 03:54 UTC.
 
-## Worth a look (44)
+## Worth a look (47)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,6 +13,9 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Marketing Specialist - Fully Remote / Upto $160/hr](https://himalayas.app/companies/mercor/jobs/marketing-specialist-fully-remote-upto-160-hr?utm_source=api) | Mercor | Remote — United States, Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgi… | $80–$160/hourly | On the site |
+| [Channel Marketing Specialist, Pro Marketing & Events](https://himalayas.app/companies/westlake-royal-building-products/jobs/channel-marketing-specialist-pro-marketing-events?utm_source=api) | Westlake Royal Building Products | Remote — United States | — | On the site |
+| [Inside Sales Representative](https://www.adzuna.com/land/ad/5991866175?se=UvxZwijx8RGd66TepZIIPg&utm_medium=api&utm_source=ea9765bf&v=400742B1E0922C1B7A8C2C46EE54B428EDF4D610) | Hydrosmart Water Solutions Inc | Myrtle Beach, Horry County | — | On the site |
 | [Proposal Coordinator](https://himalayas.app/companies/oneveracity/jobs/proposal-coordinator?utm_source=api) | OneVeracity | Remote — United States | — | On the site |
 | [Marketing Associate](https://jobicy.com/jobs/149941-marketing-associate) | Canonical | Remote — USA, APAC, EMEA, LATAM, Canada | — | On the site |
 | [Remote Account Representative](https://weworkremotely.com/remote-jobs/bca-financial-services-remote-account-representative) | BCA Financial Services | Remote | $17 - $21/hour | On the site |
@@ -88,4 +91,3 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 - abroad: 4
 - Duplicate: 2
 - language: 1
-- commission-insurance: 1
