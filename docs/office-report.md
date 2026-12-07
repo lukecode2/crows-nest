@@ -1,13 +1,16 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-06 19:15 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-07 04:13 UTC.
 
-## Worth a look (45)
+## Worth a look (49)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
 | Job | Company | Location | Pay | Status |
 |---|---|---|---|---|
+| [Social Media Specialist - Remote, No Experience Required](https://www.writerremote.com/social-media-specialist-remote-no-experience-required/) | Writer Remote | — | — | On the site |
+| [Social Media & Marketing Assistant - Entry Level, Remote](https://www.writerremote.com/social-media-marketing-assistant-entry-level-remote/) | Writer Remote | — | — | On the site |
+| [Entry Level Social Media Coordinator](https://www.wfhchatter.com/entry-level-social-media-coordinator/) | WFH Chatter | — | $35 an hour | On the site |
 | [Government Account Representative](https://www.carahsoft.com/careers/sales-opportunity) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Marketing Coordinator](https://www.carahsoft.com/careers/marketing-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
@@ -48,6 +51,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Marketing and Sales Coordinator](https://www.simplyhired.com/job/TzYJoHKCqIo0IsMnix_Vh1BY_hEySIyCE0YUP2CBLwvRdbwqcOnCYA) | Healthcare Connect Personal Care Services | Myrtle Beach, SC | $100 - $500 a day | On the site |
 | [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Account Representative](https://www.simplyhired.com/job/peQ7sTdRCLaKXxnQE4c6JcKikxFvr-Rh2wRIzaI4cpLnG90B2ZZKGg) | Coloplast | Remote — Coral Springs, FL | $49,360 - $60,904 a year | On the site |
+| [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [Inside Sales Representative](https://jobicy.com/jobs/152775-inside-sales-representative-2) | Beyond Finance | Remote — USA | — | On the site |
 | [Client Sales Representative - (Entry Level and Fully Remote)](https://www.jobleads.com/us/job/client-sales-representative-entry-level-and-fully-remote--glendale--e491d1b736d2cdd176a0f48e38e01a4c9) | Summit Sky Consulting | — | $36,000–$54,000/year | On the site |
 | [Marketing Coordinator - Paid Media](https://weworkremotely.com/remote-jobs/zanda-health-marketing-coordinator-paid-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Zanda Health | Remote — United States of America, Victoria | — | On the site |
@@ -83,10 +87,10 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 - Needs more experience: 129
 - Needs closing experience: 65
 - Not an office/sales role: 36
-- Far away, not remote: 18
+- Far away, not remote: 20
 - commission-only: 16
 - remote-abroad: 6
+- junk-listing: 5
 - abroad: 4
 - Duplicate: 3
-- dead-link: 3
 - language: 1
