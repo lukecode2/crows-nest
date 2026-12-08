@@ -1,21 +1,23 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-07 04:13 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-08 00:28 UTC.
 
-## Worth a look (49)
+## Worth a look (50)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
 | Job | Company | Location | Pay | Status |
 |---|---|---|---|---|
-| [Social Media Specialist - Remote, No Experience Required](https://www.writerremote.com/social-media-specialist-remote-no-experience-required/) | Writer Remote | — | — | On the site |
-| [Social Media & Marketing Assistant - Entry Level, Remote](https://www.writerremote.com/social-media-marketing-assistant-entry-level-remote/) | Writer Remote | — | — | On the site |
-| [Entry Level Social Media Coordinator](https://www.wfhchatter.com/entry-level-social-media-coordinator/) | WFH Chatter | — | $35 an hour | On the site |
 | [Government Account Representative](https://www.carahsoft.com/careers/sales-opportunity) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Marketing Coordinator](https://www.carahsoft.com/careers/marketing-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Inside Sales Representative (Remote)](https://weworkremotely.com/remote-jobs/sanisure-inside-sales-representative-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | SaniSure | Remote | — | On the site |
+| [Regional Marketing Associate / East or Central US / Remote](https://weworkremotely.com/remote-jobs/grafana-labs-regional-marketing-associate-east-or-central-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Grafana Labs | Remote | — | On the site |
+| [Entry Level Social Media Coordinator](https://www.wfhchatter.com/entry-level-social-media-coordinator/) | WFH Chatter | — | $35 an hour | On the site |
+| [Social Media Specialist - Remote, No Experience Required](https://www.writerremote.com/social-media-specialist-remote-no-experience-required/) | Writer Remote | — | — | On the site |
+| [Social Media & Marketing Assistant - Entry Level, Remote](https://www.writerremote.com/social-media-marketing-assistant-entry-level-remote/) | Writer Remote | — | — | On the site |
 | [Field Marketing Coordinator](https://jobicy.com/jobs/154537-field-marketing-coordinator) | NetBox Labs | Remote — USA | — | On the site |
 | [Marketing Specialist - Fully Remote / Upto $160/hr](https://himalayas.app/companies/mercor/jobs/marketing-specialist-fully-remote-upto-160-hr?utm_source=api) | Mercor | Remote — United States, Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgi… | $80–$160/hourly | On the site |
 | [Channel Marketing Specialist, Pro Marketing & Events](https://himalayas.app/companies/westlake-royal-building-products/jobs/channel-marketing-specialist-pro-marketing-events?utm_source=api) | Westlake Royal Building Products | Remote — United States | — | On the site |
@@ -23,7 +25,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Marketing Associate](https://jobicy.com/jobs/149941-marketing-associate) | Canonical | Remote — USA, APAC, EMEA, LATAM, Canada | — | On the site |
 | [Remote Account Representative](https://weworkremotely.com/remote-jobs/bca-financial-services-remote-account-representative) | BCA Financial Services | Remote | $17 - $21/hour | On the site |
 | [Digital Marketing Specialist](https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Veta Virtual | Remote | — | On the site |
-| [Regional Marketing Associate / East or Central US / Remote](https://jobicy.com/jobs/158397-regional-marketing-associate-east-or-central-us-remote) | Grafana Labs | Remote — USA | — | On the site |
 | [Content Marketing Specialist](https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | TraceAir | Remote | — | On the site |
 | [Sales & Marketing Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-MA-Massachusetts-Remote-Employees/Sales---Marketing-Representative_R248388) | Arrow (immixGroup) | US-MA-Massachusetts (Remote Employees) | — | On the site |
 | [Junior Marketing Coordinator - Full Time](https://www.writerremote.com/junior-marketing-coordinator-full-time-2/) | Writer Remote | — | — | On the site |
@@ -65,13 +66,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 2 |
-| GuidePoint Security | greenhouse | 12 |
-| Trace3 | greenhouse | 19 |
+| GuidePoint Security | greenhouse | 11 |
+| Trace3 | greenhouse | 18 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 84 |
-| SHI International | workday | 82 |
-| Connection (GovConnection) | vizi | 37 |
-| Iron Bow Technologies | greenhouse | 2 |
+| Axon | greenhouse | 81 |
+| SHI International | workday | 84 |
+| Connection (GovConnection) | vizi | 36 |
+| Iron Bow Technologies | greenhouse | 1 |
 
 ## Checked but not watchable
 
@@ -84,13 +85,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 129
-- Needs closing experience: 65
-- Not an office/sales role: 36
-- Far away, not remote: 20
+- Needs more experience: 125
+- Needs closing experience: 66
+- Not an office/sales role: 33
+- Far away, not remote: 18
 - commission-only: 16
 - remote-abroad: 6
-- junk-listing: 5
 - abroad: 4
-- Duplicate: 3
+- Duplicate: 2
 - language: 1
