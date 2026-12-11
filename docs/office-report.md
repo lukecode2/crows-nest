@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-10 01:27 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-11 04:21 UTC.
 
-## Worth a look (48)
+## Worth a look (50)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,13 +13,14 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Lifecycle Marketing Specialist](https://jobicy.com/jobs/168380-lifecycle-marketing-specialist) | Osano | Remote — USA | — | On the site |
 | [Inside Account Executive](https://jobicy.com/jobs/168220-inside-account-executive) | livingHR | Remote — USA | — | On the site |
+| [Social Media and Marketing Coordinator](https://intradecoapparel.applytojob.com/apply/PoUiKy79AH/Social-Media-And-Marketing-Coordinator) | Intradeco Apparel | — | — | On the site |
 | [Inside Sales Representative (Remote)](https://weworkremotely.com/remote-jobs/sanisure-inside-sales-representative-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | SaniSure | Remote | — | On the site |
 | [Regional Marketing Associate / East or Central US / Remote](https://weworkremotely.com/remote-jobs/grafana-labs-regional-marketing-associate-east-or-central-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Grafana Labs | Remote | — | On the site |
 | [Entry Level Social Media Coordinator](https://www.wfhchatter.com/entry-level-social-media-coordinator/) | WFH Chatter | — | $35 an hour | On the site |
 | [Social Media Specialist - Remote, No Experience Required](https://www.writerremote.com/social-media-specialist-remote-no-experience-required/) | Writer Remote | — | — | On the site |
 | [Social Media & Marketing Assistant - Entry Level, Remote](https://www.writerremote.com/social-media-marketing-assistant-entry-level-remote/) | Writer Remote | — | — | On the site |
-| [Field Marketing Coordinator](https://jobicy.com/jobs/154537-field-marketing-coordinator) | NetBox Labs | Remote — USA | — | On the site |
 | [Marketing Specialist - Fully Remote / Upto $160/hr](https://himalayas.app/companies/mercor/jobs/marketing-specialist-fully-remote-upto-160-hr?utm_source=api) | Mercor | Remote — United States, Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgi… | $80–$160/hourly | On the site |
 | [Channel Marketing Specialist, Pro Marketing & Events](https://himalayas.app/companies/westlake-royal-building-products/jobs/channel-marketing-specialist-pro-marketing-events?utm_source=api) | Westlake Royal Building Products | Remote — United States | — | On the site |
 | [Proposal Coordinator](https://himalayas.app/companies/oneveracity/jobs/proposal-coordinator?utm_source=api) | OneVeracity | Remote — United States | — | On the site |
@@ -51,6 +52,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
 | [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Account Representative](https://www.simplyhired.com/job/peQ7sTdRCLaKXxnQE4c6JcKikxFvr-Rh2wRIzaI4cpLnG90B2ZZKGg) | Coloplast | Remote — Coral Springs, FL | $49,360 - $60,904 a year | On the site |
+| [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [Inside Sales Representative](https://jobicy.com/jobs/152775-inside-sales-representative-2) | Beyond Finance | Remote — USA | — | On the site |
 | [Client Sales Representative - (Entry Level and Fully Remote)](https://www.jobleads.com/us/job/client-sales-representative-entry-level-and-fully-remote--glendale--e491d1b736d2cdd176a0f48e38e01a4c9) | Summit Sky Consulting | — | $36,000–$54,000/year | On the site |
 | [Marketing Coordinator - Paid Media](https://weworkremotely.com/remote-jobs/zanda-health-marketing-coordinator-paid-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Zanda Health | Remote — United States of America, Victoria | — | On the site |
@@ -64,13 +66,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 2 |
-| GuidePoint Security | greenhouse | 13 |
+| GuidePoint Security | greenhouse | 15 |
 | Trace3 | greenhouse | 19 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 75 |
-| SHI International | workday | 82 |
+| Axon | greenhouse | 72 |
+| SHI International | workday | 80 |
 | Connection (GovConnection) | vizi | 36 |
-| Iron Bow Technologies | greenhouse | 1 |
+| Iron Bow Technologies | greenhouse | 2 |
 
 ## Checked but not watchable
 
@@ -83,13 +85,14 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 117
-- Needs closing experience: 67
-- Not an office/sales role: 34
-- Far away, not remote: 18
+- Needs more experience: 122
+- Needs closing experience: 65
+- Not an office/sales role: 36
+- Far away, not remote: 17
+- commission-only: 17
 - remote-abroad: 5
 - abroad: 3
-- dead-link: 3
 - Duplicate: 2
-- commission-only: 2
+- commission-insurance: 2
 - language: 1
+- dead-link: 1
