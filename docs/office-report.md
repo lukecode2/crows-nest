@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-12 04:08 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-13 02:48 UTC.
 
-## Worth a look (51)
+## Worth a look (52)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,6 +13,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Marketing Specialist - Amazon US](https://jobicy.com/jobs/168647-marketing-specialist-amazon-us) | SharkNinja | Remote — USA | — | On the site |
 | [Proposal Coordinator (Remote Opportunity)](https://weworkremotely.com/remote-jobs/mind-computing-proposal-coordinator-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mind Computing | Remote | — | On the site |
 | [Inside Sales Representative](https://jobicy.com/jobs/152775-inside-sales-representative-2) | Beyond Finance | Remote — USA | — | On the site |
 | [Lifecycle Marketing Specialist](https://jobicy.com/jobs/168380-lifecycle-marketing-specialist) | Osano | Remote — USA | — | On the site |
@@ -86,12 +87,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 118
+- Needs more experience: 116
 - Needs closing experience: 63
 - Not an office/sales role: 33
 - Far away, not remote: 17
 - commission-only: 16
 - remote-abroad: 5
 - abroad: 3
-- language: 1
+- commission-insurance: 1
 - Duplicate: 1
+- language: 1
