@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-16 05:00 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-16 20:15 UTC.
 
-## Worth a look (54)
+## Worth a look (53)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -58,7 +58,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Remote Account Representative (Full Training)](https://www.simplyhired.com/job/RJ-LkXpWEAHK4zfrNqeY9Wt_6da0odppdM-dQKLo0vY1sociU7-w3g) | Saivance | Remote | $67,000 - $87,000 a year | On the site |
 | [Part-Time Graphic Design & Social Media Specialist](https://himalayas.app/companies/vg-systems-llc-a-hubzone-company/jobs/part-time-graphic-design-social-media-specialist?utm_source=api) | VG Systems LLC, A HUBZone Company | Remote — United States | — | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
-| [Account Representative](https://www.simplyhired.com/job/peQ7sTdRCLaKXxnQE4c6JcKikxFvr-Rh2wRIzaI4cpLnG90B2ZZKGg) | Coloplast | Remote — Coral Springs, FL | $49,360 - $60,904 a year | On the site |
 | [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [Marketing Coordinator - Paid Media](https://weworkremotely.com/remote-jobs/zanda-health-marketing-coordinator-paid-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Zanda Health | Remote — United States of America, Victoria | — | On the site |
 | [PubSec Field Inside Account Executive](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/US---Remote/PubSec-Field-Inside-Account-Executive_JR3558) | SHI International | US - Remote | — | On the site |
@@ -73,10 +72,10 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | GuidePoint Security | greenhouse | 14 |
 | Trace3 | greenhouse | 22 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 70 |
+| Axon | greenhouse | 71 |
 | SHI International | workday | 73 |
 | Connection (GovConnection) | vizi | 37 |
-| Iron Bow Technologies | greenhouse | 2 |
+| Iron Bow Technologies | greenhouse | 3 |
 
 ## Checked but not watchable
 
@@ -89,13 +88,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 113
+- Needs more experience: 111
 - Needs closing experience: 60
-- Not an office/sales role: 38
+- Not an office/sales role: 40
 - Far away, not remote: 20
 - commission-only: 16
+- abroad: 4
 - remote-abroad: 4
-- abroad: 3
 - commission-insurance: 1
 - language: 1
 - Expired: 1
