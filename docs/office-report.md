@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-16 20:15 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-17 03:13 UTC.
 
-## Worth a look (53)
+## Worth a look (54)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,6 +13,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Events Marketing Specialist](https://weworkremotely.com/remote-jobs/h1-events-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | H1 | Remote | — | On the site |
 | [Social Media Coordinator](https://weworkremotely.com/remote-jobs/comfrt-social-media-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Comfrt | Remote | $22/Hour | On the site |
 | [Sales Support Representative SLED](https://vizi.vizirecruiter.com/CONNECTION-3063/419560/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Inside Sales Representative](https://www.simplyhired.com/job/Uu7PdPzKuOM64NABPP1ASe2A_MX4CAQvoD5ZoWnWJCAV84jrrdXx8w) | Viatris | Remote | $48,000 - $72,000 a year | On the site |
@@ -72,9 +73,9 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | GuidePoint Security | greenhouse | 14 |
 | Trace3 | greenhouse | 22 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 71 |
+| Axon | greenhouse | 72 |
 | SHI International | workday | 73 |
-| Connection (GovConnection) | vizi | 37 |
+| Connection (GovConnection) | vizi | 36 |
 | Iron Bow Technologies | greenhouse | 3 |
 
 ## Checked but not watchable
@@ -88,13 +89,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 111
-- Needs closing experience: 60
-- Not an office/sales role: 40
+- Needs more experience: 109
+- Needs closing experience: 62
+- Not an office/sales role: 36
 - Far away, not remote: 20
 - commission-only: 16
 - abroad: 4
 - remote-abroad: 4
-- commission-insurance: 1
 - language: 1
-- Expired: 1
+- commission-insurance: 1
