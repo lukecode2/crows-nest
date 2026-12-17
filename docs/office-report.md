@@ -1,6 +1,6 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-17 03:13 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-17 17:11 UTC.
 
 ## Worth a look (54)
 
@@ -73,10 +73,10 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | GuidePoint Security | greenhouse | 14 |
 | Trace3 | greenhouse | 22 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 72 |
-| SHI International | workday | 73 |
-| Connection (GovConnection) | vizi | 36 |
-| Iron Bow Technologies | greenhouse | 3 |
+| Axon | greenhouse | 70 |
+| SHI International | workday | 72 |
+| Connection (GovConnection) | vizi | 38 |
+| Iron Bow Technologies | greenhouse | 4 |
 
 ## Checked but not watchable
 
@@ -89,12 +89,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 109
-- Needs closing experience: 62
-- Not an office/sales role: 36
+- Needs more experience: 110
+- Needs closing experience: 61
+- Not an office/sales role: 39
 - Far away, not remote: 20
 - commission-only: 16
 - abroad: 4
 - remote-abroad: 4
-- language: 1
+- language: 2
 - commission-insurance: 1
