@@ -1,6 +1,6 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-18 16:45 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-18 21:07 UTC.
 
 ## Worth a look (52)
 
@@ -13,6 +13,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Marketing Coordinator](https://weworkremotely.com/remote-jobs/tithely-marketing-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Tithely | Remote | — | On the site |
 | [Events Marketing Specialist](https://weworkremotely.com/remote-jobs/h1-events-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | H1 | Remote | — | On the site |
 | [Social Media Coordinator](https://weworkremotely.com/remote-jobs/comfrt-social-media-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Comfrt | Remote | $22/Hour | On the site |
 | [Sales Support Representative SLED](https://vizi.vizirecruiter.com/CONNECTION-3063/419560/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
@@ -54,7 +55,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163762-performance-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163743-growth-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Inside Sales Representative - Enterprise](https://jobicy.com/jobs/156258-inside-sales-representative-enterprise) | MaintainX | Remote — USA | — | On the site |
-| [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Remote Inbound Sales Representative - $16.00 Hourly + Commission](https://www.simplyhired.com/job/Ez0_0GhLRsKD8rWvzPAazgcnRjN2vefdcaP1b5FD8n9Rs5YPX9ot7w) | Extra Space Management, Inc | Remote — Myrtle Beach, SC | $16 an hour | On the site |
 | [Remote Account Representative (Full Training)](https://www.simplyhired.com/job/RJ-LkXpWEAHK4zfrNqeY9Wt_6da0odppdM-dQKLo0vY1sociU7-w3g) | Saivance | Remote | $67,000 - $87,000 a year | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
@@ -68,7 +68,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 1 |
-| GuidePoint Security | greenhouse | 13 |
+| GuidePoint Security | greenhouse | 15 |
 | Trace3 | greenhouse | 22 |
 | OpenGov | ashby | 0 |
 | Axon | greenhouse | 70 |
@@ -88,11 +88,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 ## Filtered out this run
 
 - Needs more experience: 104
-- Needs closing experience: 58
-- Not an office/sales role: 40
+- Needs closing experience: 59
+- Not an office/sales role: 41
 - Far away, not remote: 20
 - commission-only: 16
 - abroad: 4
 - remote-abroad: 4
 - language: 1
 - commission-insurance: 1
+- Expired: 1
