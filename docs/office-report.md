@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-19 15:52 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-19 20:14 UTC.
 
-## Worth a look (52)
+## Worth a look (49)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -22,7 +22,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Marketing Specialist - Amazon US](https://jobicy.com/jobs/168647-marketing-specialist-amazon-us) | SharkNinja | Remote — USA | — | On the site |
 | [Proposal Coordinator (Remote Opportunity)](https://weworkremotely.com/remote-jobs/mind-computing-proposal-coordinator-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mind Computing | Remote | — | On the site |
 | [Sales Inside](https://www.simplyhired.com/job/lgYp-UsbAd_XLytN13zdDgR5zPiHa6dgeyjSsuRIwoiDa8HOOuH2Gw) | Foundation Building Materials | Longs, SC | — | On the site |
-| [Marketing Coordinator](https://www.simplyhired.com/job/BK2EZPUlkzRDupoytEKGqtx09rxOsAsYx-YaewrXcBmKh5BSyEvQOQ) | Badd Kitty | Myrtle Beach, SC | $15 - $16 an hour | On the site |
 | [Lifecycle Marketing Specialist](https://jobicy.com/jobs/168380-lifecycle-marketing-specialist) | Osano | Remote — USA | — | On the site |
 | [Inside Account Executive](https://jobicy.com/jobs/168220-inside-account-executive) | livingHR | Remote — USA | — | On the site |
 | [Social Media and Marketing Coordinator](https://intradecoapparel.applytojob.com/apply/PoUiKy79AH/Social-Media-And-Marketing-Coordinator) | Intradeco Apparel | — | — | On the site |
@@ -55,10 +54,8 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163743-growth-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Inside Sales Representative - Enterprise](https://jobicy.com/jobs/156258-inside-sales-representative-enterprise) | MaintainX | Remote — USA | — | On the site |
 | [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
-| [Remote Inbound Sales Representative - $16.00 Hourly + Commission](https://www.simplyhired.com/job/Ez0_0GhLRsKD8rWvzPAazgcnRjN2vefdcaP1b5FD8n9Rs5YPX9ot7w) | Extra Space Management, Inc | Remote — Myrtle Beach, SC | $16 an hour | On the site |
 | [Remote Account Representative (Full Training)](https://www.simplyhired.com/job/RJ-LkXpWEAHK4zfrNqeY9Wt_6da0odppdM-dQKLo0vY1sociU7-w3g) | Saivance | Remote | $67,000 - $87,000 a year | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
-| [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [PubSec Field Inside Account Executive](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/US---Remote/PubSec-Field-Inside-Account-Executive_JR3558) | SHI International | US - Remote | — | On the site |
 
 ## Companies watched
@@ -89,11 +86,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 - Needs more experience: 103
 - Needs closing experience: 60
-- Not an office/sales role: 41
+- Not an office/sales role: 42
 - Far away, not remote: 20
 - commission-only: 16
 - abroad: 4
 - remote-abroad: 4
+- dead-link: 3
 - Duplicate: 2
 - language: 1
 - commission-insurance: 1
