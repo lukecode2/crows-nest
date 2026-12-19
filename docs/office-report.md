@@ -1,6 +1,6 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-18 21:07 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-19 02:02 UTC.
 
 ## Worth a look (52)
 
@@ -21,7 +21,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Remote Commercial Business Development Representative Entry Level Part Time Flexible](https://www.talent.com/view?id=650405009354331153) | Sparkle Squad | — | $16.00 – $18.00/hr | On the site |
 | [Marketing Specialist - Amazon US](https://jobicy.com/jobs/168647-marketing-specialist-amazon-us) | SharkNinja | Remote — USA | — | On the site |
 | [Proposal Coordinator (Remote Opportunity)](https://weworkremotely.com/remote-jobs/mind-computing-proposal-coordinator-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mind Computing | Remote | — | On the site |
-| [Inside Sales Representative](https://jobicy.com/jobs/152775-inside-sales-representative-2) | Beyond Finance | Remote — USA | — | On the site |
 | [Sales Inside](https://www.simplyhired.com/job/lgYp-UsbAd_XLytN13zdDgR5zPiHa6dgeyjSsuRIwoiDa8HOOuH2Gw) | Foundation Building Materials | Longs, SC | — | On the site |
 | [Marketing Coordinator](https://www.simplyhired.com/job/BK2EZPUlkzRDupoytEKGqtx09rxOsAsYx-YaewrXcBmKh5BSyEvQOQ) | Badd Kitty | Myrtle Beach, SC | $15 - $16 an hour | On the site |
 | [Lifecycle Marketing Specialist](https://jobicy.com/jobs/168380-lifecycle-marketing-specialist) | Osano | Remote — USA | — | On the site |
@@ -55,6 +54,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163762-performance-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163743-growth-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Inside Sales Representative - Enterprise](https://jobicy.com/jobs/156258-inside-sales-representative-enterprise) | MaintainX | Remote — USA | — | On the site |
+| [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Remote Inbound Sales Representative - $16.00 Hourly + Commission](https://www.simplyhired.com/job/Ez0_0GhLRsKD8rWvzPAazgcnRjN2vefdcaP1b5FD8n9Rs5YPX9ot7w) | Extra Space Management, Inc | Remote — Myrtle Beach, SC | $16 an hour | On the site |
 | [Remote Account Representative (Full Training)](https://www.simplyhired.com/job/RJ-LkXpWEAHK4zfrNqeY9Wt_6da0odppdM-dQKLo0vY1sociU7-w3g) | Saivance | Remote | $67,000 - $87,000 a year | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
@@ -68,11 +68,11 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 1 |
-| GuidePoint Security | greenhouse | 15 |
+| GuidePoint Security | greenhouse | 17 |
 | Trace3 | greenhouse | 22 |
 | OpenGov | ashby | 0 |
 | Axon | greenhouse | 70 |
-| SHI International | workday | 68 |
+| SHI International | workday | 67 |
 | Connection (GovConnection) | vizi | 39 |
 | Iron Bow Technologies | greenhouse | 4 |
 
@@ -88,12 +88,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 ## Filtered out this run
 
 - Needs more experience: 104
-- Needs closing experience: 59
+- Needs closing experience: 60
 - Not an office/sales role: 41
 - Far away, not remote: 20
-- commission-only: 16
+- commission-only: 18
 - abroad: 4
 - remote-abroad: 4
 - language: 1
 - commission-insurance: 1
-- Expired: 1
+- dead-link: 1
