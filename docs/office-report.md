@@ -1,13 +1,14 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-20 16:05 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-20 20:33 UTC.
 
-## Worth a look (51)
+## Worth a look (52)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
 | Job | Company | Location | Pay | Status |
 |---|---|---|---|---|
+| [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Government Account Representative](https://www.carahsoft.com/careers/sales-opportunity) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Marketing Coordinator](https://www.carahsoft.com/careers/marketing-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
@@ -66,7 +67,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 |---|---|---|
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
-| Arrow (immixGroup) | workday | 1 |
+| Arrow (immixGroup) | workday | 45 |
 | GuidePoint Security | greenhouse | 17 |
 | Trace3 | greenhouse | 22 |
 | OpenGov | ashby | 0 |
@@ -86,13 +87,15 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 103
+- Needs more experience: 112
 - Needs closing experience: 60
-- Not an office/sales role: 41
-- Far away, not remote: 20
-- commission-only: 18
-- commission-insurance: 5
-- abroad: 4
+- Not an office/sales role: 43
+- Far away, not remote: 33
+- commission-only: 16
+- abroad: 14
+- generic-retail: 8
+- language: 4
 - remote-abroad: 4
-- language: 1
-- Duplicate: 1
+- Duplicate: 3
+- commission-insurance: 2
+- far-low-pay: 1
