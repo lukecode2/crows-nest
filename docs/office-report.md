@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-20 01:51 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-20 16:05 UTC.
 
-## Worth a look (50)
+## Worth a look (51)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,6 +13,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Sales & Marketing Specialist](https://weworkremotely.com/remote-jobs/rigdon-inc-sales-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Rigdon Inc. | Remote | — | On the site |
 | [Events Marketing Specialist](https://jobicy.com/jobs/169980-events-marketing-specialist) | H1 | Remote — USA | — | On the site |
 | [Marketing Coordinator](https://weworkremotely.com/remote-jobs/tithely-marketing-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Tithely | Remote | — | On the site |
 | [Social Media Coordinator](https://weworkremotely.com/remote-jobs/comfrt-social-media-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Comfrt | Remote | $22/Hour | On the site |
@@ -85,13 +86,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 104
+- Needs more experience: 103
 - Needs closing experience: 60
-- Not an office/sales role: 42
+- Not an office/sales role: 41
 - Far away, not remote: 20
-- commission-only: 16
+- commission-only: 18
+- commission-insurance: 5
 - abroad: 4
 - remote-abroad: 4
-- Duplicate: 1
 - language: 1
-- commission-insurance: 1
+- Duplicate: 1
