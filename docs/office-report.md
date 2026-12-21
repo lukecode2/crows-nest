@@ -1,6 +1,6 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-20 20:33 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-21 01:59 UTC.
 
 ## Worth a look (52)
 
@@ -8,12 +8,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 | Job | Company | Location | Pay | Status |
 |---|---|---|---|---|
-| [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Government Account Representative](https://www.carahsoft.com/careers/sales-opportunity) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Marketing Coordinator](https://www.carahsoft.com/careers/marketing-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Sales & Marketing Specialist](https://weworkremotely.com/remote-jobs/rigdon-inc-sales-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Rigdon Inc. | Remote | — | On the site |
 | [Events Marketing Specialist](https://jobicy.com/jobs/169980-events-marketing-specialist) | H1 | Remote — USA | — | On the site |
 | [Marketing Coordinator](https://weworkremotely.com/remote-jobs/tithely-marketing-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Tithely | Remote | — | On the site |
@@ -67,7 +67,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 |---|---|---|
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
-| Arrow (immixGroup) | workday | 45 |
+| Arrow (immixGroup) | workday | 2 |
 | GuidePoint Security | greenhouse | 17 |
 | Trace3 | greenhouse | 22 |
 | OpenGov | ashby | 0 |
@@ -87,15 +87,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 112
+- Needs more experience: 103
 - Needs closing experience: 60
-- Not an office/sales role: 43
-- Far away, not remote: 33
+- Not an office/sales role: 41
+- Far away, not remote: 20
 - commission-only: 16
-- abroad: 14
-- generic-retail: 8
-- language: 4
-- remote-abroad: 4
-- Duplicate: 3
-- commission-insurance: 2
-- far-low-pay: 1
+- remote-abroad: 5
+- abroad: 4
+- language: 1
+- commission-insurance: 1
