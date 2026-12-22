@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-21 20:12 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-22 03:52 UTC.
 
-## Worth a look (51)
+## Worth a look (52)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,12 +13,17 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Marketing Assistant](https://himalayas.app/companies/wagepoint/jobs/marketing-assistant?utm_source=api) | Wagepoint | Remote — United States | — | On the site |
+| [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
+| [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
+| [Sales Support Representative SLED](https://vizi.vizirecruiter.com/CONNECTION-3063/419560/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
+| [Technology Sales Representative (Entry Level) – SMB IT Solutions](https://vizi.vizirecruiter.com/CONNECTION-3063/389764/index.html) | Connection (GovConnection) | Remote, NC | — | On the site |
 | [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Sales & Marketing Specialist](https://weworkremotely.com/remote-jobs/rigdon-inc-sales-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Rigdon Inc. | Remote | — | On the site |
 | [Events Marketing Specialist](https://jobicy.com/jobs/169980-events-marketing-specialist) | H1 | Remote — USA | — | On the site |
+| [Inside Sales Representative](https://www.simplyhired.com/job/dbIWM34DUdU-JPpfHZg-Fx30kRtDjK_Bg7MSY-407Rq5FwHYXU8crQ) | OpenSpace | Remote — Seattle, WA | $45,000 - $59,000 a year | On the site |
 | [Marketing Coordinator](https://weworkremotely.com/remote-jobs/tithely-marketing-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Tithely | Remote | — | On the site |
 | [Social Media Coordinator](https://weworkremotely.com/remote-jobs/comfrt-social-media-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Comfrt | Remote | $22/Hour | On the site |
-| [Sales Support Representative SLED](https://vizi.vizirecruiter.com/CONNECTION-3063/419560/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Inside Sales Representative](https://www.simplyhired.com/job/Uu7PdPzKuOM64NABPP1ASe2A_MX4CAQvoD5ZoWnWJCAV84jrrdXx8w) | Viatris | Remote | $48,000 - $72,000 a year | On the site |
 | [Remote Commercial Business Development Representative Entry Level Part Time Flexible](https://www.talent.com/view?id=650405009354331153) | Sparkle Squad | — | $16.00 – $18.00/hr | On the site |
 | [Marketing Specialist - Amazon US](https://jobicy.com/jobs/168647-marketing-specialist-amazon-us) | SharkNinja | Remote — USA | — | On the site |
@@ -50,14 +55,10 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Administrative & Communications Coordinator](https://www.simplyhired.com/job/S_ScbavL0yTnwhqmi_Vgp4PZo1QxvX8NuWEAjYPEl3rwuwOlvr-KHg) | Waccamaw Community Foundation | Murrells Inlet, SC | $42,000 - $52,000 a year | On the site |
 | [Inside Sales Representative / Existing Customer Accounts](https://weworkremotely.com/remote-jobs/infinity-inside-sales-representative-existing-customer-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Infinity | Remote | — | On the site |
 | [Field Marketing Coordinator, Upmarket](https://weworkremotely.com/remote-jobs/brex-field-marketing-coordinator-upmarket?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Brex | Remote | — | On the site |
-| [Technology Sales Representative (Entry Level) – SMB IT Solutions](https://vizi.vizirecruiter.com/CONNECTION-3063/389764/index.html) | Connection (GovConnection) | Remote, NC | — | On the site |
 | [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163762-performance-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/163743-growth-marketing-specialist-100-remote-chicago-area-preferred) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Inside Sales Representative - Enterprise](https://jobicy.com/jobs/156258-inside-sales-representative-enterprise) | MaintainX | Remote — USA | — | On the site |
-| [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Remote Account Representative (Full Training)](https://www.simplyhired.com/job/RJ-LkXpWEAHK4zfrNqeY9Wt_6da0odppdM-dQKLo0vY1sociU7-w3g) | Saivance | Remote | $67,000 - $87,000 a year | On the site |
-| [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
-| [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [PubSec Field Inside Account Executive](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/US---Remote/PubSec-Field-Inside-Account-Executive_JR3558) | SHI International | US - Remote | — | On the site |
 
 ## Companies watched
@@ -67,11 +68,11 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 2 |
-| GuidePoint Security | greenhouse | 17 |
+| GuidePoint Security | greenhouse | 19 |
 | Trace3 | greenhouse | 21 |
 | OpenGov | ashby | 0 |
 | Axon | greenhouse | 70 |
-| SHI International | workday | 69 |
+| SHI International | workday | 68 |
 | Connection (GovConnection) | vizi | 39 |
 | Iron Bow Technologies | greenhouse | 4 |
 
@@ -86,13 +87,14 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 103
-- Needs closing experience: 60
-- Not an office/sales role: 41
-- Far away, not remote: 20
+- Needs more experience: 106
+- Needs closing experience: 59
+- Not an office/sales role: 42
+- Far away, not remote: 19
 - commission-only: 16
 - abroad: 4
 - remote-abroad: 3
 - language: 1
+- Duplicate: 1
 - commission-insurance: 1
 - dead-link: 1
