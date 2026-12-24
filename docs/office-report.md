@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-24 03:12 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-24 17:41 UTC.
 
-## Worth a look (50)
+## Worth a look (54)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -13,12 +13,16 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
+| [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/171069-performance-marketing-specialist-100-remote-chicago-area-preferred-2) | WIN Home Inspection | Remote — USA | — | On the site |
+| [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/171059-growth-marketing-specialist-100-remote-chicago-area-preferred-2) | WIN Home Inspection | Remote — USA | — | On the site |
+| [Experience Marketing Coordinator/Specialist](https://jobicy.com/jobs/171047-experience-marketing-coordinator-specialist) | Quantum Metric | Remote — USA | — | On the site |
 | [Marketing Assistant](https://himalayas.app/companies/wagepoint/jobs/marketing-assistant?utm_source=api) | Wagepoint | Remote — United States | — | On the site |
 | [Inside Sales Representative - Enterprise](https://jobicy.com/jobs/156258-inside-sales-representative-enterprise) | MaintainX | Remote — USA | — | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
 | [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Sales Support Representative SLED](https://vizi.vizirecruiter.com/CONNECTION-3063/419560/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Technology Sales Representative (Entry Level) – SMB IT Solutions](https://vizi.vizirecruiter.com/CONNECTION-3063/389764/index.html) | Connection (GovConnection) | Remote, NC | — | On the site |
+| [Remote Sales Opportunity / Career Growth / Flexible Schedule](https://www.linkedin.com/jobs/view/remote-sales-opportunity-career-growth-flexible-schedule-at-powerhouse-financial-group-4504604435) | Powerhouse Financial Group | — | $75,000–$250,000/year | On the site |
 | [Inside Sales Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-NY-New-York-Remote-Employees/Inside-Sales-Representative_R249253) | Arrow (immixGroup) | US-NY-New York (Remote Employees) | — | On the site |
 | [Sales & Marketing Specialist](https://weworkremotely.com/remote-jobs/rigdon-inc-sales-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Rigdon Inc. | Remote | — | On the site |
 | [Events Marketing Specialist](https://jobicy.com/jobs/169980-events-marketing-specialist) | H1 | Remote — USA | — | On the site |
@@ -69,7 +73,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | GuidePoint Security | greenhouse | 20 |
 | Trace3 | greenhouse | 18 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 74 |
+| Axon | greenhouse | 72 |
 | SHI International | workday | 70 |
 | Connection (GovConnection) | vizi | 39 |
 | Iron Bow Technologies | greenhouse | 4 |
@@ -85,14 +89,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 114
+- Needs more experience: 110
 - Needs closing experience: 58
-- Not an office/sales role: 44
+- Not an office/sales role: 43
+- commission-only: 21
 - Far away, not remote: 18
-- commission-only: 18
+- Duplicate: 9
 - abroad: 8
-- junk-listing: 4
-- commission-insurance: 2
-- remote-abroad: 2
-- Duplicate: 1
-- language: 1
+- commission-insurance: 3
+- remote-abroad: 1
