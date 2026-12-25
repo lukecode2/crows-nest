@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-24 17:41 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-25 03:01 UTC.
 
-## Worth a look (54)
+## Worth a look (53)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -17,7 +17,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/171059-growth-marketing-specialist-100-remote-chicago-area-preferred-2) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Experience Marketing Coordinator/Specialist](https://jobicy.com/jobs/171047-experience-marketing-coordinator-specialist) | Quantum Metric | Remote — USA | — | On the site |
 | [Marketing Assistant](https://himalayas.app/companies/wagepoint/jobs/marketing-assistant?utm_source=api) | Wagepoint | Remote — United States | — | On the site |
-| [Inside Sales Representative - Enterprise](https://jobicy.com/jobs/156258-inside-sales-representative-enterprise) | MaintainX | Remote — USA | — | On the site |
 | [Inside Sales Support Representative](https://vizi.vizirecruiter.com/CONNECTION-3063/417788/index.html) | Connection (GovConnection) | Remote, MA | — | On the site |
 | [Paid Social Media Specialist](https://vizi.vizirecruiter.com/CONNECTION-3063/424316/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
 | [Sales Support Representative SLED](https://vizi.vizirecruiter.com/CONNECTION-3063/419560/index.html) | Connection (GovConnection) | Remote, NH | — | On the site |
@@ -92,9 +91,10 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 - Needs more experience: 110
 - Needs closing experience: 58
 - Not an office/sales role: 43
-- commission-only: 21
 - Far away, not remote: 18
-- Duplicate: 9
+- commission-only: 17
 - abroad: 8
-- commission-insurance: 3
+- Duplicate: 7
+- Expired: 2
+- commission-insurance: 1
 - remote-abroad: 1
