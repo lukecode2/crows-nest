@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:01:38.908Z",
+  "generatedAt": "2026-12-25T17:41:17.652Z",
   "about": "Office & Gov Sales watch: every office-track job and every job at a watched company this run, kept or not.",
   "companies": [
     {
@@ -40,7 +40,7 @@
     {
       "name": "SHI International",
       "ats": "workday",
-      "jobsSeen": 70
+      "jobsSeen": 69
     },
     {
       "name": "Connection (GovConnection)",
@@ -321,12 +321,12 @@
       "status": "Needs more experience"
     },
     {
-      "id": "34d736ef3e3c8865d0b451bc3672158cb39185d4",
+      "id": "ee65c1700f1941d43dd93634667be1f750b53f88",
       "title": "Technical Account Manager",
       "company": "Axon",
-      "location": "Canada",
+      "location": "Canada, Ontario - Remote",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7612853003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8200521003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -337,12 +337,12 @@
       "status": "Needs more experience"
     },
     {
-      "id": "ee65c1700f1941d43dd93634667be1f750b53f88",
+      "id": "34d736ef3e3c8865d0b451bc3672158cb39185d4",
       "title": "Technical Account Manager",
       "company": "Axon",
-      "location": "Canada, Ontario - Remote",
+      "location": "Canada",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8200521003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7612853003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -511,22 +511,6 @@
       "watchedCompany": false,
       "askRemote": false,
       "status": "On the site"
-    },
-    {
-      "id": "af77a56761d8f2303a60b6f1adaf745616d5a6c1",
-      "title": "Experience Marketing Coordinator/Specialist",
-      "company": "Quantum Metric",
-      "location": "Remote — USA",
-      "pay": "",
-      "url": "https://jobicy.com/jobs/171047-experience-marketing-coordinator-specialist",
-      "source": "jobicy",
-      "track": "office",
-      "kept": false,
-      "dropReason": "duplicate",
-      "snippet": "😎 Our Culture Quantum Metric 's number one objective is happy people, diverse and inclusive culture. We’re passionate about empowering our people to become th…",
-      "watchedCompany": false,
-      "askRemote": false,
-      "status": "Duplicate"
     },
     {
       "id": "af77a56761d8f2303a60b6f1adaf745616d5a6c1",
@@ -831,6 +815,22 @@
       "watchedCompany": true,
       "askRemote": false,
       "status": "Needs more experience"
+    },
+    {
+      "id": "48861677f337a3521a40b7a22f6fcdd522ca64fb",
+      "title": "Office Admin [Entry-Level] - Telecommute",
+      "company": "Entry Level Healthcare Jobs",
+      "location": "",
+      "pay": "",
+      "url": "https://entrylevelhealthcare.com/careers/orlando-office-admin-entry-level-telecommute/",
+      "source": "jsearch",
+      "track": "office",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "via Entry Level Healthcare Jobs. Our client is a well-known healthcare company, with offices in Orlando, looking to hire a remote Entry Level Office Assistant.…",
+      "watchedCompany": false,
+      "askRemote": false,
+      "status": "Not an office/sales role"
     },
     {
       "id": "ce576457c32591c5ee890310063af445f2546170",
@@ -1273,12 +1273,12 @@
       "url": "https://jobicy.com/jobs/156258-inside-sales-representative-enterprise",
       "source": "jobicy",
       "track": "office",
-      "kept": false,
+      "kept": true,
       "dropReason": null,
       "snippet": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 13,000 customers , including Duracell, McDonald's, Sh…",
       "watchedCompany": false,
       "askRemote": false,
-      "status": "Expired"
+      "status": "On the site"
     },
     {
       "id": "7311374733223ce852717ba29315dc03837e8d3c",
@@ -1290,11 +1290,11 @@
       "source": "jobicy",
       "track": "office",
       "kept": false,
-      "dropReason": null,
+      "dropReason": "duplicate",
       "snippet": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 13,000 customers , including Duracell, McDonald's, Sh…",
       "watchedCompany": false,
       "askRemote": false,
-      "status": "Expired"
+      "status": "Duplicate"
     },
     {
       "id": "e22519e3be01446429abc070e9b9ee343b85f7f6",
@@ -1937,6 +1937,22 @@
       "status": "On the site"
     },
     {
+      "id": "5c5a5fbdfc9651f6b43586a18c9260d0e49137f1",
+      "title": "-Fully Remote Position | Entry-Level | Immediate Openings",
+      "company": "American Income Life AO",
+      "location": "",
+      "pay": "$60,000–$150,000/year",
+      "url": "https://www.ziprecruiter.com/c/American-Income-Life-AO/Job/Entry-Level-Position-Fully-Remote-Work/-in-Remote,US?jid=9c86f016d0e86eef",
+      "source": "jsearch",
+      "track": "office",
+      "kept": false,
+      "dropReason": "commission-insurance",
+      "snippet": "via ZipRecruiter. Company: Globe Life AO Location: 100% Remote (Work from Anywhere) Job Type: Full-Time or Part-Time Start Date: Immediate Openings Available G…",
+      "watchedCompany": false,
+      "askRemote": false,
+      "status": "commission-insurance"
+    },
+    {
       "id": "68eb5e1b9f10bb8a39943f332fb1a74c8a035e94",
       "title": "Sales Development Representative",
       "company": "SHI International",
@@ -2081,6 +2097,38 @@
       "status": "On the site"
     },
     {
+      "id": "5debf9a69c238bc1a418e82349087668052a1aa6",
+      "title": "Remote Sales with Career Growth Opportunity",
+      "company": "Eaton Insurance Group",
+      "location": "",
+      "pay": "$80,000–$160,000/year",
+      "url": "https://www.linkedin.com/jobs/view/remote-sales-with-career-growth-opportunity-at-eaton-insurance-group-4503382527",
+      "source": "jsearch",
+      "track": "office",
+      "kept": false,
+      "dropReason": "commission-insurance",
+      "snippet": "via LinkedIn. About the job Build Your Career Before You Graduate Eaton Insurance Group is expanding its nationwide sales organization and seeking motivated co…",
+      "watchedCompany": false,
+      "askRemote": false,
+      "status": "commission-insurance"
+    },
+    {
+      "id": "81b0abe022cecdabb966c4039b17ec2a8b454302",
+      "title": "Remote Sales with Career Growth Opportunity",
+      "company": "Eaton Insurance Group",
+      "location": "",
+      "pay": "$80,000–$160,000/year",
+      "url": "https://www.linkedin.com/jobs/view/remote-sales-with-career-growth-opportunity-at-eaton-insurance-group-4503390292",
+      "source": "jsearch",
+      "track": "office",
+      "kept": false,
+      "dropReason": "commission-insurance",
+      "snippet": "via LinkedIn. About the job 🚨 LIMITED OPENINGS — REMOTE SALES Build a career with more upside. Eaton Insurance Group is expanding nationwide and looking for a…",
+      "watchedCompany": false,
+      "askRemote": false,
+      "status": "commission-insurance"
+    },
+    {
       "id": "af81c6b0a9864e60e582f2c2c877c0f0754d4604",
       "title": "Inside Sales Representative",
       "company": "OpenSpace",
@@ -2175,6 +2223,22 @@
       "watchedCompany": true,
       "askRemote": false,
       "status": "Needs closing experience"
+    },
+    {
+      "id": "f1509e1c645515432b5d30154a44773ab842cb5a",
+      "title": "=Entry-Level Remote Job - Work From Home | Hiring Immediately | No Experience Re",
+      "company": "AO Platinum Agency",
+      "location": "",
+      "pay": "",
+      "url": "https://www.mediabistro.com/jobs/3544216734-entry-level-remote-job-work-from-home-hiring-immediately-no-experience-re",
+      "source": "jsearch",
+      "track": "office",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "via Mediabistro. Entry-Level Remote Job – Work From Home | Hiring Immediately | No Experience RequiredStart Your Remote Career Today!Are you looking for an opp…",
+      "watchedCompany": false,
+      "askRemote": false,
+      "status": "Not an office/sales role"
     },
     {
       "id": "10f0a039d13f7f494397e7e4c8fd84dd4102767c",
@@ -4911,22 +4975,6 @@
       "watchedCompany": true,
       "askRemote": false,
       "status": "On the site"
-    },
-    {
-      "id": "bc19205f655534ea7394e020c5a36c99ffeb9f5a",
-      "title": "Business Development Manager - Dell End User Compute",
-      "company": "SHI International",
-      "location": "Austin, TX USA",
-      "pay": "",
-      "url": "https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/Austin-TX-USA/Business-Development-Manager---Dell-End-User-Compute_JR3708",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "senior",
-      "snippet": "Full time About Us Since 1989, SHI International Corp. has helped organizations change the world through technology. We’ve grown every year since, and today we…",
-      "watchedCompany": true,
-      "askRemote": false,
-      "status": "Needs more experience"
     },
     {
       "id": "8e48321b4a56093aaed8940deaadc10309753dfa",
