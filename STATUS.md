@@ -25,9 +25,10 @@
 - Can't watch: CDW (Cloudflare bot check), ThunderCat (Word docs + email to HR).
 - Carahsoft job pages list no city; the robot marks them "ask if remote".
 
-## Tool idea to tell Luke about (added 2026-11-19, NOT installed)
-- **JobSpy** (github.com/speedyapply/JobSpy, ~4.8k stars, active): one Python call scrapes Indeed, LinkedIn,
+## Next idea: try JobSpy (Luke said to save it as a note, 2026-12-26. NOT installed, no OK to download yet)
+- **JobSpy** (github.com/speedyapply/JobSpy, MIT, 5,176 stars, updated Dec 25, 2026): one Python call searches Indeed, LinkedIn,
   ZipRecruiter and Glassdoor. Might replace the SimplyHired Mac-save workaround (GitHub gets a 403) and add
   LinkedIn jobs. It's Python and this repo is Node, so it would run as a small side script that writes JSON.
-- Agents: mention this to Luke the next time he works here. Don't install it without his OK. First step: run it
-  once from GitHub Actions and see whether Indeed blocks it there too.
+- Luke has been told about it. **Ask him for a yes before downloading**, then: put it in a separate test folder on the Mac, run one
+  Myrtle Beach search, show him the jobs. If they're bad or the sites block it, delete the folder.
+- If the test is good: run it once from GitHub Actions to see whether Indeed blocks it there too.
