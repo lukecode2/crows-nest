@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-25 17:41 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-26 02:56 UTC.
 
-## Worth a look (54)
+## Worth a look (52)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -58,8 +58,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Marketing Specialist - Remote Entry Level](https://www.writerremote.com/digital-marketing-specialist-remote-entry-level/) | Writer Remote | — | — | On the site |
 | [Social Media Specialist](https://jobicy.com/jobs/164329-social-media-specialist) | Pacific Legal Foundation | Remote — USA | — | On the site |
 | [Administrative & Communications Coordinator](https://www.simplyhired.com/job/S_ScbavL0yTnwhqmi_Vgp4PZo1QxvX8NuWEAjYPEl3rwuwOlvr-KHg) | Waccamaw Community Foundation | Murrells Inlet, SC | $42,000 - $52,000 a year | On the site |
-| [Inside Sales Representative / Existing Customer Accounts](https://weworkremotely.com/remote-jobs/infinity-inside-sales-representative-existing-customer-accounts?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Infinity | Remote | — | On the site |
-| [Field Marketing Coordinator, Upmarket](https://weworkremotely.com/remote-jobs/brex-field-marketing-coordinator-upmarket?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Brex | Remote | — | On the site |
 | [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [PubSec Field Inside Account Executive](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/US---Remote/PubSec-Field-Inside-Account-Executive_JR3558) | SHI International | US - Remote | — | On the site |
 
@@ -91,10 +89,11 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 - Needs more experience: 109
 - Needs closing experience: 58
-- Not an office/sales role: 45
+- Not an office/sales role: 43
 - Far away, not remote: 18
 - commission-only: 17
 - abroad: 8
-- Duplicate: 7
-- commission-insurance: 4
-- remote-abroad: 1
+- Duplicate: 5
+- remote-abroad: 2
+- Expired: 2
+- commission-insurance: 1
