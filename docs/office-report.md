@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-27 02:31 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-27 17:21 UTC.
 
-## Worth a look (50)
+## Worth a look (49)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -30,7 +30,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Marketing Coordinator](https://weworkremotely.com/remote-jobs/tithely-marketing-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Tithely | Remote | — | On the site |
 | [Social Media Coordinator](https://weworkremotely.com/remote-jobs/comfrt-social-media-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Comfrt | Remote | $22/Hour | On the site |
 | [Inside Sales Representative](https://www.simplyhired.com/job/Uu7PdPzKuOM64NABPP1ASe2A_MX4CAQvoD5ZoWnWJCAV84jrrdXx8w) | Viatris | Remote | $48,000 - $72,000 a year | On the site |
-| [Remote Commercial Business Development Representative Entry Level Part Time Flexible](https://www.talent.com/view?id=650405009354331153) | Sparkle Squad | — | $16.00 – $18.00/hr | On the site |
 | [Marketing Specialist - Amazon US](https://jobicy.com/jobs/168647-marketing-specialist-amazon-us) | SharkNinja | Remote — USA | — | On the site |
 | [Proposal Coordinator (Remote Opportunity)](https://weworkremotely.com/remote-jobs/mind-computing-proposal-coordinator-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mind Computing | Remote | — | On the site |
 | [Sales Inside](https://www.simplyhired.com/job/lgYp-UsbAd_XLytN13zdDgR5zPiHa6dgeyjSsuRIwoiDa8HOOuH2Gw) | Foundation Building Materials | Longs, SC | — | On the site |
@@ -85,13 +84,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 110
+- Needs more experience: 113
 - Needs closing experience: 58
 - Not an office/sales role: 43
 - Far away, not remote: 18
 - commission-only: 17
 - abroad: 8
 - Duplicate: 5
-- commission-insurance: 1
 - dead-link: 1
+- commission-insurance: 1
 - remote-abroad: 1
