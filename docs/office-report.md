@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-26 20:49 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-27 02:31 UTC.
 
-## Worth a look (51)
+## Worth a look (50)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -56,7 +56,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Marketing Specialist](https://himalayas.app/companies/true-vet-solutions/jobs/marketing-specialist?utm_source=api) | True Vet Solutions | Remote — United States | $45,000–$55,000/annual | On the site |
 | [Content Coordinator - Entry Level, Full Time](https://www.writerremote.com/content-coordinator-entry-level-full-time-2/) | Writer Remote | — | — | On the site |
 | [Digital Marketing Specialist - Remote Entry Level](https://www.writerremote.com/digital-marketing-specialist-remote-entry-level/) | Writer Remote | — | — | On the site |
-| [Social Media Specialist](https://jobicy.com/jobs/164329-social-media-specialist) | Pacific Legal Foundation | Remote — USA | — | On the site |
 | [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
 | [PubSec Field Inside Account Executive](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/US---Remote/PubSec-Field-Inside-Account-Executive_JR3558) | SHI International | US - Remote | — | On the site |
 
@@ -94,4 +93,5 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 - abroad: 8
 - Duplicate: 5
 - commission-insurance: 1
+- dead-link: 1
 - remote-abroad: 1

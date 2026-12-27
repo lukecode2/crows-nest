@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T20:49:18.473Z",
+  "generatedAt": "2026-12-27T02:31:06.570Z",
   "about": "Every job the robot saw this run, kept or not. Give this file plus docs/review-prompt.md to any AI to find good jobs the filters missed.",
   "jobs": [
     {
-      "id": "cc1d083264bb549e00b02e0162a3966d11d2d3b5",
-      "title": "Scott Harwood Crew Placement Coordinator Palma Crew Coordinator with firsthand onboard experience, connecting exceptional crew with owners and captains through trusted relationships and industry expertise. View profile",
+      "id": "1d28fa4e8b8d1fb86345d00b8e8cc61d36da3a75",
+      "title": "Miranda Oura Crew / Charter / Sales Antibes Crew Coordinator and Charter Broker passionate about finding the perfect yacht and crew for every need. View profile",
       "company": "Luxury Yacht Group",
       "location": "Fort Lauderdale, FL",
       "pay": "",
-      "url": "https://www.luxyachts.com/about/team/scott-harwood",
+      "url": "https://www.luxyachts.com/about/team/miranda-oura",
       "source": "pagewatch",
       "track": "marine-national",
       "kept": false,
@@ -16,25 +16,12 @@
       "snippet": "New link on careers page"
     },
     {
-      "id": "f1ade902a9a5e72b8fd42dc6fca44c2d3bea910c",
-      "title": "Brittney Wainwright Crew Coordinator Fort Lauderdale Crew Coordinator with firsthand onboard experience, connecting exceptional crew with opportunities aboard the world's leading yachts. View profile",
+      "id": "41ad48cbacb3be24b5f65c19f04b5f31c875ba79",
+      "title": "Yuliia Liubyma Crew Coordinator Antibes Crew Coordinator with an international background, building trusted relationships and connecting exceptional crew with opportunities worldwide. View profile",
       "company": "Luxury Yacht Group",
       "location": "Fort Lauderdale, FL",
       "pay": "",
-      "url": "https://www.luxyachts.com/about/team/brittney-wainwright",
-      "source": "pagewatch",
-      "track": "marine-national",
-      "kept": false,
-      "dropReason": "not-a-job",
-      "snippet": "New link on careers page"
-    },
-    {
-      "id": "53b48c999441e418cf663e8855a8701ba4fb7c17",
-      "title": "Hannah Ross-Taylor Crew Placement Coordinator Auckland Crew Coordinator with over 12 years of onboard experience, connecting exceptional crew with the right opportunities across the yachting industry. View profile",
-      "company": "Luxury Yacht Group",
-      "location": "Fort Lauderdale, FL",
-      "pay": "",
-      "url": "https://www.luxyachts.com/about/team/hannah-ross-taylor",
+      "url": "https://www.luxyachts.com/about/team/yuliia-liubyma",
       "source": "pagewatch",
       "track": "marine-national",
       "kept": false,
@@ -237,6 +224,214 @@
       "snippet": ""
     },
     {
+      "id": "f1dd3fd8bbef2416d63b8bc3d2fbd3c5ea098892",
+      "title": "Technical Account Manager",
+      "company": "Axon",
+      "location": "Canada; Canada, Ontario - Remote",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8042296003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "1cb2ba890f82ee5823294118dc88183eb7fb5ec2",
+      "title": "Wordpress Developer (temporary contract)",
+      "company": "Applaudo",
+      "location": "Remote — El Salvador",
+      "pay": "",
+      "url": "https://himalayas.app/companies/applaudo/jobs/wordpress-developer-temporary-contract?utm_source=api",
+      "source": "himalayas",
+      "track": "ai-web",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "About You You are an experienced Full Stack WordPress Developer passionate about building secure, scalable, and high-performing websites and e-commerce solutio…"
+    },
+    {
+      "id": "ee65c1700f1941d43dd93634667be1f750b53f88",
+      "title": "Technical Account Manager",
+      "company": "Axon",
+      "location": "Canada, Ontario - Remote",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8200521003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "6fa61ec5033c83eb574a0c684c86d184f0e35957",
+      "title": "Account Executive, Enterprise - East",
+      "company": "Motive",
+      "location": "Remote — USA",
+      "pay": "",
+      "url": "https://jobicy.com/jobs/171982-account-executive-enterprise-east",
+      "source": "jobicy",
+      "track": "tech-sales",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first tim…"
+    },
+    {
+      "id": "74049ec153f5b02c49df8ea8c0978c0e290b878a",
+      "title": "Staff Applied AI Engineer",
+      "company": "Playlab",
+      "location": "Remote — USA",
+      "pay": "",
+      "url": "https://jobicy.com/jobs/171976-staff-applied-ai-engineer-3",
+      "source": "jobicy",
+      "track": "ai-web",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-so…"
+    },
+    {
+      "id": "95477690f537a17385dbae9833d2d30857fa778c",
+      "title": "Inside Sales Representative - Provo, Utah",
+      "company": "Sila Services",
+      "location": "Remote — USA",
+      "pay": "$18/hour",
+      "url": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": true,
+      "dropReason": null,
+      "snippet": "Inside Sales Representative – Part-Time Remote Location: Remote – Provo, UT Candidates MUST live in the Provo, UT area to be considered for this position – NO …"
+    },
+    {
+      "id": "95477690f537a17385dbae9833d2d30857fa778c",
+      "title": "Inside Sales Representative - Provo, Utah",
+      "company": "Sila Services",
+      "location": "Remote — USA",
+      "pay": "$18/hour",
+      "url": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "duplicate",
+      "snippet": "Inside Sales Representative – Part-Time Remote Location: Remote – Provo, UT Candidates MUST live in the Provo, UT area to be considered for this position – NO …"
+    },
+    {
+      "id": "95477690f537a17385dbae9833d2d30857fa778c",
+      "title": "Inside Sales Representative - Provo, Utah",
+      "company": "Sila Services",
+      "location": "Remote — USA",
+      "pay": "$18/hour",
+      "url": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "duplicate",
+      "snippet": "Inside Sales Representative – Part-Time Remote Location: Remote – Provo, UT Candidates MUST live in the Provo, UT area to be considered for this position – NO …"
+    },
+    {
+      "id": "fc827444a8529971ed00b73ee7eb6499033a9e0c",
+      "title": "Labor and Delivery RN",
+      "company": "HCA Healthcare Summerville Hospital",
+      "location": "Moncks Corner, Berkeley County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6022346533?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=6FCBE2BD28DEF71E277A626BCF3F18D37C69E950",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Have you heard the great news? We are currently offering brand new RN pay rates, amazing benefits and a sign-on bonus for qualified candidates and so much more…"
+    },
+    {
+      "id": "cf31d4eb82a4c3e548b094d43f52429a4f181074",
+      "title": "Labor and Delivery RN",
+      "company": "HCA Healthcare Summerville Hospital",
+      "location": "Lincolnville, Dorchester County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6022346541?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=ADD62CF3DF1D4E66C57281E256799F523AF06973",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Have you heard the great news? We are currently offering brand new RN pay rates, amazing benefits and a sign-on bonus for qualified candidates and so much more…"
+    },
+    {
+      "id": "6c275d9abb8ca9ea49ec5ca132838ee59b8f2c9f",
+      "title": "Port Captain",
+      "company": "ARAMARK",
+      "location": "James Island, Charleston County",
+      "pay": "$85,000–$115,000/year",
+      "url": "https://www.adzuna.com/land/ad/6022340711?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=B728550E260574CD402ABF9FB7FE5F0B602E142D",
+      "source": "adzuna",
+      "track": "marine-chs",
+      "kept": false,
+      "dropReason": "not-marine",
+      "snippet": "Lead shore-based operations for a four-vessel passenger fleet in Charleston Harbor. Direct and develop marine crews, manage schedules and sailing decisions, ov…"
+    },
+    {
+      "id": "9ae2c613fcfcf1e4686b746b5ffa48fd2a5c48c0",
+      "title": "Senior SMB & Mid-Market Account Executive",
+      "company": "Wellhub",
+      "location": "Remote — USA",
+      "pay": "",
+      "url": "https://jobicy.com/jobs/171924-senior-smb-mid-market-account-executive",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connect…"
+    },
+    {
+      "id": "9ae2c613fcfcf1e4686b746b5ffa48fd2a5c48c0",
+      "title": "Senior SMB & Mid-Market Account Executive",
+      "company": "Wellhub",
+      "location": "Remote — USA",
+      "pay": "",
+      "url": "https://jobicy.com/jobs/171924-senior-smb-mid-market-account-executive",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connect…"
+    },
+    {
+      "id": "9ae2c613fcfcf1e4686b746b5ffa48fd2a5c48c0",
+      "title": "Senior SMB & Mid-Market Account Executive",
+      "company": "Wellhub",
+      "location": "Remote — USA",
+      "pay": "",
+      "url": "https://jobicy.com/jobs/171924-senior-smb-mid-market-account-executive",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connect…"
+    },
+    {
+      "id": "85347facb85d945d72d296f476e82c7e2f927be2",
+      "title": "Client Sales Enterprise Account Executive",
+      "company": "Wellhub",
+      "location": "Remote — USA",
+      "pay": "",
+      "url": "https://jobicy.com/jobs/171915-client-sales-enterprise-account-executive-2",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connect…"
+    },
+    {
+      "id": "85347facb85d945d72d296f476e82c7e2f927be2",
+      "title": "Client Sales Enterprise Account Executive",
+      "company": "Wellhub",
+      "location": "Remote — USA",
+      "pay": "",
+      "url": "https://jobicy.com/jobs/171915-client-sales-enterprise-account-executive-2",
+      "source": "jobicy",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connect…"
+    },
+    {
       "id": "34d736ef3e3c8865d0b451bc3672158cb39185d4",
       "title": "Technical Account Manager",
       "company": "Axon",
@@ -248,19 +443,6 @@
       "kept": false,
       "dropReason": "senior",
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
-      "id": "71fea38093220285d3f72d8ce593283cfab1898c",
-      "title": "Aviation Operations & Support",
-      "company": "US Navy",
-      "location": "Kendall, Miami-Dade County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6022090449?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=D261B09D443EE0C7DAD00007754BF03438F61E1E",
-      "source": "adzuna",
-      "track": "marine-national",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Job Title: Aviation Operations & Support (Enlisted) Category / Component: Enlisted • Active Overview Aviation Boatswain’s Mates in Aviation Operations & Suppor…"
     },
     {
       "id": "760530ec2157bbf2402e0720bf1684da8d735610",
@@ -341,58 +523,6 @@
       "snippet": "Recruitment Fraud Alert We’ve learned that scammers are impersonating Commvault team members—including HR and leadership—via email or text. These bad actors ma…"
     },
     {
-      "id": "e76136f5908b387b90e7cbbdd797a55e1df1ec58",
-      "title": "Truck Driver Lease Driver - 2yrs EXP Required - OTR - Avala Express LLC",
-      "company": "Avala Express LLC",
-      "location": "James Island, Charleston County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6022054170?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=3B67612CD3B95BD6D23742E216F798A9E47195D5",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "OTR CDL A - Lease to purchase. We're running a lease-to-purchase program for drivers in all 48 states. Dry van, reefer, and flatbed positions are available. We…"
-    },
-    {
-      "id": "afc3d602b41a0180a00a50b38e4df946f9d88994",
-      "title": "Class A CDL Lease Driver - 2yrs EXP Required - OTR - Avala Express LLC",
-      "company": "Avala Express LLC",
-      "location": "James Island, Charleston County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6022054162?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=1E9E231B6C438365DF8D81DEB9D4F6813ED5D4DF",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "OTR CDL A - Lease to purchase. We're running a lease-to-purchase program for drivers in all 48 states. Dry van, reefer, and flatbed positions are available. We…"
-    },
-    {
-      "id": "63ab6e7dde5b7685868ce12f4e213b99144765e8",
-      "title": "CDL-A Company Driver - 2yrs EXP Required - OTR - Avala Express LLC",
-      "company": "Avala Express LLC",
-      "location": "James Island, Charleston County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6022053656?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=C2C9439844207B1C67D0DCD82440878C09FA558E",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "CDL A OTR Company drivers. We are hiring company drivers from all 48 states. Dry van, reefer or flatbed positions are available. We are offering best terms in …"
-    },
-    {
-      "id": "b3e3685e24bf4efff1a61fa1f7660dc603b15fcc",
-      "title": "Truck Driver Company - 2yrs EXP Required - OTR - Avala Express LLC",
-      "company": "Avala Express LLC",
-      "location": "James Island, Charleston County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6022053641?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=EA2FD679E76853053EEC7172C14D1FBC124C466B",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "CDL A OTR Company drivers. We are hiring company drivers from all 48 states. Dry van, reefer or flatbed positions are available. We are offering best terms in …"
-    },
-    {
       "id": "0ab4aa0ced89115518cd75bc11bff572e875d9b4",
       "title": "A725-PeopleSoft Developer (100% Remote, EST Hours) - Job ID: 7588",
       "company": "Focused HR Solutions",
@@ -419,12 +549,12 @@
       "snippet": "Headquarters: Denver, Colorado Job Description Job Description Remote - US Only, must be a Colorado resident to Apply. Our direct client has an opening for a .…"
     },
     {
-      "id": "1c30b0efacaca3097b5c676bb24d4b130e5625ec",
+      "id": "51bffd301ebd9da9379f0763da3da7f77fedf781",
       "title": "Green Sea Head Start - Assistant Teacher/Bus Monitor",
       "company": "Waccamaw EOC, Inc.",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6022002094?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=05CF3DC10A208589C70B8522021D25FC8180F836",
+      "url": "https://www.adzuna.com/land/ad/6022002094?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=05CF3DC10A208589C70B8522021D25FC8180F836",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -432,12 +562,12 @@
       "snippet": "Job Description Job Description INTRODUCTION : Under general supervision of the Teacher, uses judgment, assists in planning and implementation of center activi…"
     },
     {
-      "id": "61955ac1aa12561ea99f5625a2e36f8fd4f51c29",
+      "id": "9308f121a598007877b1f7a9c33f41676f1b142b",
       "title": "Marine Painter",
       "company": "Bradford Marine",
       "location": "Fort Lauderdale, Broward County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6022002076?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=DE0385AD44957309F318AAEF973195B769AF00EA",
+      "url": "https://www.adzuna.com/land/ad/6022002076?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=DE0385AD44957309F318AAEF973195B769AF00EA",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
@@ -445,12 +575,12 @@
       "snippet": "Job Description Job Description Position Summary: The Paint Technician is responsible for preparing and applying paint and finish coatings to vessels, equipmen…"
     },
     {
-      "id": "6d653ddb7b866412c1f8c29ffd908f82c53a447b",
+      "id": "2bf4aa13e7df56f2fb7a94aa97e60df9566e2265",
       "title": "Small to Mid-Market Benefits- Regional Sales Manager",
       "company": "Amwins",
       "location": "Charleston, Charleston County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6021992033?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D2947E6065D8042127B057180481DFD380A8327D",
+      "url": "https://www.adzuna.com/land/ad/6021992033?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=D2947E6065D8042127B057180481DFD380A8327D",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -458,12 +588,12 @@
       "snippet": "Job Description Job Description Regional Sales Manager Remote — based in the territory, remote for South Carolina residents. Amwins Small to Mid-Market Benefit…"
     },
     {
-      "id": "245fc0a1644f299e7c93e56d83454eae03ae169b",
+      "id": "073025b04fd4cfcdc45ba110e69039a169ffc93c",
       "title": "Hospital Sales Director",
       "company": "HCA Healthcare",
       "location": "Surfside, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6021988242?se=whvd0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=6C12797898E00966AB868BD1CE5C97321391EFA0",
+      "url": "https://www.adzuna.com/land/ad/6021988242?se=ev3kkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=6C12797898E00966AB868BD1CE5C97321391EFA0",
       "source": "adzuna",
       "track": "tech-sales",
       "kept": false,
@@ -471,12 +601,12 @@
       "snippet": "Experience the HCA Healthcare difference where colleagues are trusted, valued members of our healthcare team. Grow your career with an organization committed t…"
     },
     {
-      "id": "7f7cce1a65b1585af90433d227669adc5fc65c48",
+      "id": "c56cb753dc068838dde33d7379fcc70585b68ead",
       "title": "Respiratory Therapist",
       "company": "The Marina Post-Acute",
       "location": "Lake Worth, Palm Beach County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6021947682?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=F6448F58F459338727D19B9F3C7BBA48B27CABBB",
+      "url": "https://www.adzuna.com/land/ad/6021947682?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=F6448F58F459338727D19B9F3C7BBA48B27CABBB",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
@@ -484,30 +614,17 @@
       "snippet": "Job Description Job Description Skilled Nursing Facility | Florida Help Residents Breathe Easier and Live Better We are seeking a skilled and compassionate Reg…"
     },
     {
-      "id": "ec9019f4f7d9f66efc567ad5d1d4b2a443afe8d5",
+      "id": "21ef35c44426d7140485330cae3fff6a02e471e0",
       "title": "Speech Therapist",
       "company": "The Marina Post-Acute",
       "location": "Lake Worth, Palm Beach County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6021947636?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=91A44BA68E5858BE33AE07D2201835EB3654680B",
+      "url": "https://www.adzuna.com/land/ad/6021947636?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=91A44BA68E5858BE33AE07D2201835EB3654680B",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
       "dropReason": "not-marine",
       "snippet": "Job Description Job Description Speech-Language Pathologist (SLP) Skilled Nursing Facility | Florida Make a Meaningful Difference Every Day We are seeking a co…"
-    },
-    {
-      "id": "f1dd3fd8bbef2416d63b8bc3d2fbd3c5ea098892",
-      "title": "Technical Account Manager",
-      "company": "Axon",
-      "location": "Canada; Canada, Ontario - Remote",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8042296003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "senior",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
       "id": "8739143b49852ac354ca101b2649e960595eb2c2",
@@ -1004,19 +1121,6 @@
       "snippet": "Description YOUR ROLE You can't buy product if it's not on the floor, right?! As a part-time stock brand Ambassador, you're an expert at keeping product moving…"
     },
     {
-      "id": "ee65c1700f1941d43dd93634667be1f750b53f88",
-      "title": "Technical Account Manager",
-      "company": "Axon",
-      "location": "Canada, Ontario - Remote",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8200521003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "senior",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
       "id": "0d9d490ac230fd0cedc145ba113d3a807006eae6",
       "title": "AE - Stock Associate - Evening (Off-Hours)",
       "company": "American Eagle Outfitters",
@@ -1290,30 +1394,17 @@
       "snippet": "Enterprise Account Executive, New Business Development Affiliate Marketing / MarTech — Acceleration Partners LOCATION This is a remote, work-from-home role, as…"
     },
     {
-      "id": "4bcaf9c45ceb17e472e0e91eaa1db5181691ec0e",
+      "id": "1f53cd39f388806c97592d41cce1c292cae20944",
       "title": "Port Captain - Ft. Sumter Tours",
       "company": "Aramark",
       "location": "James Island, Charleston County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6021330449?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=0EC6D44827B6BE7F7731381BF8F5055123E44166",
+      "url": "https://www.adzuna.com/land/ad/6021330449?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=0EC6D44827B6BE7F7731381BF8F5055123E44166",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
       "dropReason": "not-marine",
       "snippet": "Job Description Fort Sumter Tours and SpiritLine Cruises are seeking an experienced Port Captain to lead the marine operation for our four-vessel small passeng…"
-    },
-    {
-      "id": "078a7d9b34a5d241fa473c6402efdd53aac3057d",
-      "title": "Aviation Operations & Support",
-      "company": "US Navy",
-      "location": "Ojus, Miami-Dade County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6021320240?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=EB00AF0BD63D3C8CC9CD222069B8D6B43D79AA11",
-      "source": "adzuna",
-      "track": "marine-national",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Job Title: Aviation Operations & Support (Enlisted) Category / Component: Enlisted • Active Overview Aviation Boatswain’s Mates in Aviation Operations & Suppor…"
     },
     {
       "id": "55515a974bd5c259b54f8e684917147374a9488d",
@@ -1353,32 +1444,6 @@
       "kept": false,
       "dropReason": "duplicate",
       "snippet": "Who We Are Popl is defining a new category we call In-Person Go-To-Market. We help revenue teams turn real-world interactions — trade shows, conferences, field…"
-    },
-    {
-      "id": "55515a974bd5c259b54f8e684917147374a9488d",
-      "title": "Sales Development Representative (SDR)",
-      "company": "Popl Co",
-      "location": "Remote — USA",
-      "pay": "",
-      "url": "https://jobicy.com/jobs/171621-sales-development-representative-sdr-6",
-      "source": "jobicy",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "duplicate",
-      "snippet": "Who We Are Popl is defining a new category we call In-Person Go-To-Market. We help revenue teams turn real-world interactions — trade shows, conferences, field…"
-    },
-    {
-      "id": "92bcb817e347fef3409bcffc0f0605d8ec6b4763",
-      "title": "Account Executive - Expansion",
-      "company": "Zone & Co",
-      "location": "Remote — USA",
-      "pay": "",
-      "url": "https://jobicy.com/jobs/171592-account-executive-expansion",
-      "source": "jobicy",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "senior",
-      "snippet": "Zone & Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSu…"
     },
     {
       "id": "8b4dc070b40f4106f5ffa24f6f79fca8177297f5",
@@ -1602,6 +1667,19 @@
       "snippet": "Are you ready to roll up your sleeves and be the heart of your store? Our Sales Associates do more than just run a register — they keep our stores clean, invit…"
     },
     {
+      "id": "f8a8e2886fd4890b50cfae68271829dcb92dc53d",
+      "title": "Store Associate",
+      "company": "CVS Health",
+      "location": "Myrtle Beach, Horry County",
+      "pay": "$15–$18/hour",
+      "url": "https://www.adzuna.com/details/6020870340?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "generic-retail",
+      "snippet": "We’re reimagining health care, making it more affordable, accessible, and connected. At CVS Health®, you’ll be surrounded by passionate colleagues who care dee…"
+    },
+    {
       "id": "31ff54441897522de39967038c524141b3615696",
       "title": "Retail Sales Associate - Full-Time",
       "company": "Burlington",
@@ -1626,19 +1704,6 @@
       "kept": true,
       "dropReason": null,
       "snippet": "Description Are you a motivated and ambitious individual with a passion for sales? Do you thrive in a fast-paced, competitive environment? If so, we have an ou…"
-    },
-    {
-      "id": "0f67ddaa415b5daf199419ee47b3942909f530b0",
-      "title": "Enterprise Account Executive - Bay Area",
-      "company": "Teleport",
-      "location": "Remote — USA",
-      "pay": "",
-      "url": "https://jobicy.com/jobs/171436-enterprise-account-executive-bay-area-3",
-      "source": "jobicy",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "senior",
-      "snippet": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest…"
     },
     {
       "id": "8cde174ea93fa35727ea2fbf12ae31d00dbe0357",
@@ -1810,12 +1875,12 @@
       "snippet": "About the Role Updater is looking for two experienced Sales Development Associates to join us on a contract basis to grow our global satellite distribution net…"
     },
     {
-      "id": "c792f01fa270abf834beb8ff1ce1e60a1a3ff5b1",
+      "id": "83b09a645970a025f8b86d2ee3426f744296c61c",
       "title": "Vacation Ownership Owner Line Sales",
       "company": "Holiday Inn Club Vacations",
       "location": "Myrtle Beach, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6020412670?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=4318D125D6C6FA72A9841B3DB6A95408714680C3",
+      "url": "https://www.adzuna.com/land/ad/6020412670?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=4318D125D6C6FA72A9841B3DB6A95408714680C3",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -2161,6 +2226,19 @@
       "snippet": "As a Banker at Woodforest National Bank, you will serve as a frontline ambassador, delivering the Woodforest Experience. You will focus on building and growing…"
     },
     {
+      "id": "b3b7f18414df9a145e2ea883e2daa5f97a88a87a",
+      "title": "Store Associate",
+      "company": "CVS Health",
+      "location": "South Brunswick, Brunswick County",
+      "pay": "",
+      "url": "https://www.adzuna.com/details/6019917031?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "generic-retail",
+      "snippet": "We're building a world of health around every individual - shaping a more connected, convenient and compassionate health experience. At CVS Health®, you'll be …"
+    },
+    {
       "id": "26e99472aa79e2dc16203953998a2d6222b42896",
       "title": "Sales Development Representative – Outdoor & Active Lifestyle Media",
       "company": "Outside",
@@ -2330,25 +2408,12 @@
       "snippet": "Medical-Surgical Registered Nurse (MedSurg RN) About the Position We are seeking a skilled and dedicated Medical-Surgical Registered Nurse (MedSurg RN) to join…"
     },
     {
-      "id": "a035801b11881526d100f0c0a280d0fc52a36186",
-      "title": "Aviation Operations & Support",
-      "company": "US Navy",
-      "location": "Medley, Miami-Dade County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6019623227?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=A958CA23B3E7B01452D0CFCECA275022330302F4",
-      "source": "adzuna",
-      "track": "marine-national",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Job Title: Aviation Operations & Support (Enlisted) Category / Component: Enlisted • Active Overview Aviation Boatswain’s Mates in Aviation Operations & Suppor…"
-    },
-    {
-      "id": "a88751f9d939606bef18aee1cb7c45eadfeb8782",
+      "id": "dabc30d3293c23e514bed97200e29d37576126a0",
       "title": "Travel Physical Therapist - $1,780 per week",
       "company": "Health Carousel - Travel Allied",
       "location": "Walterboro, Colleton County",
       "pay": "$0–$44.50/hour",
-      "url": "https://www.adzuna.com/land/ad/6019529406?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=4538F4B92621BC74BD93A823935B17DDB792BF76",
+      "url": "https://www.adzuna.com/land/ad/6019529406?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=4538F4B92621BC74BD93A823935B17DDB792BF76",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -2369,12 +2434,12 @@
       "snippet": "Job Description: At Dave & Buster’s/Main Event Entertainment, our Servers serve up great food, drinks, and FUN for all Guests! As a Server, you are relentless …"
     },
     {
-      "id": "570ffe10430810b2fea68e4352e7560a98277984",
+      "id": "654421d60e83f03a24e692b5cdfa765db453aca5",
       "title": "Travel Interventional Radiology Technologist - $2,092 per week",
       "company": "Health Carousel - Travel Allied",
       "location": "Surfside, Horry County",
       "pay": "$0–$108,784/year",
-      "url": "https://www.adzuna.com/land/ad/6019480482?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=E511C5581E720A5798D9D0DAD07805F8B34A5701",
+      "url": "https://www.adzuna.com/land/ad/6019480482?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=E511C5581E720A5798D9D0DAD07805F8B34A5701",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -2442,8 +2507,8 @@
       "url": "https://www.adzuna.com/land/ad/6019377413?se=4ot3ZIoA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=CE16FC1BD7307949A7477EFA15D7567F9C28FE3F",
       "source": "adzuna",
       "track": "quick-cash",
-      "kept": true,
-      "dropReason": null,
+      "kept": false,
+      "dropReason": "dead-link",
       "snippet": "Job Description Job Description Paul Davis Restoration provides professional residential, commercial and industrial emergency restoration services for disaster…"
     },
     {
@@ -2759,30 +2824,17 @@
       "snippet": "Headquarters: United States Critical events happen every day. When severe weather, IT disruptions, power outages, and more occur, it's essential to have a comm…"
     },
     {
-      "id": "c4015fcaced191ee97dd65f8fc7db3df9248c770",
+      "id": "682b1964123d5dfd30dc069d31f8bf478af08205",
       "title": "Travel Physical Therapist - $1,888 per week",
       "company": "GLC On-The-Go",
       "location": "Conway, Horry County",
       "pay": "$0–$98,176/year",
-      "url": "https://www.adzuna.com/land/ad/6018758249?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=B2C6C7F1DB804D76B36E5D1DC21DAEC16D7C0B3D",
+      "url": "https://www.adzuna.com/land/ad/6018758249?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=B2C6C7F1DB804D76B36E5D1DC21DAEC16D7C0B3D",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
       "dropReason": "off-track",
       "snippet": "GLC On-The-Go is seeking a travel Physical Therapist for a travel job in Conway, South Carolina. Job Description & Requirements Specialty: Physical Therapist D…"
-    },
-    {
-      "id": "c884fcd4060549b75d2c79607390f5582aef9c48",
-      "title": "Travel Registered Respiratory Therapist (RRT) - $1,859 per week in Charleston, SC",
-      "company": "Luvo Healthcare",
-      "location": "James Island, Charleston County",
-      "pay": "$89,232/year",
-      "url": "https://www.adzuna.com/details/6018754796?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "marine-chs",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Registered Respiratory Therapist Location: Charleston, SC Agency: Luvo Healthcare Pay: $1,859 per week Shift Information: Nights Contract Duration: 13 Weeks St…"
     },
     {
       "id": "4454cc5b3d095f56dc43cb648aa166368c863b44",
@@ -2796,6 +2848,19 @@
       "kept": false,
       "dropReason": "not-marine",
       "snippet": "Radiology Tech Location: Charleston, SC Agency: Aequor Pay: $2,896 per week Shift Information: Days - 5 days x 8 hours Contract Duration: 13 Weeks Start Date: …"
+    },
+    {
+      "id": "c884fcd4060549b75d2c79607390f5582aef9c48",
+      "title": "Travel Registered Respiratory Therapist (RRT) - $1,859 per week in Charleston, SC",
+      "company": "Luvo Healthcare",
+      "location": "James Island, Charleston County",
+      "pay": "$89,232/year",
+      "url": "https://www.adzuna.com/details/6018754796?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "marine-chs",
+      "kept": false,
+      "dropReason": "not-marine",
+      "snippet": "Registered Respiratory Therapist Location: Charleston, SC Agency: Luvo Healthcare Pay: $1,859 per week Shift Information: Nights Contract Duration: 13 Weeks St…"
     },
     {
       "id": "5841ce307e07dc0ea3de0fdbec4de5f9db670d2a",
@@ -2993,6 +3058,19 @@
       "snippet": "DESCRIPTION The Associate is responsible for completing in-store food and non-food demonstrations. Acquires and maintains knowledge of products represented. Pr…"
     },
     {
+      "id": "227c5c1b77658d86e649b2187baafc86a1985445",
+      "title": "RN - 19812888",
+      "company": "Hca Grand Strand Regional Med Ctr Sc",
+      "location": "Myrtle Beach, Horry County",
+      "pay": "$114,579/year",
+      "url": "https://www.adzuna.com/details/6018320747?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Travel RN - Interventional Radiology Unit Profile Location: Myrtle Beach, SC Unit: Radiology Number of Beds: 400 Unit Specifics: Type of Equipment: GE Digital …"
+    },
+    {
       "id": "e2e2d3514688eb6544e603b7caea62cd931086cf",
       "title": "Travel CVOR Tech - $1,970 per week in Charleston, SC",
       "company": "Luvo Healthcare",
@@ -3045,12 +3123,12 @@
       "snippet": "POSITION OBJECTIVE Under the supervision of the Director of Security and Garage Operations, the Security & Garage Operations Supervisor is required to train an…"
     },
     {
-      "id": "34ab8434ae00bfcf96e8a13b3a7a7de67eae9b41",
+      "id": "ff6ae4b615b2f82097aa89c60c3df48d278cd8ae",
       "title": "Travel Physical Therapist - $2,208 per week",
       "company": "Jackson Therapy Partners",
       "location": "Conway, Horry County",
       "pay": "$0–$114,816/year",
-      "url": "https://www.adzuna.com/land/ad/6018257750?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=6D1A52D9174187219FAA6FE7392C443E91340F0B",
+      "url": "https://www.adzuna.com/land/ad/6018257750?se=kpHzkZ0B8hGf5toOlv_x-g&utm_medium=api&utm_source=ea9765bf&v=6D1A52D9174187219FAA6FE7392C443E91340F0B",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -3058,12 +3136,12 @@
       "snippet": "Jackson Therapy Partners is seeking a travel Physical Therapist for a travel job in Conway, South Carolina. Job Description & Requirements Specialty: Physical …"
     },
     {
-      "id": "05b69c374ced73906e61fcbde9b84584d6850084",
+      "id": "c2035b32fd517b9d38fa8673cc6e4fc72a6916fc",
       "title": "Travel Physical Therapist - $2,208 per week",
       "company": "Jackson Therapy Partners",
       "location": "Conway, Horry County",
       "pay": "$0–$114,816/year",
-      "url": "https://www.adzuna.com/land/ad/6018257750?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=6D1A52D9174187219FAA6FE7392C443E91340F0B",
+      "url": "https://www.adzuna.com/land/ad/6018257750?se=nh_mkZ0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=6D1A52D9174187219FAA6FE7392C443E91340F0B",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -3071,12 +3149,12 @@
       "snippet": "Jackson Therapy Partners is seeking a travel Physical Therapist for a travel job in Conway, South Carolina. Job Description & Requirements Specialty: Physical …"
     },
     {
-      "id": "00c8d1cfad0b37b0fb9bc902c82b324e27bb6c81",
+      "id": "d8e5b1a764aabba58d4d905d67c5d956fa82496f",
       "title": "Travel Physical Therapist - $2,208 per week",
       "company": "Jackson Therapy Partners",
       "location": "Conway, Horry County",
       "pay": "$0–$114,816/year",
-      "url": "https://www.adzuna.com/land/ad/6018257750?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=6D1A52D9174187219FAA6FE7392C443E91340F0B",
+      "url": "https://www.adzuna.com/land/ad/6018257750?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=6D1A52D9174187219FAA6FE7392C443E91340F0B",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3084,12 +3162,12 @@
       "snippet": "Jackson Therapy Partners is seeking a travel Physical Therapist for a travel job in Conway, South Carolina. Job Description & Requirements Specialty: Physical …"
     },
     {
-      "id": "735f73ca4feb7b6e700fc170a9c8f9e8b01bd1f5",
+      "id": "de57d442793fad2807350d050a07d7fbd7d3f925",
       "title": "Travel Med Surg RN - $1,833 per week",
       "company": "American Traveler",
       "location": "Mullins, Marion County",
       "pay": "$0–$95,316/year",
-      "url": "https://www.adzuna.com/land/ad/6018247067?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=0D2BCCD62CE70473C70B0009CC2FA174B402C6BB",
+      "url": "https://www.adzuna.com/land/ad/6018247067?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=0D2BCCD62CE70473C70B0009CC2FA174B402C6BB",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3123,12 +3201,12 @@
       "snippet": "Supervisory Responsibilities Directly or indirectly supervises associates and/or supervisors. Carries out supervisory responsibilities in accordance with the o…"
     },
     {
-      "id": "10e074f95828451fe10472c1da0415e225978764",
+      "id": "83c5e0982db35e300a8daffe99850e9bf82af4e2",
       "title": "Travel Physical Therapist - $1,990 per week",
       "company": "Medical Solutions Allied",
       "location": "Conway, Horry County",
       "pay": "$0–$49.75/hour",
-      "url": "https://www.adzuna.com/land/ad/6018221726?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=48A0D85504193826E8E9E90946D8E67B93CB082D",
+      "url": "https://www.adzuna.com/land/ad/6018221726?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=48A0D85504193826E8E9E90946D8E67B93CB082D",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3136,12 +3214,12 @@
       "snippet": "Medical Solutions Allied is seeking a travel Physical Therapist for a travel job in Conway, South Carolina. Job Description & Requirements Specialty: Physical …"
     },
     {
-      "id": "e13e4394c74f827b8670af9e273ce066473e60f3",
+      "id": "f5670ef4b1f5cbdaec9882a75eef5b37ef3d6ab6",
       "title": "Local Contract Physical Therapist - $38-45 per hour",
       "company": "Medical Solutions Allied",
       "location": "Conway, Horry County",
       "pay": "$38–$45/hour",
-      "url": "https://www.adzuna.com/land/ad/6018216490?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=A0121EA625CDDF73EBC01570E6D0B51A1A198FBD",
+      "url": "https://www.adzuna.com/land/ad/6018216490?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=A0121EA625CDDF73EBC01570E6D0B51A1A198FBD",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3149,12 +3227,12 @@
       "snippet": "Medical Solutions Allied is seeking a local contract Physical Therapist for a local contract job in Conway, South Carolina. Job Description & Requirements Spec…"
     },
     {
-      "id": "722e6de2b6470cd55007b8d47cb7ffa2d4b70db0",
+      "id": "418ecd3c29cea6d4b7d9ee4767e600b55fe8bfc5",
       "title": "Travel Interventional Radiology Technologist - $2,203 per week",
       "company": "Thrive Staffing",
       "location": "Surfside, Horry County",
       "pay": "$0–$114,556/year",
-      "url": "https://www.adzuna.com/land/ad/6018215634?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=2C27B4FAD5799F58CF0B4FF3217B7EC31A3A5B64",
+      "url": "https://www.adzuna.com/land/ad/6018215634?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=2C27B4FAD5799F58CF0B4FF3217B7EC31A3A5B64",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3162,12 +3240,12 @@
       "snippet": "Thrive Staffing is seeking a travel Interventional Radiology Technologist for a travel job in Myrtle Beach, South Carolina. Job Description & Requirements Spec…"
     },
     {
-      "id": "257cf78e9655314d6cd0d736ada361aa1ffa00dd",
+      "id": "fe25b7ea1cac3b9bcc0f1d99d89930c756ba5c8f",
       "title": "Local Contract Inpatient Rehab Physical Therapist - $50 per hour",
       "company": "Catalytic Solutions",
       "location": "Conway, Horry County",
       "pay": "$0–$50/hour",
-      "url": "https://www.adzuna.com/land/ad/6018212475?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=C971ADE064B8306ECF779FF5D84440DD2697E3EB",
+      "url": "https://www.adzuna.com/land/ad/6018212475?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=C971ADE064B8306ECF779FF5D84440DD2697E3EB",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3175,12 +3253,12 @@
       "snippet": "Catalytic Solutions is seeking a local contract Inpatient Physical Therapist for a local contract job in Conway, South Carolina. Job Description & Requirements…"
     },
     {
-      "id": "0dad60efda670cc0066c56eb2ad639fde7ead7af",
+      "id": "17bae614db2a02c35d7b64ec11af1372cecb02cf",
       "title": "Travel Nurse RN - Med Surg - $1,987 per week",
       "company": "Wellspring Nurse Source",
       "location": "Mullins, Marion County",
       "pay": "$0–$103,324/year",
-      "url": "https://www.adzuna.com/land/ad/6018181487?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=86D1AE063B7475FB6AAD9529299BADE2209485AB",
+      "url": "https://www.adzuna.com/land/ad/6018181487?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=86D1AE063B7475FB6AAD9529299BADE2209485AB",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3188,12 +3266,12 @@
       "snippet": "Wellspring Nurse Source is seeking a travel nurse RN Med Surg for a travel nursing job in Mullins, South Carolina. Job Description & Requirements Specialty: Me…"
     },
     {
-      "id": "7efd0b515f91f3fbf87b64dabe3892b1b7e66e95",
+      "id": "7ee348b1d35b0e7b0a7c52d438c632dd45747424",
       "title": "Travel Interventional Radiology Technologist - $2,202 per week",
       "company": "GLC On-The-Go",
       "location": "Surfside, Horry County",
       "pay": "$0–$114,504/year",
-      "url": "https://www.adzuna.com/land/ad/6018155515?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=3C4FBC0822917CFEF3DBAA264B3E7C42CD6C00F8",
+      "url": "https://www.adzuna.com/land/ad/6018155515?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=3C4FBC0822917CFEF3DBAA264B3E7C42CD6C00F8",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3214,12 +3292,12 @@
       "snippet": "Store - MYRTLE BEACH, SC Plan, coordinate, and facilitate events (including kids birthday parties) within a Michaels store to provide a stress-free, fun, and e…"
     },
     {
-      "id": "66253568b8a58d70fa2301caa18dfe2ab90f0734",
+      "id": "b56865cb0ef97a5d7aa805e27f0877dceed733ae",
       "title": "Travel Med Surg RN - $1,886 per week",
       "company": "MedPro Healthcare Staffing",
       "location": "Mullins, Marion County",
       "pay": "$0–$98,072/year",
-      "url": "https://www.adzuna.com/land/ad/6018132507?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=3654527E0BF3D8EBF36D744E3FE9E0CE5E795BF1",
+      "url": "https://www.adzuna.com/land/ad/6018132507?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=3654527E0BF3D8EBF36D744E3FE9E0CE5E795BF1",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3227,12 +3305,12 @@
       "snippet": "MedPro Healthcare Staffing is seeking a travel nurse RN Med Surg for a travel nursing job in Mullins, South Carolina. Job Description & Requirements Specialty:…"
     },
     {
-      "id": "40bd15a2354a56e64152a877b08c0964cc38b810",
+      "id": "7519c54bba15e4ae4861d71a6413c8cafd063fae",
       "title": "School Speech Language Pathologist - $2,237 per week",
       "company": "Jackson HealthPros",
       "location": "Lincolnville, Dorchester County",
       "pay": "$0–$116,324/year",
-      "url": "https://www.adzuna.com/land/ad/6018132291?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=EF9B9052D7239C51E02110360CD17D73A7DE51F8",
+      "url": "https://www.adzuna.com/land/ad/6018132291?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=EF9B9052D7239C51E02110360CD17D73A7DE51F8",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
@@ -3253,17 +3331,30 @@
       "snippet": "Description and Requirements Join Premium Retail Services as a Merchandising Specialist, where you’ll bring top brands to life in stores across your community.…"
     },
     {
-      "id": "bb39fea6c7c501155bd0a02e23eee54241938a54",
+      "id": "375ff162839bb31928c2a56167cb258ab1571395",
       "title": "Travel Inpatient Rehab Physical Therapist - $2,481 per week",
       "company": "Catalytic Solutions",
       "location": "Conway, Horry County",
       "pay": "$0–$129,012/year",
-      "url": "https://www.adzuna.com/land/ad/6018110140?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D8BB83D1316A5E67720DF2D030D6EFA79BEB7FF6",
+      "url": "https://www.adzuna.com/land/ad/6018110140?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=D8BB83D1316A5E67720DF2D030D6EFA79BEB7FF6",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
       "dropReason": "off-track",
       "snippet": "Catalytic Solutions is seeking a travel Inpatient Physical Therapist for a travel job in Conway, South Carolina. Job Description & Requirements Specialty: Phys…"
+    },
+    {
+      "id": "4c05d594ebaf195e1d520ce9ff99baec277405a3",
+      "title": "CDL-A Truck Driver - 6 Months OTR Experience Needed",
+      "company": "Navajo Express",
+      "location": "Whiteville, Columbus County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6018108034?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=64A598662A1721EBC881846A854468082459F0B0",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Job Description Navajo Express is Now Urgently Hiring CDL-A OTR Refrigerated Company Drivers! \\n More Miles. Better Pay. Home Time. Respect. \\n Top Drivers Ear…"
     },
     {
       "id": "23d6583f8ac336d8ee693694bf7796a64bb4c0d2",
@@ -3578,45 +3669,6 @@
       "snippet": "This position is also open to public candidates under announcement CAHN-27-13150894-DE-LLH. You must apply to each announcement separately if you wish to be co…"
     },
     {
-      "id": "35e178e3693da428031c7fcaac736a19f6511cb2",
-      "title": "Sales Representative",
-      "company": "Marigold Financial Group",
-      "location": "",
-      "pay": "",
-      "url": "https://www.linkedin.com/jobs/view/sales-representative-at-marigold-financial-group-4504913941",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "commission-insurance",
-      "snippet": "via LinkedIn. Sales Representative | Remote | PT or FT Career Opportunity Performance-Based | Daily Pay | Full Training Provided Candidates Must Reside in the …"
-    },
-    {
-      "id": "e227e080b848df8b6d5d2ec74d4e46ba1fb1be69",
-      "title": "Assistant/Senior Assistant Director of Regional Recruitment (Tri-State—NYC Metro Region)",
-      "company": "Jobfern",
-      "location": "",
-      "pay": "",
-      "url": "https://1812.7s.ct.ws/job/assistant-senior-assistant-director-of-regional-recruitment-tri-statenyc-metro-region-7a86eb4f",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "junk-listing",
-      "snippet": "via Jobfern. Job Requisition: JR101696 Assistant/Senior Assistant Director of Regional Recruitment (Tri-State—NYC Metro Region) (Open) Job Posting Title: Assis…"
-    },
-    {
-      "id": "9dc706e77ffc8e80d1cf74b7f3df93a73a79e635",
-      "title": "Remote State Inspector",
-      "company": "South Dakota State Government",
-      "location": "",
-      "pay": "$23.56-$24.74 Hourly",
-      "url": "https://www.talent.com/view?id=646466704003566098",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "via Talent.com. PLEASE ATTACH THE ADDITIONAL REQUIREMENTS LISTED AT THE BOTTOM OF THIS PAGE Job ID: 37752 Agency: Public Safety Location:Rapid City, SDSalary: …"
-    },
-    {
       "id": "ce576457c32591c5ee890310063af445f2546170",
       "title": "Inside Account Executive",
       "company": "SHI International",
@@ -3703,8 +3755,8 @@
       "url": "https://www.adzuna.com/land/ad/6017821735?se=7gBjP8H_8RGVte3SUtlshw&utm_medium=api&utm_source=ea9765bf&v=8BB0CDAD7C0BA27C386DA005DC997F1D27B91860",
       "source": "adzuna",
       "track": "quick-cash",
-      "kept": true,
-      "dropReason": null,
+      "kept": false,
+      "dropReason": "dead-link",
       "snippet": "Job Description Job Description Field Marketing Representative | Hourly Pay Bonuses | No Sales Closing Required. Are you the kind of person who enjoys meeting …"
     },
     {
@@ -3721,19 +3773,6 @@
       "snippet": "CT Tech Location: Charleston, SC Agency: Luvo Healthcare Pay: $2,679 per week Shift Information: Nights Contract Duration: 13 Weeks Start Date: ASAP About the …"
     },
     {
-      "id": "35b66c4ab1895fd794b336f1d12c64fc32029f27",
-      "title": "Travel CT Tech - $2,533 per week in Johns Island, SC",
-      "company": "Luvo Healthcare",
-      "location": "Johns Island, Charleston County",
-      "pay": "$121,584/year",
-      "url": "https://www.adzuna.com/details/6017811156?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "marine-chs",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "CT Tech Location: Johns Island, SC Agency: Luvo Healthcare Pay: $2,533 per week Shift Information: Nights Contract Duration: 13 Weeks Start Date: ASAP About th…"
-    },
-    {
       "id": "b4a34d035ab0cf0c717bb0994665abe5e47defdc",
       "title": "Travel Radiology Tech - $2,324 per week in Johns Island, SC",
       "company": "Aequor",
@@ -3745,6 +3784,19 @@
       "kept": false,
       "dropReason": "not-marine",
       "snippet": "Radiology Tech Location: Johns Island, SC Agency: Aequor Pay: $2,324 per week Shift Information: Nights - 12 hours Contract Duration: 13 Weeks Start Date: ASAP…"
+    },
+    {
+      "id": "35b66c4ab1895fd794b336f1d12c64fc32029f27",
+      "title": "Travel CT Tech - $2,533 per week in Johns Island, SC",
+      "company": "Luvo Healthcare",
+      "location": "Johns Island, Charleston County",
+      "pay": "$121,584/year",
+      "url": "https://www.adzuna.com/details/6017811156?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "marine-chs",
+      "kept": false,
+      "dropReason": "not-marine",
+      "snippet": "CT Tech Location: Johns Island, SC Agency: Luvo Healthcare Pay: $2,533 per week Shift Information: Nights Contract Duration: 13 Weeks Start Date: ASAP About th…"
     },
     {
       "id": "3f3b8c0e9c0bc3fa9bcd34fd575df35f02ba7a46",
@@ -3838,12 +3890,12 @@
       "snippet": "About the Position Position/Specialty: MedSurg RN Shift: 3x12s, Nights, 7p-7a Ratios: 1:6-7 Weekend REQ (Y/N), Yes, every other weekend requirement. Holiday Ro…"
     },
     {
-      "id": "3fa87e6b9115fc80443aee324eb585851ce9106e",
+      "id": "ac987717f2e4b48ace0b73678e1aa3081a904ac4",
       "title": "Developmental Behavioral Pediatrician",
       "company": "AMN Healthcare",
       "location": "James Island, Charleston County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6017739958?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=BCE971D5BB76730480C733A7588696AC1DD4A882",
+      "url": "https://www.adzuna.com/land/ad/6017739958?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=BCE971D5BB76730480C733A7588696AC1DD4A882",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
@@ -3851,12 +3903,12 @@
       "snippet": "Job Description & Requirements Developmental Behavioral Pediatrician StartDate: ASAP MUSC – The Medical University of South Carolina Seeks a Developmental-Beha…"
     },
     {
-      "id": "37fe45f95388b5ec521c28028acde46dbe9c6ff1",
+      "id": "3bc5271e68dec017d595ee48d7792ab805e55892",
       "title": "Pediatric Neurology Nurse Practitioner (NP)",
       "company": "AMN Healthcare",
       "location": "James Island, Charleston County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6017739931?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=0F1B5A713F979C85D3E0AC1DADEABDA1B8877B6E",
+      "url": "https://www.adzuna.com/land/ad/6017739931?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=0F1B5A713F979C85D3E0AC1DADEABDA1B8877B6E",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
@@ -3864,12 +3916,12 @@
       "snippet": "Job Description & Requirements Pediatric Neurology Nurse Practitioner or Physician Assistant(NP) StartDate: ASAP Pay Rate: $125000.00 - $135000.00 The Medical …"
     },
     {
-      "id": "15ffd77290594a35f573fc4510a75c0782e15e9e",
+      "id": "9eee6c33d0012d61d063757b21b4bfe3d0628c4e",
       "title": "Pediatric Neurologist",
       "company": "AMN Healthcare",
       "location": "James Island, Charleston County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6017737246?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=182F31E310F7BABB42124EC56E6BDAA4D496FCAD",
+      "url": "https://www.adzuna.com/land/ad/6017737246?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=182F31E310F7BABB42124EC56E6BDAA4D496FCAD",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
@@ -3890,12 +3942,12 @@
       "snippet": "Safe Harbor Marinas, LLC (SHM) is the largest owner and operator of marinas in the world. As a fast-growing company, SHM cultivates a team dynamic of passionat…"
     },
     {
-      "id": "09861c5dd324a98b134872a7bbf7649b901f49c9",
+      "id": "1d5007833ba8cbfd271e4104f9ed346a71a52139",
       "title": "Director of Nursing",
       "company": "Liberty Health",
       "location": "Whiteville, Columbus County",
       "pay": "$110,000–$145,000/year",
-      "url": "https://www.adzuna.com/land/ad/6017627318?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=121A498E1852E40290D09236592480C7FD696A02",
+      "url": "https://www.adzuna.com/land/ad/6017627318?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=121A498E1852E40290D09236592480C7FD696A02",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -3916,12 +3968,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "5f549a52aab301152c5e26ed6b2ddaab67ab803e",
+      "id": "9c29193a58caa387902f994c18ccd0270834de38",
       "title": "Account Manager, Majors",
       "company": "Axon",
-      "location": "Salt Lake City, Utah, United States",
+      "location": "Scottsdale, Arizona, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8037287003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8037288003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -3929,12 +3981,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "9c29193a58caa387902f994c18ccd0270834de38",
+      "id": "5f549a52aab301152c5e26ed6b2ddaab67ab803e",
       "title": "Account Manager, Majors",
       "company": "Axon",
-      "location": "Scottsdale, Arizona, United States",
+      "location": "Salt Lake City, Utah, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8037288003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8037287003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -4163,19 +4215,6 @@
       "snippet": "Who is Trace3 ? Trace3 is a leading Transformative IT Authority, providing unique technology solutions and consulting services to our clients. Equipped with el…"
     },
     {
-      "id": "154dc680c64593b03f0aeda3cac979b6536149fe",
-      "title": "Travel Speech Language Pathologist (SLP) in Walterboro, SC",
-      "company": "Windsor Healthcare Recruitment Group, Inc.",
-      "location": "Walterboro, Colleton County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6017466984?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "marine-chs",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Speech Language Pathologist Location: Walterboro, SC Agency: Windsor Healthcare Recruitment Group, Inc. Pay: Competitive weekly pay (inquire for details) Shift…"
-    },
-    {
       "id": "9c877cbc6f01dd053bd53ea75a0376aa651e9aa8",
       "title": "AI Solutions Architect",
       "company": "Thomson Reuters",
@@ -4215,12 +4254,12 @@
       "snippet": "Provides lifeguard duties; is responsible for safeguarding the lives of persons at the assigned work area; assists with Aquatic training, education, and genera…"
     },
     {
-      "id": "b84fd3011df8f20d285b1191e75c180d8247e6bb",
+      "id": "5f34b722d86e1bfb510ae2301b1f6dfe628b5e0f",
       "title": "Local Contract Interventional Radiology Technologist - $41-48 per hour",
       "company": "Medical Solutions Allied",
       "location": "Surfside, Horry County",
       "pay": "$41–$48/hour",
-      "url": "https://www.adzuna.com/land/ad/6017208038?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D30B978863E8A964D1FDFA5CEFEAAEB8D44C4ACF",
+      "url": "https://www.adzuna.com/land/ad/6017208038?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=D30B978863E8A964D1FDFA5CEFEAAEB8D44C4ACF",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -4254,12 +4293,12 @@
       "snippet": "Thank you for considering Tailscale . If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with …"
     },
     {
-      "id": "30ba2356b6a81f3083bf781e9e4fde1ef27d5c33",
+      "id": "18a3a776881f63033372359ea1a1028ee819e8ca",
       "title": "Travel CT Technologist - $2,013 per week",
       "company": "Medical Solutions Allied",
       "location": "Surfside, Horry County",
       "pay": "$0–$104,676/year",
-      "url": "https://www.adzuna.com/land/ad/6017074688?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=85F3823826975B6BDFCACEFD97097D0FD2993568",
+      "url": "https://www.adzuna.com/land/ad/6017074688?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=85F3823826975B6BDFCACEFD97097D0FD2993568",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -4280,12 +4319,12 @@
       "snippet": "Description Position Overview As a Smart Home Consultant, you will be a sales solutions expert and a brand ambassador for ADT’s 6 million customers. As the key…"
     },
     {
-      "id": "c72fd57c8a6e6419777523693267f39a7a00f8bb",
+      "id": "1ec1a42927fe38e6a919617a61f5694dce7b570f",
       "title": "Full Time Physiatrist Needed",
       "company": "Professional Rehabilitation Service",
       "location": "Myrtle Beach, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6017042112?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D18AC5F746B545D4D7E0867E2AC5193E960FD069",
+      "url": "https://www.adzuna.com/details/6017042112?utm_medium=api&utm_source=ea9765bf",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -4293,12 +4332,12 @@
       "snippet": "We are offering a $5,000 Sign on Bonus for Full-Time Employee(s) Join a thriving privately owned outpatient physical therapy practice located along the beautif…"
     },
     {
-      "id": "25fe714d210b466ff1f911e100e92d201e28d6ac",
+      "id": "1ec1a42927fe38e6a919617a61f5694dce7b570f",
       "title": "Full Time Physiatrist Needed",
       "company": "Professional Rehabilitation Service",
       "location": "Myrtle Beach, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6017042112?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=D18AC5F746B545D4D7E0867E2AC5193E960FD069",
+      "url": "https://www.adzuna.com/details/6017042112?utm_medium=api&utm_source=ea9765bf",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -4345,12 +4384,12 @@
       "snippet": "At Wagepoint , we are on a mission to make small business owners fall in love with payroll. Yes, it’s a lofty ambition, but we’re 700 customers in so far and w…"
     },
     {
-      "id": "2c823c066d4c6aaaa332d535218897847f3e3c12",
+      "id": "cdef4bd405ef39523f03d1566b99df27d35b0e20",
       "title": "Travel Interventional Radiology Technologist - $2,186 per week",
       "company": "Focus Staff",
       "location": "Surfside, Horry County",
       "pay": "$0–$113,672/year",
-      "url": "https://www.adzuna.com/land/ad/6016873843?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=4495137A9C55683C61CBD90FCE4DE56BED26F5F9",
+      "url": "https://www.adzuna.com/land/ad/6016873843?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=4495137A9C55683C61CBD90FCE4DE56BED26F5F9",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -4369,6 +4408,19 @@
       "kept": false,
       "dropReason": "not-marine",
       "snippet": "Freeman Boatworks is looking for a Final Detail Technician to help ensure every Freeman leaves our facility in flawless, delivery-ready condition. If you take …"
+    },
+    {
+      "id": "4c6837e7757b07db2fced91f54596c55fa52e8af",
+      "title": "Cafe Retail Sales Associate - HRC Myrtle Beach",
+      "company": "141 Hard Rock Cafe International Inc",
+      "location": "Myrtle Beach, Horry County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6016844383?se=ev3kkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=88632D69D8492FCB4A9DE6A0B7E74C86D20AD842",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "generic-retail",
+      "snippet": "Job Description Job Description Our team members are the key to our company’s success, and their health and well-being, as well as that of their families, is v…"
     },
     {
       "id": "4d985ec04fcf5cd8d36c3b7f06b7d50fc65e4348",
@@ -4488,12 +4540,12 @@
       "snippet": "About Us: Future is building a personalized guidance system for lifelong health. We help people understand what to do next for their body, goals, and stage of …"
     },
     {
-      "id": "39e77eb71c14dac71a1989e5d250c90e1b577c42",
+      "id": "7bc9a5869a19d9f6954f32a7fb8bae29a0bb6c49",
       "title": "Travel Interventional Radiology Registered Nurse - $2,148 per week",
       "company": "Medical Solutions",
       "location": "Surfside, Horry County",
       "pay": "$0–$111,696/year",
-      "url": "https://www.adzuna.com/land/ad/6016770734?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=A365344CB0EBE686048B2F42709AFD9EE0CFC3D8",
+      "url": "https://www.adzuna.com/land/ad/6016770734?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=A365344CB0EBE686048B2F42709AFD9EE0CFC3D8",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -4501,12 +4553,12 @@
       "snippet": "Medical Solutions is seeking a travel nurse RN Interventional Radiology for a travel nursing job in Myrtle Beach, South Carolina. Job Description & Requirement…"
     },
     {
-      "id": "9380693695ff0a4befc4d79f277cc0684f38d4b6",
+      "id": "d067dc05ed4373b98d33b8ec10c0b9ee4a31c6b2",
       "title": "Travel Interventional Radiology Technologist - $2,189 per week",
       "company": "Jackson HealthPros",
       "location": "Surfside, Horry County",
       "pay": "$0–$113,828/year",
-      "url": "https://www.adzuna.com/land/ad/6016638384?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=33A7C61B9315010D7D8969C5397CC16415E79B95",
+      "url": "https://www.adzuna.com/land/ad/6016638384?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=33A7C61B9315010D7D8969C5397CC16415E79B95",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -4514,12 +4566,12 @@
       "snippet": "Jackson HealthPros is seeking a travel Interventional Radiology Technologist for a travel job in Myrtle Beach, South Carolina. Job Description & Requirements S…"
     },
     {
-      "id": "061f690824b4e898e684c6ce93a2ebf7ce4aa55a",
+      "id": "b5d3fa42baf8a7b5beee8ce9f0670cc94be8d88d",
       "title": "Travel Interventional Radiology Technologist - $2,141 per week",
       "company": "Medical Solutions Allied",
       "location": "Surfside, Horry County",
       "pay": "$0–$111,332/year",
-      "url": "https://www.adzuna.com/land/ad/6016638339?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=391955E2B8A4736362ECE8FDEC14BD6248ABDE66",
+      "url": "https://www.adzuna.com/land/ad/6016638339?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=391955E2B8A4736362ECE8FDEC14BD6248ABDE66",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5073,12 +5125,12 @@
       "snippet": "Job Description Fort Sumter Tours and SpiritLine Cruises are seeking an experienced Port Captain to lead the marine operation for our four-vessel small passeng…"
     },
     {
-      "id": "b897dfdf8e3e09b77c014133a8b287c1a329fd16",
+      "id": "aad5ca0ba00fdf9c10add8b6f50cb58b249bd81b",
       "title": "Local Contract Interventional Radiology Registered Nurse - $41-48 per hour",
       "company": "Medical Solutions",
       "location": "Surfside, Horry County",
       "pay": "$41–$48/hour",
-      "url": "https://www.adzuna.com/land/ad/6016618493?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=2E1B6CD63B1B212417EAC6B775BE76F8C89DC325",
+      "url": "https://www.adzuna.com/land/ad/6016618493?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=2E1B6CD63B1B212417EAC6B775BE76F8C89DC325",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5112,19 +5164,6 @@
       "snippet": "via LinkedIn. Your First Career Move Could Be Your Best One. Graduating soon or just starting your career? Looking for a career that offers more than just an e…"
     },
     {
-      "id": "75cc5d79b7bfd80a129c6f6b9e987116486555dc",
-      "title": "Junior Sales Representative - Work from Home",
-      "company": "Calion Wealth Group",
-      "location": "",
-      "pay": "$50,000–$250,000/year",
-      "url": "https://www.linkedin.com/jobs/view/junior-sales-representative-work-from-home-at-calion-wealth-group-4504634333",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "commission-insurance",
-      "snippet": "via LinkedIn. Junior Life Insurance Sales Representative Location: Remote (United States) Opportunity Type: High-Ticket Sales | Performance-Based Compensation …"
-    },
-    {
       "id": "68eb5e1b9f10bb8a39943f332fb1a74c8a035e94",
       "title": "Sales Development Representative",
       "company": "SHI International",
@@ -5151,19 +5190,6 @@
       "snippet": "Full time About Us Since 1989, SHI International Corp. has helped organizations change the world through technology. We’ve grown every year since, and today we…"
     },
     {
-      "id": "28945d3648c4f51fa2b854873697dbce887d206d",
-      "title": "Entry Level Account Executive",
-      "company": "AppleOne",
-      "location": "Charleston, Charleston County",
-      "pay": "$55,000/year",
-      "url": "https://www.adzuna.com/land/ad/6016607981?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=E273E451EC92B4DBD9CAB63C46ADE7D8D881F739",
-      "source": "adzuna",
-      "track": "marine-chs",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Job Description Job Description Entry-Level Account Executive | Competitive Athletes & Recent Graduates Encouraged to Apply Are you competitive, driven, and mo…"
-    },
-    {
       "id": "06326e44cad3d118a7e764f86470f7c3dba97a5c",
       "title": "Travel Interventional Radiology (IR) - $2,361 per week in Charleston, SC",
       "company": "Windsor Healthcare Recruitment Group, Inc.",
@@ -5177,17 +5203,43 @@
       "snippet": "Interventional Radiology Location: Charleston, SC Agency: Windsor Healthcare Recruitment Group, Inc. Pay: $2,361 per week Start Date: ASAP About the Role: Wind…"
     },
     {
-      "id": "8c6949b299612deb3e6870d3822cf4bba4a64e36",
-      "title": "Travel Medical Laboratory Technician (MLT) - $1,619 per week in Charleston, SC",
+      "id": "93b7be1d0a4e1764453ef110dba6178ea87712ba",
+      "title": "Travel Echo Tech - $2,296 per week in Summerville, SC",
       "company": "Windsor Healthcare Recruitment Group, Inc.",
-      "location": "James Island, Charleston County",
-      "pay": "$77,712/year",
-      "url": "https://www.adzuna.com/details/6016564186?utm_medium=api&utm_source=ea9765bf",
+      "location": "Lincolnville, Dorchester County",
+      "pay": "$110,208/year",
+      "url": "https://www.adzuna.com/details/6016564303?utm_medium=api&utm_source=ea9765bf",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
       "dropReason": "not-marine",
-      "snippet": "Medical Laboratory Technician Location: Charleston, SC Agency: Windsor Healthcare Recruitment Group, Inc. Pay: $1,619 per week Shift Information: Nights - 3 da…"
+      "snippet": "Echo Tech Location: Summerville, SC Agency: Windsor Healthcare Recruitment Group, Inc. Pay: $2,296 per week Shift Information: Days - 5 days x 8 hours Start Da…"
+    },
+    {
+      "id": "1285d9e4b3797506d9302dc1fdc477f2b1a30512",
+      "title": "Travel Histo Tech - $1,801 per week in Charleston, SC",
+      "company": "Windsor Healthcare Recruitment Group, Inc.",
+      "location": "James Island, Charleston County",
+      "pay": "$86,448/year",
+      "url": "https://www.adzuna.com/details/6016563347?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "marine-chs",
+      "kept": false,
+      "dropReason": "not-marine",
+      "snippet": "Histo Tech Location: Charleston, SC Agency: Windsor Healthcare Recruitment Group, Inc. Pay: $1,801 per week Shift Information: Nights - 5 days x 8 hours Start …"
+    },
+    {
+      "id": "c54843b152ec48139dce3385b3e3eae684beac1b",
+      "title": "Travel Interventional Radiology (IR) - $2,574 per week in Charleston, SC",
+      "company": "Windsor Healthcare Recruitment Group, Inc.",
+      "location": "Charleston, Charleston County",
+      "pay": "$123,552/year",
+      "url": "https://www.adzuna.com/details/6016563018?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "marine-chs",
+      "kept": false,
+      "dropReason": "not-marine",
+      "snippet": "Interventional Radiology Location: Charleston, SC Agency: Windsor Healthcare Recruitment Group, Inc. Pay: $2,574 per week Shift Information: Days - 5 days x 8 …"
     },
     {
       "id": "5f0b385c5af45537fe22deddf11e67a130030198",
@@ -5411,12 +5463,12 @@
       "snippet": "Who is Eleos Health ? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked t…"
     },
     {
-      "id": "66a383278b9da43ebe06f49bb1cc3f73ffa86a5b",
+      "id": "4f3f2b63c0767413d930db419fac2a1c168fd9fb",
       "title": "CRNA / Anesthesiology / South Carolina / Locum or Permanent / CRNA: Certified Registered Nurse Anesthetist Job",
       "company": "Palm Health Resources",
       "location": "Myrtle Beach, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6015988761?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=2C02FCCF45E66867A430345963CBF7CAB913751F",
+      "url": "https://www.adzuna.com/land/ad/6015988761?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=2C02FCCF45E66867A430345963CBF7CAB913751F",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5424,12 +5476,12 @@
       "snippet": "Coastal SC CRNA Position Now Available Full-time CRNA opportunity now available at a community hospital in Beautiful Coastal South Carolina. Bread & Butter cas…"
     },
     {
-      "id": "d80a9cbde94dbdaac72a0fc58fdccd00ab5e0080",
+      "id": "9659984124ad5c35479195d9f623da3154bfdd10",
       "title": "NP / Pediatrics / South Carolina / Permanent / Pediatric Neurology Nurse Practitioner or Physician Assistant (NP/PA) Job",
       "company": "AMN Healthcare, Inc.",
       "location": "Jericho, Charleston County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6015988054?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=07DE6B978A6CACED582DF464AAA7D33A8407FA10",
+      "url": "https://www.adzuna.com/land/ad/6015988054?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=07DE6B978A6CACED582DF464AAA7D33A8407FA10",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
@@ -5437,12 +5489,12 @@
       "snippet": "Job Description & Requirements Pediatric Neurology Nurse Practitioner or Physician Assistant (NP/PA) StartDate: ASAP Pay Rate: $125000.00 - $135000.00 The Medi…"
     },
     {
-      "id": "4032388d2d46582921c594e818fb16b6e8b8aab1",
+      "id": "a8fd97d0e96bdc2831c8fde63c94f136564c75c1",
       "title": "NP / Physical Medicine and Rehab / South Carolina / Permanent / NP or PA - Pain Management Job",
       "company": "www.flexdox.com",
       "location": "Myrtle Beach, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6015987875?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=3FEE6BE879581C72F8D7B20E040C2181FEEF0B53",
+      "url": "https://www.adzuna.com/land/ad/6015987875?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=3FEE6BE879581C72F8D7B20E040C2181FEEF0B53",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5450,12 +5502,12 @@
       "snippet": "We are excited to invite a talented Nurse Practitioner or Physician Assistant to join our dynamic team in Myrtle Beach, SC! If you are passionate about providi…"
     },
     {
-      "id": "489f8a71aee8343e990c61c1e31e54e34760118d",
+      "id": "3e77785d63dceba3254f45c868f2480bbf634f68",
       "title": "FNP Need Near North Myrtle Beach, South Carolina Job",
       "company": "Arch",
       "location": "Sunset Harbor, Brunswick County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6015984354?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D2D1A27EB1CD9B92CE8B6A24B4DEBCB58C9FB8B0",
+      "url": "https://www.adzuna.com/land/ad/6015984354?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=D2D1A27EB1CD9B92CE8B6A24B4DEBCB58C9FB8B0",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5528,12 +5580,12 @@
       "snippet": "Want to help pets live their best lives? We’re proud to be where the pets go and where the pet people go. If you want to make a real difference, create an exci…"
     },
     {
-      "id": "f5550d26f47605306680b1c15782e3b3264dc281",
+      "id": "eb45cea3bfa4318db775e66bce8cfb5dc8100925",
       "title": "Registered Nurse (RN) - Certified Home Health - earn $58.67 per point",
       "company": "connectRN",
       "location": "Carolina Forest, Horry County",
       "pay": "$122,033/year",
-      "url": "https://www.adzuna.com/land/ad/6015527082?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=0545A2F1C69C0591CD257161874EFE38E1FD9CF0",
+      "url": "https://www.adzuna.com/land/ad/6015527082?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=0545A2F1C69C0591CD257161874EFE38E1FD9CF0",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5554,12 +5606,12 @@
       "snippet": "If you've sold solar, home services, or door-to-door, you already know how to build trust fast and move past a no. The Freidin Agency has remote openings in My…"
     },
     {
-      "id": "e9ff3ea0c80ecd6b2a2834d87d985325c7b538e9",
+      "id": "e240ef84772858c308750bfcb92861ab24197a5a",
       "title": "Registered Nurse Cardio",
       "company": "Low Country Cardiology",
       "location": "Moncks Corner, Berkeley County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6015252790?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=06237EDBB967681EAE2B61D8C1E65552D2EEAEBA",
+      "url": "https://www.adzuna.com/land/ad/6015252790?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=06237EDBB967681EAE2B61D8C1E65552D2EEAEBA",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5567,12 +5619,12 @@
       "snippet": "Experience the HCA Healthcare difference where colleagues are trusted, valued members of our healthcare team. Grow your career with an organization committed t…"
     },
     {
-      "id": "3957d7a38d294177a680672cdf93971402e3d12e",
+      "id": "24a6bd1ec93dffa2c41b129a5c98bba10637baf3",
       "title": "Registered Nurse Cardio",
       "company": "Low Country Cardiology",
       "location": "Charleston Air Force Base, Charleston County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6015252791?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=6ED4880005C8FD6B993E6E4F112E7F09C73C1EC9",
+      "url": "https://www.adzuna.com/land/ad/6015252791?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=6ED4880005C8FD6B993E6E4F112E7F09C73C1EC9",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -5736,6 +5788,19 @@
       "snippet": "via Talents By Vaia. Upgrade to the Tech Frameworks What Interviews Actually ProbeModern Java, Spring Boot, Spring Security, REST, JPA, microservices, Docker, …"
     },
     {
+      "id": "61c1a0e8a8bb4c3bb9858f8b9e62e687ff1ae487",
+      "title": "Former Athletes looking to get into Sales",
+      "company": "NoLimit Financial Group",
+      "location": "",
+      "pay": "$86,400–$136,875/year",
+      "url": "https://www.linkedin.com/jobs/view/former-athletes-looking-to-get-into-sales-at-nolimit-financial-group-4499603731",
+      "source": "jsearch",
+      "track": "tech-sales",
+      "kept": true,
+      "dropReason": null,
+      "snippet": "via LinkedIn. The ideal candidate is a motivated, well-organized individual who has a deep understanding of prospecting and developing strong relationships wit…"
+    },
+    {
       "id": "65ce49dd85b5fc649b1464b26ba27954227a4acf",
       "title": "SUPERVISORY POLICE OFFICER",
       "company": "Commander, Navy Installations Command",
@@ -5760,32 +5825,6 @@
       "kept": false,
       "dropReason": "far-shore-job",
       "snippet": "This position is assigned to the Non-Appropriated Fund (NAF) Fitness, Sports, and Deployed Support Branch; Fleet Readiness; Commander, Navy Installations Comma…"
-    },
-    {
-      "id": "6f6fff5d78d0f5acb445f62e64aea6c1037076c6",
-      "title": "Entry Level Life Insurance Associate - Remote (Training Provided)",
-      "company": "Jobfern",
-      "location": "",
-      "pay": "",
-      "url": "https://1812.7s.ct.ws/job/entry-level-life-insurance-associate-remote-training-provided-9a431b5e",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "junk-listing",
-      "snippet": "via Jobfern. No experience required | Remote | Commission-based You've spent years building someone else's future. This is a chance to build your own. reputed …"
-    },
-    {
-      "id": "61c1a0e8a8bb4c3bb9858f8b9e62e687ff1ae487",
-      "title": "Former Athletes looking to get into Sales",
-      "company": "NoLimit Financial Group",
-      "location": "",
-      "pay": "$86,400–$136,875/year",
-      "url": "https://www.linkedin.com/jobs/view/former-athletes-looking-to-get-into-sales-at-nolimit-financial-group-4499603731",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": true,
-      "dropReason": null,
-      "snippet": "via LinkedIn. The ideal candidate is a motivated, well-organized individual who has a deep understanding of prospecting and developing strong relationships wit…"
     },
     {
       "id": "25ad85da07299de23cd04545622031baf5a633eb",
@@ -5827,12 +5866,12 @@
       "snippet": "The Lindy Renaissance Charleston Hotel - Kitchen Supervisor Join Our Team as a Kitchen Supervisor! The Kitchen Supervisor is the culinary captain, keeping the …"
     },
     {
-      "id": "0a6455177257fc64125c5291367cac731f27a6c8",
+      "id": "4e7bb619c267fe0650560a9d5779aac242033a13",
       "title": "Assistant Supervisor Patrol Captain",
       "company": "TowBoatU.S. Ft. Lauderdale",
       "location": "Pompano Beach, Broward County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6015013578?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=4ABE4D2017FD96506764693741C179C69A4AB907",
+      "url": "https://www.adzuna.com/land/ad/6015013578?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=4ABE4D2017FD96506764693741C179C69A4AB907",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
@@ -5879,12 +5918,12 @@
       "snippet": "Headquarters: Shawnee, Kansas Job Description Job Description Sales & Marketing Specialist About the Role Rigdon is a growing residential and commercial mainte…"
     },
     {
-      "id": "36007dcdb6c838d992b395b8244cf94a0e81abeb",
+      "id": "cc611c129bdf0c9e5faa811f5206d38161638b3f",
       "title": "Director of Sales",
       "company": "Shell Bay Club & Resort",
       "location": "Hallandale, Broward County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6012531081?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=3630DEB9F9D228634DABF35ADCFC8067B923D2A3",
+      "url": "https://www.adzuna.com/land/ad/6012531081?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=3630DEB9F9D228634DABF35ADCFC8067B923D2A3",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
@@ -5892,12 +5931,12 @@
       "snippet": "Job Description Job Description Company Description Along Florida’s Gold Coast, immaculate sandy beaches stretch endlessly along the Atlantic Ocean, as if stan…"
     },
     {
-      "id": "bf07961e8aaeb615e63cc974b4bb8b3ee63aa878",
+      "id": "e1bce9d5b10709ac7f35d07f91194415aeb5f308",
       "title": "Electrician",
       "company": "Quality service improvements",
       "location": "Coral Springs, Broward County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6012520901?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=7BE2E7490D97BBCF025C0B1101C4D6A5DBEFDF9B",
+      "url": "https://www.adzuna.com/land/ad/6012520901?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=7BE2E7490D97BBCF025C0B1101C4D6A5DBEFDF9B",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
@@ -5983,12 +6022,12 @@
       "snippet": "To be considered for this position, applications must be filled out completely and contain all employment history. Any gaps in employment greater than 6 months…"
     },
     {
-      "id": "c04233660e6de5937e661b1c69c1c9d16b4d5308",
+      "id": "99f9adf6c92ef9dfe8ae841b83a4ea1c2bb28524",
       "title": "Radiation Therapist - Travel Job",
       "company": "Jackson HealthPros",
       "location": "Little River, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6012340451?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=8A88C1E63D709287676B204EF1E43620054889AB",
+      "url": "https://www.adzuna.com/land/ad/6012340451?se=kpHzkZ0B8hGf5toOlv_x-g&utm_medium=api&utm_source=ea9765bf&v=8A88C1E63D709287676B204EF1E43620054889AB",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -5996,12 +6035,12 @@
       "snippet": "Join a fast-paced team at an area hospital where your expertise as a Radiation Therapist will directly impact lives. From administering targeted treatments to …"
     },
     {
-      "id": "8b07891902f51a4eae9b92623a63ebe9327179cc",
+      "id": "340a8bbf0026ceabcb06e2bdf3a395aab627cd6e",
       "title": "Radiation Therapist - Travel Job",
       "company": "Jackson HealthPros",
       "location": "Little River, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6012340451?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=8A88C1E63D709287676B204EF1E43620054889AB",
+      "url": "https://www.adzuna.com/land/ad/6012340451?se=nh_mkZ0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=8A88C1E63D709287676B204EF1E43620054889AB",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -6204,19 +6243,6 @@
       "snippet": "MKS2 Technologies , LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Securi…"
     },
     {
-      "id": "8c3fa5525c12b8c8c640b11b2c953b0de520def9",
-      "title": "Part-Time Remote Appointment Setter (Mon-Thu, Mornings)",
-      "company": "GM365 Services Group, Inc.",
-      "location": "",
-      "pay": "$18.50 per hour",
-      "url": "https://jooble.org/jdp/-5995300063311486677",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "via Jooble. Job Description Job Description Position Description: Part-Time Remote Appointment Setter (Mon–Thu, Mornings)Sep 22, 2026 ·Gro365 is hiring a part-…"
-    },
-    {
       "id": "53f5c43d1710d3b278aec72019b0d9551e533ec4",
       "title": "Bell/Valet Attendant",
       "company": "Wentworth Mansion",
@@ -6228,19 +6254,6 @@
       "kept": true,
       "dropReason": null,
       "snippet": "The Wentworth Mansion is looking for a bell/valet attendant to join our outstanding team. From a cheerful greeting as guests arrive at the hotel to a sincere t…"
-    },
-    {
-      "id": "0a61a96ce316897fcc14f673300c60b5ef1b365a",
-      "title": "Med-Surg Registered Nurse",
-      "company": "MedPro Staffing",
-      "location": "Georgetown, Georgetown County",
-      "pay": "$103,272/year",
-      "url": "https://www.adzuna.com/land/ad/6011494755?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=2FC51C8D639F937D2BFFD17A24FC759674C089C3",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Job Description Job Description MedPro Healthcare Staffing , a Joint Commission-certified staffing agency, is seeking a quality Med-Surg registered nurse (RN) …"
     },
     {
       "id": "d446858377df988855620ac2db9f4a27eae650cb",
@@ -6308,19 +6321,6 @@
       "snippet": "At H1 , we believe access to the best healthcare information is a basic human right. Our mission is to provide a platform that can optimally inform every docto…"
     },
     {
-      "id": "32aacd6aad7b4aa4fbe05c6686192a7a2ec3f5ed",
-      "title": "Licensed Practical Nurse (LPN) - Certified Home Health - earn $48.40 per point",
-      "company": "connectRN",
-      "location": "Conway, Horry County",
-      "pay": "$100,672/year",
-      "url": "https://www.adzuna.com/land/ad/6011398127?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D30E98E0517215B9AF9A00C48B0E36F207929258",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "connectRN is Your Perfect Side Hustle: Certified Home Health Licensed Practical Nurse Do you have 1 year of certified home health experience as an LPN? Are you…"
-    },
-    {
       "id": "53a061ff92a93e411543fdfad0366d3eaf1c0681",
       "title": "PT Key Holder Sales Associate",
       "company": "KnitWell Group",
@@ -6384,6 +6384,19 @@
       "kept": false,
       "dropReason": "generic-retail",
       "snippet": "Disney store and DisneyStore.com are the retail merchandising arms of Disney Parks, Experiences and Products, the business segment of The Walt Disney Company (…"
+    },
+    {
+      "id": "4033e081cbe9dbeaf482f2ed9cf396a63ed81b8c",
+      "title": "Med-Surg Registered Nurse",
+      "company": "MedPro Staffing",
+      "location": "Mullins, Marion County",
+      "pay": "$108,971/year",
+      "url": "https://www.adzuna.com/land/ad/6011205872?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=4E3A00B38CA600E86D39FD986033FFFD2E0DED70",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Job Description Job Description MedPro Healthcare Staffing , a Joint Commission-certified staffing agency, is seeking a quality Med-Surg registered nurse (RN) …"
     },
     {
       "id": "982cf8cae218902d18b32d1eafeb6809365ea939",
@@ -6503,12 +6516,12 @@
       "snippet": "Description Job Description Position: LC1612231357 Job: 60631357 - Medical Surgical Technician - Coast Description: Responsibilities: Maintains a professional …"
     },
     {
-      "id": "1e203f026c0b0c9d6edfb5bd58aa7f50934b1a85",
+      "id": "ee05eac3cb251fff3b6767791c039cc822efcd04",
       "title": "Physician / Physical Medicine and Rehab / South Carolina / Permanent / PM&R Staff Physiatrist SC, southwest of Wilmington, NC Full-time Job",
       "company": "Britt Medical Search",
       "location": "Little River, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6010847518?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=6BB88AFDC9E25E7ACDF53A97229793F4D25F71DC",
+      "url": "https://www.adzuna.com/land/ad/6010847518?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=6BB88AFDC9E25E7ACDF53A97229793F4D25F71DC",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -6566,32 +6579,6 @@
       "kept": true,
       "dropReason": null,
       "snippet": "via CampusReel. Position Overview Are you a motivated student 18 years or older looking to earn money while developing marketing, communication, and leadership…"
-    },
-    {
-      "id": "81b0abe022cecdabb966c4039b17ec2a8b454302",
-      "title": "Remote Sales with Career Growth Opportunity",
-      "company": "Eaton Insurance Group",
-      "location": "",
-      "pay": "$80,000–$160,000/year",
-      "url": "https://www.linkedin.com/jobs/view/remote-sales-with-career-growth-opportunity-at-eaton-insurance-group-4503390292",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "commission-insurance",
-      "snippet": "via LinkedIn. About the job 🚨 LIMITED OPENINGS — REMOTE SALES Build a career with more upside. Eaton Insurance Group is expanding nationwide and looking for a…"
-    },
-    {
-      "id": "4dd3e5db6de65766802e4959879035865ff74951",
-      "title": "Remote Sales with Career Growth Opportunity",
-      "company": "Eaton Insurance Group",
-      "location": "",
-      "pay": "$80,000–$160,000/year",
-      "url": "https://www.linkedin.com/jobs/view/remote-sales-with-career-growth-opportunity-at-eaton-insurance-group-4503390253",
-      "source": "jsearch",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "commission-insurance",
-      "snippet": "via LinkedIn. About the job Build Your Career Before You Graduate Eaton Insurance Group is expanding its nationwide sales organization and seeking motivated co…"
     },
     {
       "id": "b3c31d4550af21bbb81b69e12f371f8314d4d197",
@@ -6958,12 +6945,12 @@
       "snippet": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing th…"
     },
     {
-      "id": "b37a83c01574b7b7905ee8effceb59f5836b65dd",
+      "id": "6465f747e3cb573d9872fe71a93d4c6d13f74baf",
       "title": "Travel Physical Therapist - $2,912 per week",
       "company": "Jackson Therapy Partners",
       "location": "Surfside, Horry County",
       "pay": "$0–$151,424/year",
-      "url": "https://www.adzuna.com/land/ad/6010158865?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=B82A247F144A39F97DE8A0CE79A5474E5B110184",
+      "url": "https://www.adzuna.com/land/ad/6010158865?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=B82A247F144A39F97DE8A0CE79A5474E5B110184",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -7010,19 +6997,6 @@
       "snippet": "*Travel readiness:* Able to commit to heavy regional travel, with a valid driver's license and flexibility on the road. Pay: $59,400.00 - $71,700.00 per year. …"
     },
     {
-      "id": "9d967ace7afae9e7fb36491d1c2abe309d7dbfcb",
-      "title": "Travel Surgical Tech - $1,490 per week in Charleston, SC",
-      "company": "Zack Group Healthcare",
-      "location": "James Island, Charleston County",
-      "pay": "$71,534/year",
-      "url": "https://www.adzuna.com/details/6010142664?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "marine-chs",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Surgical Tech Location: Charleston, SC Agency: Zack Group Healthcare Pay: $1,490 per week Shift Information: Days - 4 days x 10 hours Contract Duration: 13 Wee…"
-    },
-    {
       "id": "4a8b94b956c2cfa719577e9904f0f36aca5d0da1",
       "title": "Travel Physical Therapist (PT) - $2,712 to $2,912 per week in Myrtle Beach, SC",
       "company": "Jackson Therapy Partners",
@@ -7036,17 +7010,17 @@
       "snippet": "Physical Therapist Location: Myrtle Beach, SC Agency: Jackson Therapy Partners Pay: $2,712 to $2,912 per week Shift Information: 5 days x 8 hours Contract Dura…"
     },
     {
-      "id": "8837812f5bcebea42b538d82263f5d29aca76bc2",
-      "title": "AUTOMOTIVE TIRE TECHNICIANS",
-      "company": "Mavis Tire Supply",
-      "location": "Pawleys Island, Georgetown County",
-      "pay": "$36,000–$43,000/year",
-      "url": "https://www.adzuna.com/land/ad/6010076550?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=96BBA1DB22E513FA14C3C84407FF6CA2CE4EAABA",
+      "id": "664290b9a5e4dcbd7cd240af0c2ebee0c173a331",
+      "title": "Travel Physical Therapist (PT) - $2,712 to $2,912 per week in Myrtle Beach, SC",
+      "company": "AlliedTravelCareers",
+      "location": "Carolina Forest, Horry County",
+      "pay": "$130,188–$139,788/year",
+      "url": "https://www.adzuna.com/details/6010132224?utm_medium=api&utm_source=ea9765bf",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
       "dropReason": "off-track",
-      "snippet": "Job Description Job Description Start Strong with Mavis: Eligible Automotive Tire Technicians receive weekly bonuses up to $800. Mavis Tire & Brakes at Discoun…"
+      "snippet": "Physical Therapist Location: Myrtle Beach, SC Agency: Jackson Therapy Partners Pay: $2,712 to $2,912 per week Shift Information: 5 days x 8 hours Contract Dura…"
     },
     {
       "id": "b2471a6940a6f8bce27163348263868ba5d54396",
@@ -7426,25 +7400,12 @@
       "snippet": "Full time Agency Dept of Transportation Division Job Classification Title Marine Mechanic (S) Position Number Grade NC08 About Us It’s the mission of the NC De…"
     },
     {
-      "id": "610f7efc82321cb7b35ce65b5fe708da487f0e0f",
-      "title": "Travel Physical Therapist (PT) in Charleston, SC",
-      "company": "Concentric Healthcare Staffing",
-      "location": "James Island, Charleston County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6009133255?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "marine-chs",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Physical Therapist Location: Charleston, SC Agency: Concentric Healthcare Staffing Pay: Competitive weekly pay (inquire for details) Shift Information: 8 hours…"
-    },
-    {
-      "id": "9b392b9df4f8c74dc9b84b270c05a5925f85f657",
+      "id": "353eee967096231c75aca9713f342aff1c3dbe44",
       "title": "MEMBER ACCOMMODATIONS - NIGHT AUDITOR",
       "company": "Fisher Island Club",
       "location": "Miami Beach, Miami-Dade County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6009095308?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=5D4136A19CCC2B920E28AF9E72447E48764CE2D4",
+      "url": "https://www.adzuna.com/land/ad/6009095308?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=5D4136A19CCC2B920E28AF9E72447E48764CE2D4",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
@@ -7452,12 +7413,12 @@
       "snippet": "Job Description Job Description Are you a hospitality professional with experience in Hospitality and have a love for hospitality and genuinely exceeding expec…"
     },
     {
-      "id": "94680868f2a5702bd3b41b9b4436fa9136c9fc8b",
+      "id": "d5b22e5ad74ca9c36bab9b13c4c00e2ae7433ff1",
       "title": "SPA AND WELLNESS CONCIERGE",
       "company": "Fisher Island Club",
       "location": "Miami Beach, Miami-Dade County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6009089301?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=06272A487CBBBB72F6D06140090EF704E3FBEFD2",
+      "url": "https://www.adzuna.com/land/ad/6009089301?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=06272A487CBBBB72F6D06140090EF704E3FBEFD2",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
@@ -7517,12 +7478,12 @@
       "snippet": "Physical Therapist Location: Georgetown, SC Agency: Jackson Therapy Partners Pay: $1,806 to $2,006 per week Shift Information: Days - 5 days x 8 hours Contract…"
     },
     {
-      "id": "7ca3d2b41d070d69d4f6fc61288fc8882712cf76",
+      "id": "66b3d8bb042f7da7bef11f8c016350b6528d2713",
       "title": "Travel Physical Therapist - $2,006 per week",
       "company": "Jackson Therapy Partners",
       "location": "Georgetown, Georgetown County",
       "pay": "$0–$104,312/year",
-      "url": "https://www.adzuna.com/land/ad/6009072494?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
+      "url": "https://www.adzuna.com/land/ad/6009072494?se=kpHzkZ0B8hGf5toOlv_x-g&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -7530,12 +7491,12 @@
       "snippet": "Jackson Therapy Partners is seeking a travel Skilled Nursing Facility (SNF) Physical Therapist for a travel job in Georgetown, South Carolina. Job Description …"
     },
     {
-      "id": "176d6bce6a8ad87024dbbfaaf4150e3d6ef7a67f",
+      "id": "273fd988b4fcbe2c009502614b962d4932f9cc57",
       "title": "Travel Physical Therapist - $2,006 per week",
       "company": "Jackson Therapy Partners",
       "location": "Georgetown, Georgetown County",
       "pay": "$0–$104,312/year",
-      "url": "https://www.adzuna.com/land/ad/6009072494?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
+      "url": "https://www.adzuna.com/land/ad/6009072494?se=nh_mkZ0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -7543,12 +7504,12 @@
       "snippet": "Jackson Therapy Partners is seeking a travel Skilled Nursing Facility (SNF) Physical Therapist for a travel job in Georgetown, South Carolina. Job Description …"
     },
     {
-      "id": "4f175cd911b52c77faab67ca74962811bba412b1",
+      "id": "b8d61804fb0100e03cb8d7639f8bac515b02a4bc",
       "title": "Travel Physical Therapist - $2,006 per week",
       "company": "Jackson Therapy Partners",
       "location": "Georgetown, Georgetown County",
       "pay": "$0–$104,312/year",
-      "url": "https://www.adzuna.com/land/ad/6009072494?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
+      "url": "https://www.adzuna.com/land/ad/6009072494?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -7556,12 +7517,12 @@
       "snippet": "Jackson Therapy Partners is seeking a travel Skilled Nursing Facility (SNF) Physical Therapist for a travel job in Georgetown, South Carolina. Job Description …"
     },
     {
-      "id": "a18e22da8b57ea108561fb9810c4d9997f7148b0",
+      "id": "40adcf4f83f727352ca964ff2be255aa7f66ec02",
       "title": "Travel Physical Therapist - $2,006 per week",
       "company": "Jackson Therapy Partners",
       "location": "Georgetown, Georgetown County",
       "pay": "$0–$104,312/year",
-      "url": "https://www.adzuna.com/land/ad/6009072494?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
+      "url": "https://www.adzuna.com/land/ad/6009072494?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=58D2BABB30348E87E4764397D97F33B48F5B01F3",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -7608,12 +7569,12 @@
       "snippet": "Communicate with yacht owners, brokers and guests. Greet guests and coordinate boarding and accommodations. Assist with docking, marina reservations and yacht……"
     },
     {
-      "id": "a53dc65607c8f3141d0187db22b8a54694cef901",
+      "id": "8992c36dde0a05bbf9d2ad58441b4701659a5f21",
       "title": "Travel Outpatient Physical Therapist - $2,097 per week",
       "company": "AMN Healthcare Allied",
       "location": "Whiteville, Columbus County",
       "pay": "$0–$109,044/year",
-      "url": "https://www.adzuna.com/land/ad/6008911309?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=CA09E7F6F9EA81423A6D9AFCCA0925FF8A92DEBE",
+      "url": "https://www.adzuna.com/land/ad/6008911309?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=CA09E7F6F9EA81423A6D9AFCCA0925FF8A92DEBE",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -7650,7 +7611,7 @@
       "id": "1070ed8348f406bc95a7cd5017d62ba153faa753",
       "title": "SDR",
       "company": "Enumerate",
-      "location": "Remote — Tampa, FL",
+      "location": "Remote — Tampa, FL (+1 more)",
       "pay": "$70,000 - $100,000 a year",
       "url": "https://www.simplyhired.com/job/s0wIqbEXIdz73obXGin3Y_yY1wLR3cfuJxSwGab9udn6C8JPLGYE1A",
       "source": "simplyhired",
@@ -7712,19 +7673,6 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "1344d4fc7612eaccb48239eadd59ba127eb5a201",
-      "title": "Account Executive, Mid City (Northeast)",
-      "company": "Axon",
-      "location": "Boston, Massachusetts, United States",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8207429003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "needs-experience",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
       "id": "4fd89173b93b88d07225f9805ad2e04e8a708ac4",
       "title": "Account Executive, Mid City (Northeast)",
       "company": "Axon",
@@ -7738,12 +7686,25 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "3c44228b2e7cba53e801c70442b4641b471a19ba",
+      "id": "1344d4fc7612eaccb48239eadd59ba127eb5a201",
+      "title": "Account Executive, Mid City (Northeast)",
+      "company": "Axon",
+      "location": "Boston, Massachusetts, United States",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8207429003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "needs-experience",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "9898ac816035044ce6287e2c0a3fec35425a1a45",
       "title": "Account Executive, Mid City (Southeast)",
       "company": "Axon",
-      "location": "Florida-Remote",
+      "location": "Columbia, South Carolina, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8222980003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8222973003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -7777,29 +7738,16 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "9898ac816035044ce6287e2c0a3fec35425a1a45",
+      "id": "3c44228b2e7cba53e801c70442b4641b471a19ba",
       "title": "Account Executive, Mid City (Southeast)",
       "company": "Axon",
-      "location": "Columbia, South Carolina, United States",
+      "location": "Florida-Remote",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8222973003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8222980003",
       "source": "ats",
       "track": "office",
       "kept": false,
       "dropReason": "senior",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
-      "id": "c00b7267e961878be6f7e40967d284cf66961b63",
-      "title": "Account Executive, Small City",
-      "company": "Axon",
-      "location": "Scottsdale, Arizona, United States",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8207548003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "needs-experience",
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
@@ -7809,6 +7757,19 @@
       "location": "Boston, Massachusetts, United States",
       "pay": "",
       "url": "https://job-boards.greenhouse.io/axon/jobs/8207568003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "needs-experience",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "c00b7267e961878be6f7e40967d284cf66961b63",
+      "title": "Account Executive, Small City",
+      "company": "Axon",
+      "location": "Scottsdale, Arizona, United States",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8207548003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -7842,12 +7803,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "ac4c70c86f5657ab9e2b06ba55116f205770e390",
+      "id": "ad1bc13d35a26e2d39c8e04b601f400ac65ab5e6",
       "title": "Cost Accountant",
       "company": "Axon",
-      "location": "New York-Office(27th St)",
+      "location": "Scottsdale, Arizona, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8203642003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8203403003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -7855,12 +7816,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "ad1bc13d35a26e2d39c8e04b601f400ac65ab5e6",
+      "id": "ac4c70c86f5657ab9e2b06ba55116f205770e390",
       "title": "Cost Accountant",
       "company": "Axon",
-      "location": "Scottsdale, Arizona, United States",
+      "location": "New York-Office(27th St)",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8203403003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8203642003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -7881,12 +7842,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "5cfbb35aa285fd6f2520e0058b9ebd2d61a524a0",
+      "id": "cc6fa1d29ca95f547769b74b925b6890dd206ada",
       "title": "Director of Sales, Strategic Accounts (Northeast)",
       "company": "Axon",
-      "location": "Philadelphia, Pennsylvania, United States",
+      "location": "New York, New York, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7792567003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7784083003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -7907,12 +7868,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "cc6fa1d29ca95f547769b74b925b6890dd206ada",
+      "id": "5cfbb35aa285fd6f2520e0058b9ebd2d61a524a0",
       "title": "Director of Sales, Strategic Accounts (Northeast)",
       "company": "Axon",
-      "location": "New York, New York, United States",
+      "location": "Philadelphia, Pennsylvania, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7784083003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7792567003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -7946,19 +7907,6 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "173fb333a2052602dc5baef11058eb5a3b2d5ac8",
-      "title": "Field Mid-Market Account Executive, Axon 911 (Northeast Region)",
-      "company": "Axon",
-      "location": "Boston, Massachusetts, United States",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8222455003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "needs-experience",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
       "id": "6ec79947afee63e7c17b54789b37dde3136e8cc1",
       "title": "Field Mid-Market Account Executive, Axon 911 (Northeast Region)",
       "company": "Axon",
@@ -7972,12 +7920,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "9b11c1b687366eb3eb804e88a85267c795d63bdb",
+      "id": "173fb333a2052602dc5baef11058eb5a3b2d5ac8",
       "title": "Field Mid-Market Account Executive, Axon 911 (Northeast Region)",
       "company": "Axon",
-      "location": "Philadelphia, Pennsylvania, United States",
+      "location": "Boston, Massachusetts, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8222454003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8222455003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -7998,38 +7946,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "d9f9d16ce78cf2565fa11c580c349e77bcaad609",
-      "title": "Key Account Executive",
+      "id": "9b11c1b687366eb3eb804e88a85267c795d63bdb",
+      "title": "Field Mid-Market Account Executive, Axon 911 (Northeast Region)",
       "company": "Axon",
-      "location": "Charlotte, North Carolina, United States",
+      "location": "Philadelphia, Pennsylvania, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7992066003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "needs-experience",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
-      "id": "6fb4ab767205fea2198fe82343f1b20b71de69f9",
-      "title": "Key Account Executive",
-      "company": "Axon",
-      "location": "Georgia, United States",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7992058003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "needs-experience",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
-      "id": "8437be81a67db787555213a40755cc727cd04a47",
-      "title": "Key Account Executive",
-      "company": "Axon",
-      "location": "Florida-Remote",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7992055003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8222454003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -8050,12 +7972,51 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
+      "id": "8437be81a67db787555213a40755cc727cd04a47",
+      "title": "Key Account Executive",
+      "company": "Axon",
+      "location": "Florida-Remote",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7992055003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "needs-experience",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "6fb4ab767205fea2198fe82343f1b20b71de69f9",
+      "title": "Key Account Executive",
+      "company": "Axon",
+      "location": "Georgia, United States",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7992058003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "needs-experience",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
       "id": "7b3e4c2ad5167a655e7ec6deb7b7a2c48893b8e8",
       "title": "Key Account Executive",
       "company": "Axon",
       "location": "Tennessee-Remote, United States",
       "pay": "",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7992067003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "needs-experience",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "d9f9d16ce78cf2565fa11c580c349e77bcaad609",
+      "title": "Key Account Executive",
+      "company": "Axon",
+      "location": "Charlotte, North Carolina, United States",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7992066003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -8141,19 +8102,6 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "995e52400af861933b689616ddf3d7ca9f2f27bc",
-      "title": "Recruiting Coordinator",
-      "company": "Axon",
-      "location": "Seattle, Washington, United States",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7713763003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
       "id": "c377dcd19bae08c25d77b120f54ef748c36eee82",
       "title": "Recruiting Coordinator",
       "company": "Axon",
@@ -8167,16 +8115,16 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "b9717e40d627ca351b11bf7ff31c16e808b1d7c5",
-      "title": "Senior Account Executive, Vehicle Intelligence",
+      "id": "995e52400af861933b689616ddf3d7ca9f2f27bc",
+      "title": "Recruiting Coordinator",
       "company": "Axon",
-      "location": "Denver, Colorado, United States",
+      "location": "Seattle, Washington, United States",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7802865003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7713763003",
       "source": "ats",
       "track": "office",
       "kept": false,
-      "dropReason": "senior",
+      "dropReason": "off-track",
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
@@ -8186,6 +8134,19 @@
       "location": "Atlanta, Georgia, United States",
       "pay": "",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7871707003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "b9717e40d627ca351b11bf7ff31c16e808b1d7c5",
+      "title": "Senior Account Executive, Vehicle Intelligence",
+      "company": "Axon",
+      "location": "Denver, Colorado, United States",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7802865003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -8206,19 +8167,6 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "c8844a12423316d9419e9cf671dd12b72fa98f92",
-      "title": "Senior Field Account Executive, Axon 911 (Central Region)",
-      "company": "Axon",
-      "location": "Indiana-Remote",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8201549003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "senior",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
       "id": "2dbdb457d9595f5c6697d2b3f7bd66f886979a35",
       "title": "Senior Field Account Executive, Axon 911 (Central Region)",
       "company": "Axon",
@@ -8232,12 +8180,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "3a66216419dfb74f5a4fb1aa34f47ec20ffdee79",
-      "title": "Senior FPGA & Firmware Engineer - SDR",
+      "id": "c8844a12423316d9419e9cf671dd12b72fa98f92",
+      "title": "Senior Field Account Executive, Axon 911 (Central Region)",
       "company": "Axon",
-      "location": "Scottsdale, Arizona, United States",
+      "location": "Indiana-Remote",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8201549003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -8251,6 +8199,19 @@
       "location": "Boston, Massachusetts, United States",
       "pay": "",
       "url": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "senior",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "3a66216419dfb74f5a4fb1aa34f47ec20ffdee79",
+      "title": "Senior FPGA & Firmware Engineer - SDR",
+      "company": "Axon",
+      "location": "Scottsdale, Arizona, United States",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -8284,12 +8245,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "2475227a1f759ceb2c4c56e26fda3ee55a75fdd5",
+      "id": "a169152270635c8c59fc64ea816cba9283bf576c",
       "title": "Sr Manager, International Accounting",
       "company": "Axon",
-      "location": "London, England, United Kingdom",
+      "location": "Romania-Bucharest Office",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8039809003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8035535003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -8310,12 +8271,12 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "a169152270635c8c59fc64ea816cba9283bf576c",
+      "id": "2475227a1f759ceb2c4c56e26fda3ee55a75fdd5",
       "title": "Sr Manager, International Accounting",
       "company": "Axon",
-      "location": "Romania-Bucharest Office",
+      "location": "London, England, United Kingdom",
       "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8035535003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8039809003",
       "source": "ats",
       "track": "office",
       "kept": false,
@@ -8362,19 +8323,6 @@
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
-      "id": "e60746973701980fe2bde7ca0684709fe5ab552e",
-      "title": "Strategic Account Executive, Defence - Nordics & Baltics",
-      "company": "Axon",
-      "location": "Sweden",
-      "pay": "",
-      "url": "https://job-boards.greenhouse.io/axon/jobs/8219392003",
-      "source": "ats",
-      "track": "office",
-      "kept": false,
-      "dropReason": "abroad",
-      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
-    },
-    {
       "id": "7e837ada31b58269078d0bbea291414a68608b8d",
       "title": "Strategic Account Executive, Defence - Nordics & Baltics",
       "company": "Axon",
@@ -8411,6 +8359,19 @@
       "track": "office",
       "kept": false,
       "dropReason": "needs-experience",
+      "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
+    },
+    {
+      "id": "e60746973701980fe2bde7ca0684709fe5ab552e",
+      "title": "Strategic Account Executive, Defence - Nordics & Baltics",
+      "company": "Axon",
+      "location": "Sweden",
+      "pay": "",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8219392003",
+      "source": "ats",
+      "track": "office",
+      "kept": false,
+      "dropReason": "abroad",
       "snippet": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues wit…"
     },
     {
@@ -8622,6 +8583,19 @@
       "snippet": "Sales Lead General Information Company: PRE-US Location: CHADBOURN, North Carolina, 28431 Ref : 135305 Pay Rate: $ 20.00 Experience/skills and/or location may …"
     },
     {
+      "id": "d4e7eeb3f9a26d2a0041edcdd208ca23d9d729e6",
+      "title": "Merchandising Specialist",
+      "company": "Acosta Group",
+      "location": "Crescent Beach, Horry County",
+      "pay": "",
+      "url": "https://www.adzuna.com/details/6008316958?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "generic-retail",
+      "snippet": "Merchandising Specialist General Information Company: PRE-US Location: NORTH MYRTLE BEACH, South Carolina, 29582 Ref : 118667 Pay Rate: $ 12.00 Experience/skil…"
+    },
+    {
       "id": "766ae3a7196d797d6edd1035194667b61b89f2b7",
       "title": "Product Demonstrator PT",
       "company": "Acosta Group",
@@ -8661,6 +8635,19 @@
       "snippet": "Part-time Description Looking for a simple side job and have an open-bed pickup truck? Ally Waste is hiring Part-Time, Night Trash Collectors (Trash Valet). Ea…"
     },
     {
+      "id": "671eb6cef90a119e2359f0ee093e59d45dcc4c8a",
+      "title": "Dietary Aide",
+      "company": "Compass Post Acute Rehabilitation",
+      "location": "Brittons Neck, Marion County",
+      "pay": "$13–$16/hour",
+      "url": "https://www.adzuna.com/details/6008193198?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Compass Post Acute Rehabilitation - Join a team leading change in the industry! We at Compass Post Acute Rehabilitation are committed to providing an excellent…"
+    },
+    {
       "id": "cdb176b4ac20a3d13a59237da2aa0fd5cd64a6da",
       "title": "Restaurant Manager with Growing Scratch Kitchen Brand! ZMD 3734858",
       "company": "Superior Talent Source",
@@ -8685,6 +8672,19 @@
       "kept": false,
       "dropReason": "senior",
       "snippet": "Store - MYRTLE BEACH, SC The Sales Manager leads and champions a high-performing selling culture across the store, driving strong sales results and an engaging…"
+    },
+    {
+      "id": "9133e470178cbc86bfdc451a6f6b8990f07638c7",
+      "title": "Interventionist",
+      "company": "Acceleration Academies",
+      "location": "Myrtle Beach, Horry County",
+      "pay": "$50,000/year",
+      "url": "https://www.adzuna.com/details/6007983684?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "The Role The Interventionist serves as a key member of the academy's Continuous Improvement Team and provides targeted academic, attendance, graduation-readine…"
     },
     {
       "id": "7ee70062b33fadad68e339b765f46a027355fefa",
@@ -8713,17 +8713,30 @@
       "snippet": "Full-time Description Full Time Server QSL Management is a fast-growing senior living company with ample opportunities for advancement. Our mission is to provi…"
     },
     {
-      "id": "a4f5e3367c9832ab8250804a17d0c1e54f62df6e",
+      "id": "b72f76e8ad574396913ed3d9770f7c1a58a4850f",
       "title": "MRI Technologist – Travel Job",
       "company": "Jackson HealthPros",
       "location": "Fountainebleau, Miami-Dade County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6007800855?se=PDxS0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=DC585C8D2260F85013ED55A7D3E985A65CCFD587",
+      "url": "https://www.adzuna.com/land/ad/6007800855?se=6K9gkp0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=DC585C8D2260F85013ED55A7D3E985A65CCFD587",
       "source": "adzuna",
       "track": "marine-national",
       "kept": false,
       "dropReason": "not-marine",
       "snippet": "Jackson HealthPros is thrilled to welcome an experienced MRI Tech to our team to accurately interpret a physician’s scanning instructions, prepare and position…"
+    },
+    {
+      "id": "78d4ae749ba99ce81ff38a9ea3f658315669b3b3",
+      "title": "Store Associate",
+      "company": "CVS Health",
+      "location": "Conway, Horry County",
+      "pay": "$15–$18/hour",
+      "url": "https://www.adzuna.com/details/6007780526?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "generic-retail",
+      "snippet": "We’re reimagining health care, making it more affordable, accessible, and connected. At CVS Health®, you’ll be surrounded by passionate colleagues who care dee…"
     },
     {
       "id": "0afee9199efa9a07561f8e3286c15402ea4c1910",
@@ -8815,19 +8828,6 @@
       "kept": false,
       "dropReason": "not-marine",
       "snippet": "General Dentist- Surfside, SC $200,000 total compensation package Why You'll Love Living and Working in Surfside, SC Surfside Beach, known as \"The Family Beach…"
-    },
-    {
-      "id": "ab4c5d5975937065b41ce1b23a018c5d9df8fe77",
-      "title": "School Physical Therapist",
-      "company": "Jackson HealthPros",
-      "location": "Georgetown, Georgetown County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6007695498?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Job Description \\n Jackson HealthPros is seeking a travel School Physical Therapist for a travel job in Georgetown, South Carolina. Job Description & Requireme…"
     },
     {
       "id": "156ae475ddb9802c7de3480c4739272e84657a8d",
@@ -8960,12 +8960,25 @@
       "snippet": "At Panera Bread, we believe every guest deserves our best. As a Restaurant Team Member , you’ll be the heart of hospitality- bringing warmth, care, and joy to …"
     },
     {
-      "id": "dede9daea993342345492dcd562a98231914b0f6",
+      "id": "dd39f55ba7ebeb3a5378bda1d1f388777684a87c",
+      "title": "Travel CT Tech - $2,067 per week in Bolivia, NC",
+      "company": "Luvo Healthcare",
+      "location": "Sunset Harbor, Brunswick County",
+      "pay": "$99,216/year",
+      "url": "https://www.adzuna.com/details/6007168999?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "CT Tech Location: Bolivia, NC Agency: Luvo Healthcare Pay: $2,067 per week Shift Information: Days Contract Duration: 13 Weeks Start Date: ASAP About the Role:…"
+    },
+    {
+      "id": "6f0e7435fad7b9a036ca029a5504f8a0c4a27401",
       "title": "Travel Radiation Therapist - $2,575 per week",
       "company": "Medical Solutions Allied",
       "location": "Little River, Horry County",
       "pay": "$0–$133,900/year",
-      "url": "https://www.adzuna.com/land/ad/6007117344?se=HDtz0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=1B99E5690E74CC560CB0E80FCFAC4A400E244EA1",
+      "url": "https://www.adzuna.com/land/ad/6007117344?se=KiWBkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=1B99E5690E74CC560CB0E80FCFAC4A400E244EA1",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -9194,12 +9207,12 @@
       "snippet": "Compensation Amount: 17.75 USD Hourly Job Summary: The Cook assists the Chef or General Manager by preparing, cooking, and serving food. The compensation for t…"
     },
     {
-      "id": "6a3052e259eecc6c98673fb00e7f7ccadb44a2ea",
+      "id": "a33a493ae41b5192f6721f1f11d67309ab9eb5cc",
       "title": "RN Labor and Delivery",
       "company": "HCA Healthcare Colleton Hospital",
       "location": "Moncks Corner, Berkeley County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6006322493?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=9E900D0A21E6938DBE9FA508E2C945B1F6C4B4C6",
+      "url": "https://www.adzuna.com/land/ad/6006322493?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=9E900D0A21E6938DBE9FA508E2C945B1F6C4B4C6",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -9207,12 +9220,12 @@
       "snippet": "As a RN Labor and Delivery, your voice to influence patient care is valued and empowered at every turn –whether through open, collaborative relationships with …"
     },
     {
-      "id": "34993e4a5fb89ff824193c23421fd7748c30b53c",
+      "id": "b466ed93d8172d2080d37e61c9027afe4e5e3c4a",
       "title": "NICU RN PRN",
       "company": "HCA Healthcare Summerville Hospital",
       "location": "Lincolnville, Dorchester County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6006322504?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=242B477ECB179AA04686B086912184DEF33E8BD9",
+      "url": "https://www.adzuna.com/land/ad/6006322504?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=242B477ECB179AA04686B086912184DEF33E8BD9",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -9220,12 +9233,12 @@
       "snippet": "Do you want to join an organization that invests in you as a(an) NICU RN PRN? At HCA Healthcare Summerville Hospital, you come first. HCA Healthcare has commit…"
     },
     {
-      "id": "d405c1015129f8f104654d87152f128206285c48",
+      "id": "9782fb44dab237d4b76b4255d5403bb499ecf267",
       "title": "NICU RN PRN",
       "company": "HCA Healthcare Summerville Hospital",
       "location": "Moncks Corner, Berkeley County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6006322277?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=FFC2B98F5017FB8B65BD89ABEFFAFFB2E1E4B110",
+      "url": "https://www.adzuna.com/land/ad/6006322277?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=FFC2B98F5017FB8B65BD89ABEFFAFFB2E1E4B110",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -9233,17 +9246,43 @@
       "snippet": "Do you want to join an organization that invests in you as a(an) NICU RN PRN? At HCA Healthcare Summerville Hospital, you come first. HCA Healthcare has commit…"
     },
     {
-      "id": "31dd109d10a26c9001b94f36a1fd7269f77702b0",
+      "id": "14ecd7a5d7554fd43d37bd5941879486de722274",
       "title": "RN Labor and Delivery",
       "company": "HCA Healthcare Colleton Hospital",
       "location": "Walterboro, Colleton County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6006322388?se=GmXN0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=E8BAD350D5BABEB9AB8F776F251D02829A97EADC",
+      "url": "https://www.adzuna.com/land/ad/6006322388?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=E8BAD350D5BABEB9AB8F776F251D02829A97EADC",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
       "dropReason": "off-track",
       "snippet": "As a RN Labor and Delivery, your voice to influence patient care is valued and empowered at every turn –whether through open, collaborative relationships with …"
+    },
+    {
+      "id": "2e92c6bcaf5c0e6f2de848d5dcada2eca4898099",
+      "title": "RN Oncology Head and Neck",
+      "company": "Trident Head and Neck",
+      "location": "Charleston, Charleston County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6006322166?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=A9511C980CFB9023B75ADFA39DFC69DAB10B883D",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Do you have the career opportunities as a(an) RN Oncology Head and Neck you want with your current employer? We have an exciting opportunity for you to join HC…"
+    },
+    {
+      "id": "db75b6c5a72653559b406c7856b9b4d1659d1934",
+      "title": "RN Oncology Head and Neck",
+      "company": "Trident Head and Neck",
+      "location": "Moncks Corner, Berkeley County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6006322159?se=OA_jkp0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=B58296D51DFA03786B1AD880D1532EADC25A8DFC",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "off-track",
+      "snippet": "Do you have the career opportunities as a(an) RN Oncology Head and Neck you want with your current employer? We have an exciting opportunity for you to join HC…"
     },
     {
       "id": "f226e4e077d0f3b9b4aed8f2bb2664b8d58fdfdc",
@@ -9322,6 +9361,19 @@
       "kept": true,
       "dropReason": null,
       "snippet": "Hold thoughtful discovery calls to understand each prospect's business and billing challenges, and book qualified meetings for Account Executives. · Mid-level,…"
+    },
+    {
+      "id": "cbde4255dc5a78f49f260e35f4b8691a425d9559",
+      "title": "Store Associate",
+      "company": "CVS Health",
+      "location": "Myrtle Beach, Horry County",
+      "pay": "$15–$18/hour",
+      "url": "https://www.adzuna.com/details/6006029279?utm_medium=api&utm_source=ea9765bf",
+      "source": "adzuna",
+      "track": "quick-cash",
+      "kept": false,
+      "dropReason": "generic-retail",
+      "snippet": "We’re reimagining health care, making it more affordable, accessible, and connected. At CVS Health®, you’ll be surrounded by passionate colleagues who care dee…"
     },
     {
       "id": "e74c72532ff559e3b29e272b1c357815bf0cdb0e",
@@ -9488,8 +9540,8 @@
       "url": "https://www.adzuna.com/land/ad/6005732198?se=uiS0Z0wB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=E4CB7B099C081743CC9EF11EE710DBFE2148F00A",
       "source": "adzuna",
       "track": "quick-cash",
-      "kept": true,
-      "dropReason": null,
+      "kept": false,
+      "dropReason": "dead-link",
       "snippet": "Job Description Job Description About the Role: Together Resorts is looking for an experienced Group Sales professional to join our growing team in beautiful N…"
     },
     {
@@ -9805,12 +9857,12 @@
       "snippet": "Field readiness: Experience with territory or in-person sales, comfort traveling regularly within your market, and a valid driver’s license with reliable… · Wr…"
     },
     {
-      "id": "88fb9698f8cedd0be83e0dda2227ddddafbb9a76",
+      "id": "1432c66bd89d765f6bcbd384b9b1e54ff21d9c7d",
       "title": "Physician / Family Practice / South Carolina / Permanent / Outpatient Family Med - Myrtle Beach, SC | Friday Half-Days - up to $425K earning potential Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004846025?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=408A59F4983D637FB9C9BBAB941245FBF0C77180",
+      "url": "https://www.adzuna.com/land/ad/6004846025?se=kpHzkZ0B8hGf5toOlv_x-g&utm_medium=api&utm_source=ea9765bf&v=408A59F4983D637FB9C9BBAB941245FBF0C77180",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9818,12 +9870,12 @@
       "snippet": "Seeking a full-time Family Medicine Physician to join an established outpatient primary care team in coastal South Carolina, southwest of Wilmington, NC. Posit…"
     },
     {
-      "id": "314968e776e8811a1926bcff951970e6a3416fe5",
+      "id": "88f2375e1293a976bf163c3bb8ff26271be0cc92",
       "title": "NP / Family Practice / South Carolina / Permanent / Outpatient Family Medicine Nurse Practitioner - Myrtle Beach, SC | Friday Half-Days Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004846026?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D09085BAA0CBC5337E4B1570772B7451D60D20C1",
+      "url": "https://www.adzuna.com/land/ad/6004846026?se=kpHzkZ0B8hGf5toOlv_x-g&utm_medium=api&utm_source=ea9765bf&v=D09085BAA0CBC5337E4B1570772B7451D60D20C1",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9831,12 +9883,12 @@
       "snippet": "Seeking a full-time Family Medicine Nurse Practitioner to join an established outpatient primary care team in coastal South Carolina, southwest of Wilmington, …"
     },
     {
-      "id": "62c196a59cac4911c747aeaf2a4809afd7d73d66",
+      "id": "90aa3550b91503dc5341a58f6fbc4655913a8c9e",
       "title": "Physician / Internal Medicine / South Carolina / Permanent / Outpatient Internal Med - Myrtle Beach, SC | Friday Half-Days - up to $425K earning potential Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004846028?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=64A957BDA635AEDB450B49C1533ED56F5A162A73",
+      "url": "https://www.adzuna.com/land/ad/6004846028?se=kpHzkZ0B8hGf5toOlv_x-g&utm_medium=api&utm_source=ea9765bf&v=64A957BDA635AEDB450B49C1533ED56F5A162A73",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9844,12 +9896,12 @@
       "snippet": "Seeking a full-time Internal Medicine Physician to join an established outpatient primary care team in coastal South Carolina, southwest of Wilmington, NC. Pos…"
     },
     {
-      "id": "40de80268c3518b3406f025c98c9a32422f78a10",
+      "id": "34818b47b06f6cc0d46737ba6be8f057844fbb62",
       "title": "Physician / Family Practice / South Carolina / Permanent / Outpatient Family Med - Myrtle Beach, SC | Friday Half-Days - up to $425K earning potential Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004846025?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=408A59F4983D637FB9C9BBAB941245FBF0C77180",
+      "url": "https://www.adzuna.com/land/ad/6004846025?se=nh_mkZ0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=408A59F4983D637FB9C9BBAB941245FBF0C77180",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9857,12 +9909,12 @@
       "snippet": "Seeking a full-time Family Medicine Physician to join an established outpatient primary care team in coastal South Carolina, southwest of Wilmington, NC. Posit…"
     },
     {
-      "id": "46316431ab32c78813fe0a05cf0998d2bfa459a5",
+      "id": "c9b736823b5cb25a508651e378c6ec8815748903",
       "title": "NP / Family Practice / South Carolina / Permanent / Outpatient Family Medicine Nurse Practitioner - Myrtle Beach, SC | Friday Half-Days Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004846026?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=D09085BAA0CBC5337E4B1570772B7451D60D20C1",
+      "url": "https://www.adzuna.com/land/ad/6004846026?se=nh_mkZ0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=D09085BAA0CBC5337E4B1570772B7451D60D20C1",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9870,12 +9922,12 @@
       "snippet": "Seeking a full-time Family Medicine Nurse Practitioner to join an established outpatient primary care team in coastal South Carolina, southwest of Wilmington, …"
     },
     {
-      "id": "5531ed16c9c825e81ff34839e5060cef4b23b45b",
+      "id": "73929831c510d78744e5e6fafbb564ac47a9ddba",
       "title": "Physician / Internal Medicine / South Carolina / Permanent / Outpatient Internal Med - Myrtle Beach, SC | Friday Half-Days - up to $425K earning potential Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004846028?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=64A957BDA635AEDB450B49C1533ED56F5A162A73",
+      "url": "https://www.adzuna.com/land/ad/6004846028?se=nh_mkZ0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=64A957BDA635AEDB450B49C1533ED56F5A162A73",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9883,12 +9935,12 @@
       "snippet": "Seeking a full-time Internal Medicine Physician to join an established outpatient primary care team in coastal South Carolina, southwest of Wilmington, NC. Pos…"
     },
     {
-      "id": "e203acdcfe2afb71a615d506e720e4c05d58d8f9",
+      "id": "9a73549e42e4f1360a3e07284b8eb2cf4ba9ab4c",
       "title": "PA / Family Practice / South Carolina / Permanent / Outpatient Family Medicine Physician Assistant - Myrtle Beach, SC | Friday Half-Days Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004844662?se=JlQA0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=17DF021774782E42D9CB114D68C28A1551CEA12F",
+      "url": "https://www.adzuna.com/land/ad/6004844662?se=kpHzkZ0B8hGf5toOlv_x-g&utm_medium=api&utm_source=ea9765bf&v=17DF021774782E42D9CB114D68C28A1551CEA12F",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9896,12 +9948,12 @@
       "snippet": "Seeking a full-time Family Medicine Physician Assistant to join an established outpatient primary care team near Myrtle Beach, SC. Position Highlights Full-tim…"
     },
     {
-      "id": "cbfa6c614e54fd59c70afe374f390386c83ecb57",
+      "id": "3a99790fdbcf15cd77da512cddfb246a27a1783a",
       "title": "PA / Family Practice / South Carolina / Permanent / Outpatient Family Medicine Physician Assistant - Myrtle Beach, SC | Friday Half-Days Job",
       "company": "Britt Medical Search",
       "location": "Conway, Horry County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004844662?se=zFj70W0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=17DF021774782E42D9CB114D68C28A1551CEA12F",
+      "url": "https://www.adzuna.com/land/ad/6004844662?se=nh_mkZ0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=17DF021774782E42D9CB114D68C28A1551CEA12F",
       "source": "adzuna",
       "track": "marine-local",
       "kept": false,
@@ -9922,12 +9974,12 @@
       "snippet": "At Submittable , we are transforming how organizations create social impact. Our platform empowers thousands of mission-driven organizations, from nonprofits t…"
     },
     {
-      "id": "02c71d4e74b8ece8471b1ded6bd5fd8243db5086",
+      "id": "aa0b19fa8db79c9fa34df0a17c2860e86f014140",
       "title": "Ready for a New Challenge? - Pathology Specialist",
       "company": "Sante Consulting LLC",
       "location": "Brunswick, Columbus County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6004734661?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=63CE597F5FF25370AD9F813EDD7B27F5B66D6394",
+      "url": "https://www.adzuna.com/land/ad/6004734661?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=63CE597F5FF25370AD9F813EDD7B27F5B66D6394",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
@@ -10065,17 +10117,30 @@
       "snippet": "New link on careers page"
     },
     {
-      "id": "73c1d263808972c88ad567c6bc5c0ec214ccaacf",
+      "id": "921868d98f304ada264d85572c72fa0d4243b9c8",
       "title": "School Occupational Therapist - $1,669 per week",
       "company": "AMN Healthcare Allied",
       "location": "Sunset Harbor, Brunswick County",
       "pay": "$0–$86,788/year",
-      "url": "https://www.adzuna.com/land/ad/6004174832?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=FF224C0FAB5ECC4C18D8357E5A0729B0225F4564",
+      "url": "https://www.adzuna.com/land/ad/6004174832?se=XlNWkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=FF224C0FAB5ECC4C18D8357E5A0729B0225F4564",
       "source": "adzuna",
       "track": "quick-cash",
       "kept": false,
       "dropReason": "off-track",
       "snippet": "AMN Healthcare Allied is seeking a travel School Occupational Therapist for a travel job in Bolivia, North Carolina. Job Description & Requirements Specialty: …"
+    },
+    {
+      "id": "c831e4b56688c943e3850442e29ee4d96299fb02",
+      "title": "Travel Registered Nurse RN Cath Lab",
+      "company": "OneStaffMedical",
+      "location": "Charleston, Charleston County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6004138497?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=7603BE1BFCD516BFF57AD7110160927F9C6CD79D",
+      "source": "adzuna",
+      "track": "marine-chs",
+      "kept": false,
+      "dropReason": "not-marine",
+      "snippet": "Job Description Job Description We. Are. OneStaff. Medical. An independently-owned, nationally-recognized and amazingly awesome staffing firm ready to work for…"
     },
     {
       "id": "2c0f1c2524996e1cf8ede49ffe70054ccf342861",
@@ -10117,12 +10182,12 @@
       "snippet": "Headquarters: US - Remote Who We Are At Tricentis, we’re redefining what’s possible in software testing and quality engineering. Our AI-driven, codeless, and c…"
     },
     {
-      "id": "8a080d63829d5ffa1f1ec286fc2068f6f5c295b6",
+      "id": "75bf79d8772b8a4230f4795e57a4ce777e902d2a",
       "title": "Outpatient Radiology Technologist - $25-42 per hour",
       "company": "Medical University of South Carolina",
       "location": "James Island, Charleston County",
       "pay": "$25–$42/hour",
-      "url": "https://www.adzuna.com/land/ad/6003977936?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=28658D715DFFE853A9F12F60145AABBD73F3EC2C",
+      "url": "https://www.adzuna.com/land/ad/6003977936?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=28658D715DFFE853A9F12F60145AABBD73F3EC2C",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
@@ -10130,12 +10195,12 @@
       "snippet": "Medical University of South Carolina is seeking a Outpatient Radiology Technologist for a job in Charleston, South Carolina. Job Description & Requirements Spe…"
     },
     {
-      "id": "6f8b31b9b75a053f493a87cd27a487376406fb01",
+      "id": "20fe4d5cfb78320d8b3b8a469a718d39e253bdc8",
       "title": "Registered Nurse (RN) - Med Surg - $16-26 per hour",
       "company": "Medical University of South Carolina",
       "location": "James Island, Charleston County",
       "pay": "$16–$26/hour",
-      "url": "https://www.adzuna.com/land/ad/6003966929?se=9igB0m0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=6D902DA74F85BB82904AC79BC26335DBCB75219A",
+      "url": "https://www.adzuna.com/land/ad/6003966929?se=ZBfikZ0B8hGbQay7etZHFw&utm_medium=api&utm_source=ea9765bf&v=6D902DA74F85BB82904AC79BC26335DBCB75219A",
       "source": "adzuna",
       "track": "marine-chs",
       "kept": false,
@@ -10364,17 +10429,30 @@
       "snippet": "Headquarters: Atlanta, GA - Remote; Denver, CO - Hybrid; San Francisco, CA - Hybrid About Gusto At Gusto, we're on a mission to grow the small business economy…"
     },
     {
-      "id": "aeb0c823c67e6d9d6a9dbbcfdacdb7517b8aa866",
+      "id": "800d05dd16a64c3a37f0e64cd14fd13d8d8b1dc7",
       "title": "Media Sales Representative",
       "company": "Best Version Media",
       "location": "Georgetown, Georgetown County",
       "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6002811412?se=whvd0m0B8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=ea9765bf&v=0962F94BDE3A7BCFF456E1E134CF24E1A7B01728",
+      "url": "https://www.adzuna.com/land/ad/6002811412?se=ev3kkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=0962F94BDE3A7BCFF456E1E134CF24E1A7B01728",
       "source": "adzuna",
       "track": "tech-sales",
       "kept": false,
       "dropReason": "dead-link",
       "snippet": "Job Description Job Description Media Sales Representative If you love your community and want to get paid for building real relationships in it, this is the o…"
+    },
+    {
+      "id": "a6967f0a8899cbf1dc8014857b2f29ac22b0b691",
+      "title": "Advertising Sales Representative",
+      "company": "Best Version Media",
+      "location": "Murrells Inlet, Horry County",
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6002809414?se=ev3kkp0B8hGZYdK6z4Ms1g&utm_medium=api&utm_source=ea9765bf&v=AB089DA935B843CEABB045DBA627666DA7516CE1",
+      "source": "adzuna",
+      "track": "tech-sales",
+      "kept": false,
+      "dropReason": "dead-link",
+      "snippet": "Job Description Job Description Turn your love of community into a career. Best Version Media is looking for a driven, community-minded sales professional to j…"
     },
     {
       "id": "ebb2aac212db70cf16073b9688b5c1ebcacfa36a",
@@ -10702,45 +10780,6 @@
       "snippet": "via JobLeads. Position: SDR/Appointment Setter Location: Remote: SA Work Schedule: Full-time and remote, working US Pacific business hours. The schedule may in…"
     },
     {
-      "id": "6dcddbc5b890010378e81b08e9b49630bfaa2cec",
-      "title": "Deliver with Uber Eats - Earn Cash for the Holidays!",
-      "company": "Uber eats",
-      "location": "Mullins, Marion County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6002091435?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=5A22632FEDF3ED960D651A23F63E1D7A5A0D18FD",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Your Schedule. Your Goals. Start Delivering with Uber Eats. What is Uber? Delivering with Uber Eats is an alternative to a part-time or full-time job and can g…"
-    },
-    {
-      "id": "eb60449de14fd5bf7cdf6dad4faec2e5bfa896d5",
-      "title": "Retail Sales Associate - Part Time",
-      "company": "AutoZone",
-      "location": "Conway, Horry County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6001905931?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "generic-retail",
-      "snippet": "Job Description \\n AutoZone's store teams are the frontline of WOW! Customer Service, ensuring that customers find the right parts and solutions for their auto…"
-    },
-    {
-      "id": "def70729255a8e3bdedb87a6890402a3cfdfff1c",
-      "title": "Retail Sales Associate - Part Time",
-      "company": "AutoZone",
-      "location": "Georgetown, Georgetown County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6001905862?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "generic-retail",
-      "snippet": "Job Description \\n AutoZone's store teams are the frontline of WOW! Customer Service, ensuring that customers find the right parts and solutions for their auto…"
-    },
-    {
       "id": "fbceca6c5bfec2236d0241f2c6bb7d7897e6fc0e",
       "title": "NA Enterprise Expansion Account Executive - Future Opportunities",
       "company": "Lucid Software",
@@ -10806,19 +10845,6 @@
       "snippet": "Headquarters: Remote - France Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trill…"
     },
     {
-      "id": "3243435c5d7f5985acf7a3ced0974cc6e3cf006b",
-      "title": "Join Our Team - Hospital-Based Pathologist",
-      "company": "Sante Consulting LLC",
-      "location": "Brunswick, Columbus County",
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6001532374?se=JLBB0m0B8hG9T98GgRMdPQ&utm_medium=api&utm_source=ea9765bf&v=CBE98F98E978B15E8EA4F4B6B672D25D33A82EE1",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Job Description Job Description This job is posted on behalf of Sante Consulting LLC by Top Echelon. Pathologist — Medical Director Opportunity Morristown Path…"
-    },
-    {
       "id": "1d00c02e9bfc740ba8bfb50550877b862c8be5b5",
       "title": "Marketing Specialist - Amazon US",
       "company": "SharkNinja",
@@ -10832,19 +10858,6 @@
       "snippet": "About Us SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact …"
     },
     {
-      "id": "b13c0a6feede9ee4f6c02d0d738fdfb389669816",
-      "title": "Shared Facilities Coordinator",
-      "company": "CoralTree Hospitality",
-      "location": "Port Everglades, Broward County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6001427284?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "marine-national",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "South Florida's beacon of hospitality, Pier Sixty-Six Resort, has returned to Fort Lauderdale. From the famed superyacht marina to the iconic spires of the rot…"
-    },
-    {
       "id": "71a6224281c07954e116a199e8fe714aa75e637a",
       "title": "Business Development Representative",
       "company": "SafeLease",
@@ -10856,71 +10869,6 @@
       "kept": true,
       "dropReason": null,
       "snippet": "About SafeLease At SafeLease, we're rethinking how P&C insurance is sold in an age of technological change. We believe the industry's biggest inefficiencies ar…"
-    },
-    {
-      "id": "8dbe3b1ddfa97e9e3da57e206f49e15156c3bb5b",
-      "title": "Handyman & Maintenance Technician",
-      "company": "Flyhopco",
-      "location": "Davie, Broward County",
-      "pay": "$19–$30/hour",
-      "url": "https://www.adzuna.com/details/6001333515?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "marine-national",
-      "kept": false,
-      "dropReason": "not-marine",
-      "snippet": "Job Description The Handyman & Maintenance Technician is responsible for the upkeep and repair of marina facilities, grounds, and equipment. This role performs…"
-    },
-    {
-      "id": "2568c05b4fa7c3c9570e2d430dc3fd39ca45df56",
-      "title": "Retail Personal Banker Associate I - Forest Square",
-      "company": "Fifth Third Bank, N.A.",
-      "location": "Carolina Forest, Horry County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6001261891?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Myrtle Beach, SC Full time R74848 Make banking a Fifth Third better®We connect great people to great opportunities. Are you ready to take the next step? Discov…"
-    },
-    {
-      "id": "99d059f96ab327e173bd4bc7413cd30064b80526",
-      "title": "Retail Sales Associate - Part Time",
-      "company": "AutoZone, Inc.",
-      "location": "Conway, Horry County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6001238134?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "generic-retail",
-      "snippet": "Job Description AutoZone's store teams are the frontline of WOW! Customer Service, ensuring that customers find the right parts and solutions for their automot…"
-    },
-    {
-      "id": "9ea9478e1bad5c70cff3f8ab4366e5ae7a5ab2ce",
-      "title": "Territory Retail Lead - Conway, SC",
-      "company": "Anderson Merchandisers",
-      "location": "Conway, Horry County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6001237260?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "WE ARE LOOKING FOR GREAT PEOPLE TO JOIN OUR TEAM- just like you Our associates have a lot in common. They have great interpersonal skills, enjoy working indepe…"
-    },
-    {
-      "id": "8cd6def49586629f7b4be53edccded6321f7476f",
-      "title": "Customer Service Representative",
-      "company": "Pivot Parking",
-      "location": "North Myrtle Beach, Horry County",
-      "pay": "$14.50/hour",
-      "url": "https://www.adzuna.com/details/6001100926?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Full-time Description Job summary: The Parking Customer Service Representative plays a crucial role in delivering exceptional customer service to patrons using…"
     },
     {
       "id": "b48d2b912fcbeee22a5675875f350a06da4aa074",
@@ -10947,19 +10895,6 @@
       "kept": true,
       "dropReason": null,
       "snippet": "About Double Bookkeepers today are stuck working in excel spreadsheets and homegrown project management solutions to support their clients. Double is on a miss…"
-    },
-    {
-      "id": "b0f2bb3c3fa4946e91c4bb06907b1ac44e7bc1a1",
-      "title": "Tennis/Fitness Pro Shop Attendant",
-      "company": "DeBordieu Club",
-      "location": "Georgetown, Georgetown County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6000900523?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "off-track",
-      "snippet": "Join the Team at DeBordieu Club Located in beautiful Georgetown, South Carolina, DeBordieu Club is a private coastal community and country club offering compet…"
     },
     {
       "id": "4a609fe2ea4ddc88c34e164b7da014919b3caf8e",
@@ -10999,19 +10934,6 @@
       "kept": true,
       "dropReason": null,
       "snippet": "You will work closely with our other experienced sales team members to develop lead lists, build relationships with potential broker partners through calls and…"
-    },
-    {
-      "id": "20f1b8c4148cb22a0ce0b6587814355a7d66941d",
-      "title": "Retail Sales Associate – Part Time",
-      "company": "AutoZone",
-      "location": "Conway, Horry County",
-      "pay": "",
-      "url": "https://www.adzuna.com/details/6000647152?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": "generic-retail",
-      "snippet": "Description AutoZone’s store teams are the frontline of WOW! Customer Service, ensuring that customers find the right parts and solutions for their automotive …"
     },
     {
       "id": "722d1889fcedd6519df0f89af26f99c37b6febe1",
@@ -15304,71 +15226,6 @@
       "snippet": "via Writer Remote. Contract length:Full-Time Rate:Competitive entry-level pay, details shared upon application. Location:Fully remote – work from anywhere. Abo…"
     },
     {
-      "id": "a76bfc183245ea6924f79ff7a77ff5d21122562e",
-      "title": "Enterprise Account Executive, Acquisition",
-      "company": "Snowflake",
-      "location": "Remote",
-      "pay": "",
-      "url": "https://weworkremotely.com/remote-jobs/snowflake-enterprise-account-executive-acquisition?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "source": "wwr",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": "needs-experience",
-      "snippet": "Headquarters: MY-Malaysia-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across e…"
-    },
-    {
-      "id": "42cf3dcdaf85eee528bbe82d90dd402637de9626",
-      "title": "Director, Developer Success Engineering",
-      "company": "Docker",
-      "location": "Remote",
-      "pay": "",
-      "url": "https://weworkremotely.com/remote-jobs/docker-director-developer-success-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "source": "wwr",
-      "track": "ai-web",
-      "kept": false,
-      "dropReason": "senior",
-      "snippet": "Headquarters: Canada About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millio…"
-    },
-    {
-      "id": "ab240c6c7ce7d52128a2317ca549ebc73e5bc908",
-      "title": "Sales Development Representative",
-      "company": "Bitwarden",
-      "location": "Remote",
-      "pay": "",
-      "url": "https://weworkremotely.com/remote-jobs/bitwarden-sales-development-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "source": "wwr",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": null,
-      "snippet": "Headquarters: Remote, U.S. Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individua…"
-    },
-    {
-      "id": "89c3b377134f2546f2914b6132594833315aaea2",
-      "title": "Business Development Representative - North America",
-      "company": "Emplifi",
-      "location": "Remote — USA, Canada",
-      "pay": "",
-      "url": "https://jobicy.com/jobs/164423-business-development-representative-north-america-2",
-      "source": "jobicy",
-      "track": "tech-sales",
-      "kept": false,
-      "dropReason": null,
-      "snippet": "About Emplifi Emplifi is the only Autonomous CX platform unifying social marketing, commerce, and customer care for more than 20,000 brands worldwide. Powered …"
-    },
-    {
-      "id": "dbc249417edc122b794208a1dfda6224f2c049fc",
-      "title": "Parking Valet Attendant - Overnight",
-      "company": "Propark Mobility",
-      "location": "Saint Andrews, Charleston County",
-      "pay": "$15.00 - $22.00 per hour",
-      "url": "https://www.adzuna.com/details/5979836962?utm_medium=api&utm_source=ea9765bf",
-      "source": "adzuna",
-      "track": "quick-cash",
-      "kept": false,
-      "dropReason": null,
-      "snippet": "Overnight Valet Attendants Pay Rate: $15.00 - $22.00 per hour plus cash tip$! Job Type: Part-time Location: Charleston, South Carolina Shift & Schedule: Overni…"
-    },
-    {
       "id": "6d5500007d2136ab371b19e20df34735ba0f913b",
       "title": "Social Media Specialist",
       "company": "Pacific Legal Foundation",
@@ -15377,8 +15234,8 @@
       "url": "https://jobicy.com/jobs/164329-social-media-specialist",
       "source": "jobicy",
       "track": "office",
-      "kept": true,
-      "dropReason": null,
+      "kept": false,
+      "dropReason": "dead-link",
       "snippet": "You: The voice behind PLF's daily presence on social media. Every day, government officials trample someone's rights, and every day PLF's freedom fighters push…"
     },
     {
