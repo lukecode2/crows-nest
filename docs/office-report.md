@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-28 21:27 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-29 04:37 UTC.
 
-## Worth a look (52)
+## Worth a look (53)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -16,6 +16,7 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Digital Media Specialist](https://jobicy.com/jobs/172502-digital-media-specialist) | Rush Street Interactive | Remote — USA, Canada | — | On the site |
 | [Social Media Specialist](https://jobicy.com/jobs/172393-social-media-specialist-2) | Pacific Legal Foundation | Remote — USA | — | On the site |
 | [Marketing Coordinator, West Virginia](https://jobicy.com/jobs/172275-marketing-coordinator-west-virginia) | ACCEL Schools | Remote — USA | — | On the site |
+| [Virtual Account Representative (Entry Level)](https://www.monster.com/job-openings/virtual-account-representative-entry-level-washington-dc--4c7fcbfa-49c2-4467-b24d-d907f78407c0) | Stratford Davis | — | — | On the site |
 | [Entry-Level Sales Rep (Remote Work)](https://1812.7s.ct.ws/job/entry-level-sales-rep-remote-work-2) | Jobfern | — | — | On the site |
 | [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/171069-performance-marketing-specialist-100-remote-chicago-area-preferred-2) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/171059-growth-marketing-specialist-100-remote-chicago-area-preferred-2) | WIN Home Inspection | Remote — USA | — | On the site |
@@ -87,13 +88,12 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 114
+- Needs more experience: 108
 - Needs closing experience: 59
-- Not an office/sales role: 42
+- Not an office/sales role: 46
 - Far away, not remote: 18
-- commission-only: 16
+- commission-only: 17
 - abroad: 8
-- Duplicate: 5
-- Expired: 2
-- commission-insurance: 1
+- Duplicate: 4
+- commission-insurance: 2
 - remote-abroad: 1
