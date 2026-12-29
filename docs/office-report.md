@@ -1,8 +1,8 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-29 04:37 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-29 18:46 UTC.
 
-## Worth a look (53)
+## Worth a look (55)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
@@ -18,6 +18,8 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Marketing Coordinator, West Virginia](https://jobicy.com/jobs/172275-marketing-coordinator-west-virginia) | ACCEL Schools | Remote — USA | — | On the site |
 | [Virtual Account Representative (Entry Level)](https://www.monster.com/job-openings/virtual-account-representative-entry-level-washington-dc--4c7fcbfa-49c2-4467-b24d-d907f78407c0) | Stratford Davis | — | — | On the site |
 | [Entry-Level Sales Rep (Remote Work)](https://1812.7s.ct.ws/job/entry-level-sales-rep-remote-work-2) | Jobfern | — | — | On the site |
+| [Digital Media Planning Specialist (Marketing)](https://jobverse.kozow.com/remote-jobs/digital-media-planning-specialist-marketing-130f907d) | JobVerse | — | $35/hr | On the site |
+| [Digital Marketing Associate - Work from home – Fedex](https://jobverse.kozow.com/remote-jobs/digital-marketing-associate-work-from-home-fedex-ce92348e) | JobVerse | — | — | On the site |
 | [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/171069-performance-marketing-specialist-100-remote-chicago-area-preferred-2) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://jobicy.com/jobs/171059-growth-marketing-specialist-100-remote-chicago-area-preferred-2) | WIN Home Inspection | Remote — USA | — | On the site |
 | [Experience Marketing Coordinator/Specialist](https://jobicy.com/jobs/171047-experience-marketing-coordinator-specialist) | Quantum Metric | Remote — USA | — | On the site |
@@ -72,8 +74,8 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | GuidePoint Security | greenhouse | 16 |
 | Trace3 | greenhouse | 17 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 72 |
-| SHI International | workday | 72 |
+| Axon | greenhouse | 69 |
+| SHI International | workday | 73 |
 | Connection (GovConnection) | vizi | 39 |
 | Iron Bow Technologies | greenhouse | 4 |
 
@@ -89,11 +91,11 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 ## Filtered out this run
 
 - Needs more experience: 108
-- Needs closing experience: 59
-- Not an office/sales role: 46
+- Needs closing experience: 56
+- Not an office/sales role: 44
 - Far away, not remote: 18
-- commission-only: 17
+- commission-only: 16
 - abroad: 8
-- Duplicate: 4
-- commission-insurance: 2
-- remote-abroad: 1
+- remote-abroad: 2
+- Duplicate: 1
+- commission-insurance: 1
