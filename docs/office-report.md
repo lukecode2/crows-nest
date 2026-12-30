@@ -1,18 +1,13 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2026-12-30 03:28 UTC.
+Rebuilt automatically every feed run. Last run: 2026-12-30 18:24 UTC.
 
-## Worth a look (53)
+## Worth a look (47)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
 | Job | Company | Location | Pay | Status |
 |---|---|---|---|---|
-| [Government Account Representative](https://www.carahsoft.com/careers/sales-opportunity) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
-| [Marketing Coordinator](https://www.carahsoft.com/careers/marketing-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
-| [Digital Media Coordinator](https://www.carahsoft.com/careers/Digital-Media) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
-| [Proposal Coordinator](https://www.carahsoft.com/careers/proposal-coordinator-opportunities) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
-| [Contracts Coordinator](https://www.carahsoft.com/careers/contracts-coordinator) | Carahsoft | Reston, VA | $40,000–$50,000/year | Ask if remote (listed far away) |
 | [Digital Media Specialist](https://jobicy.com/jobs/172502-digital-media-specialist) | Rush Street Interactive | Remote — USA, Canada | — | On the site |
 | [Social Media Specialist](https://jobicy.com/jobs/172393-social-media-specialist-2) | Pacific Legal Foundation | Remote — USA | — | On the site |
 | [Marketing Coordinator, West Virginia](https://jobicy.com/jobs/172275-marketing-coordinator-west-virginia) | ACCEL Schools | Remote — USA | — | On the site |
@@ -56,7 +51,6 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | [Remote Account Representative](https://weworkremotely.com/remote-jobs/bca-financial-services-remote-account-representative) | BCA Financial Services | Remote | $17 - $21/hour | On the site |
 | [Digital Marketing Specialist](https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Veta Virtual | Remote | — | On the site |
 | [Content Marketing Specialist](https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | TraceAir | Remote | — | On the site |
-| [Sales & Marketing Representative](https://arrow.wd1.myworkdayjobs.com/en-US/AC/job/US-MA-Massachusetts-Remote-Employees/Sales---Marketing-Representative_R248388) | Arrow (immixGroup) | US-MA-Massachusetts (Remote Employees) | — | On the site |
 | [Junior Marketing Coordinator - Full Time](https://www.writerremote.com/junior-marketing-coordinator-full-time-2/) | Writer Remote | — | — | On the site |
 | [Content Writer & Product Marketing Coordinator - Remote Entry Level](https://www.writerremote.com/content-writer-product-marketing-coordinator-remote-entry-level/) | Writer Remote | — | — | On the site |
 | [Inside Sales Representative - Waterworks](https://www.simplyhired.com/job/uJl_mQwsxPVphy-FfDdjw0Mw_tcKessrInKwD4Wup6AOBL7WYRcSag) | Ferguson Enterprises | Myrtle Beach, SC | $16.84–$26.92/hr | On the site |
@@ -69,11 +63,11 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 | Carahsoft | carahsoft | 15 |
 | TD SYNNEX (DLT public sector) | workday | 0 |
 | Arrow (immixGroup) | workday | 2 |
-| GuidePoint Security | greenhouse | 15 |
-| Trace3 | greenhouse | 17 |
+| GuidePoint Security | greenhouse | 16 |
+| Trace3 | greenhouse | 16 |
 | OpenGov | ashby | 0 |
-| Axon | greenhouse | 68 |
-| SHI International | workday | 73 |
+| Axon | greenhouse | 72 |
+| SHI International | workday | 72 |
 | Connection (GovConnection) | vizi | 39 |
 | Iron Bow Technologies | greenhouse | 4 |
 
@@ -88,13 +82,14 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 106
+- Needs more experience: 107
 - Needs closing experience: 55
-- Not an office/sales role: 41
-- Far away, not remote: 18
+- Not an office/sales role: 34
+- Far away, not remote: 17
 - commission-only: 16
+- already-applied: 15
 - abroad: 8
 - remote-abroad: 2
-- Expired: 2
 - Duplicate: 1
 - commission-insurance: 1
+- Expired: 1
