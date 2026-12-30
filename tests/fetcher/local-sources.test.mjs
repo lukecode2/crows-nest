@@ -1,0 +1,19 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { adzunaRow, parsers, localRows } from '../../scripts/lib/local-sources.mjs';
+const towns = { SC: { 'Myrtle Beach': [33.689, -78.887] }, NC: {} };
+test('Adzuna rows get a town with a state, and guessed pay is left out', () => {
+  const job = { title: 'Dock <strong>Hand</strong>', company: { display_name: 'Marina' }, redirect_url: 'https://a.co/1', created: '2026-12-29T00:00:00Z', salary_min: 30000, salary_max: 30000, salary_is_predicted: '1', location: { display_name: 'Conway, Horry County', area: ['US', 'South Carolina', 'Horry County', 'Conway'] } };
+  const row = adzunaRow(job, towns);
+  assert.deepEqual([row.title, row.location, row.salary_min, row.viaBoard], ['Dock Hand', 'Conway, SC', 0, true]);
+  assert.equal(adzunaRow({ ...job, latitude: 33.69, longitude: -78.88, location: { area: ['US', 'South Carolina', 'Horry County'] } }, towns).location, 'Myrtle Beach, SC');
+});
+test('chamber and Elliott boards', () => {
+  const [job] = parsers.chamber('<a class="title" href="/jobs/7">Marketing &amp; Promotions Coordinator</a><span class="employer">Visit Myrtle Beach</span><span class="location"> - Myrtle Beach , SC</span> Posted: Dec 16, 2026 Items per page', { url: 'https://b.co/jobs' });
+  assert.deepEqual([job.title, job.company, job.location, job.posted_at.slice(0, 10), job.url], ['Marketing & Promotions Coordinator', 'Visit Myrtle Beach', 'Myrtle Beach, SC', '2026-12-16', 'https://b.co/jobs/7']);
+  const [e] = parsers.elliott('<th class="course-title"><a href="https://e.co/job.php?id=6">Customer Service Representative</a></th><th class="course-category"><a href="#">North Myrtle Beach, SC</a>', { name: 'Elliott', url: 'https://e.co/' });
+  assert.deepEqual([e.title, e.location], ['Customer Service Representative', 'North Myrtle Beach, SC']);
+});
+test('a source with no key is skipped, not fatal', async () => {
+  assert.deepEqual(await localRows({ config: { boards: [] }, towns, env: {} }), []);
+});

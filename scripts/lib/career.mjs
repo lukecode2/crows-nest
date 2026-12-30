@@ -7,18 +7,20 @@ import { OTHER_CAREER, marineFit, needsLicence, needsCredentialHeLacks, commissi
 
 // Same patterns run in DuckDB (RE2) and here, so keep them free of lookaheads.
 export const TITLE = {
-  sales: String.raw`sales development|business development (rep|associate|coordinator|specialist)|\b(sdr|bdr)\b|inside sales|outside sales|account (executive|manager|representative|coordinator|associate|specialist)|sales (rep|associate|consultant|coordinator|specialist|support|operations|assistant|advisor|trainee|manager)|customer success|partnerships? (manager|coordinator|associate|specialist)|brand ambassador|product demonstrat|product specialist`,
-  web: String.raw`web ?(site)? ?(designer|developer|master|content|producer|administrator|specialist)|front.?end (developer|engineer|web)|wordpress|shopify|\bui.?/.?ux\b|\b(ux|ui|product|graphic|visual|digital) designer|digital (marketing|content|media)|\bseo\b|email marketing|social media|content (creator|coordinator|specialist)`,
-  business: String.raw`(business|operations|marketing|program|project|office|administrative|hr|human resources|recruiting|event|events|logistics|procurement|contracts?|proposal|real estate|property|finance|revenue|data) (analyst|associate|coordinator|assistant|specialist|administrator|manager)|administrative|executive assistant|accounts? (payable|receivable)|customer (service|support|experience|care)|management trainee|manager in training|leasing (agent|consultant)|recruiter|talent acquisition|buyer|purchasing`,
-  water: String.raw`deck ?hand|dock ?hand|dock ?master|dock (attendant|staff|crew)|\bmarina\b|\bboat|\byacht|\bvessel|\bferry (captain|crew|operator)|\btug(boat)?\b|\bbarge|able seaman|ordinary seaman|\bmariner\b|\bmaritime\b|first mate|\bbo.?s.?u?n\b|\bmarine (technician|service|operations|sales|coordinator|deck|mechanic|crew)|sailing|charter captain|jet ?ski|parasail|watersports|water sports`
+  sales: String.raw`sales development|business development (rep|associate|coordinator|specialist)|\b(sdr|bdr)\b|inside sales|outside sales|account (executive|manager|representative|coordinator|associate|specialist)|sales (rep|associate|consultant|coordinator|specialist|support|operations|assistant|advisor|trainee|manager)|customer success|partnerships? (manager|coordinator|associate|specialist)|brand ambassador|product demonstrat|product specialist|territory (?:manager|rep\w*)|business development (?:manager|executive|rep\w*)|sales (?:executive|professional|agent|lead|engineer)|account (?:rep|development|management)\b|client (?:success|services?|partner|support|relations)|relationship (?:manager|banker)|(?:personal|universal) banker|solutions consultant|field (?:marketer|marketing|representative)|brand (?:educator|specialist)|merchandis\w+|fundrais\w+|route sales|leasing (?:agent|professional)`,
+  web: String.raw`web ?(site)? ?(designer|developer|master|content|producer|administrator|specialist)|front.?end (developer|engineer|web)|wordpress|shopify|\bui.?/.?ux\b|\b(ux|ui|product|graphic|visual|digital) designer|digital (marketing|content|media)|\bseo\b|email marketing|social media|content (creator|coordinator|specialist|writer|manager|strategist)|copywriter|\bcrm\b|marketing (?:associate|coordinator|specialist|assistant|manager|intern)|graphic design|creative (?:designer|operations|coordinator)|wix|squarespace|webflow`,
+  business: String.raw`(business|operations|marketing|program|project|office|administrative|hr|human resources|recruiting|event|events|logistics|procurement|contracts?|proposal|real estate|property|finance|revenue|data) (analyst|associate|coordinator|assistant|specialist|administrator|manager)|administrative|executive assistant|accounts? (payable|receivable)|customer (service|support|experience|care)|management trainee|manager in training|leasing (agent|consultant)|recruiter|talent acquisition|buyer|purchasing|virtual assistant|data entry|office (?:clerk|assistant|manager)|scheduler|dispatcher|benefits (?:representative|specialist|coordinator)|payroll|implementation (?:specialist|coordinator|manager)|business (?:operations|analyst)|community (?:manager|coordinator)|membership|guest (?:services|relations)|claims (?:representative|specialist|associate)|product owner|onboarding (?:specialist|coordinator|manager)`,
+  water: String.raw`deck ?hand|dock ?hand|dock ?master|dock (attendant|staff|crew)|\bmarina\b|\bboat|\byacht|\bvessel|\bferry (captain|crew|operator)|\btug(boat)?\b|\bbarge|able seaman|ordinary seaman|\bmariner\b|\bmaritime\b|first mate|\bbo.?s.?u?n\b|\bmarine (technician|service|operations|sales|coordinator|deck|mechanic|crew)|sailing|charter captain|jet ?ski|parasail|watersports|water sports|\bferry\b|\bmarine (?:mechanic|tech)|port captain|kayak|paddle ?board|\bboathouse|\bharbou?r ?master|aquatics? (?:manager|coordinator|director)|dive (?:shop|crew|instructor|boat)|fishing (?:charter|guide|boat)`
 };
 export const SENIOR = String.raw`\b(senior|sr|principal|staff engineer|staff designer|lead|director|vp|svp|avp|vice president|head of|chief|president|iii|iv|supervisor|general manager)\b`;
 const rx = Object.fromEntries(Object.entries(TITLE).map(([k, v]) => [k, new RegExp(v, 'i')]));
-const NOT_WATER = /boatwright|captain d'?s|\bferry (?:rd|road|ave|st)\b|reactor|pressure vessel|naval architect|marina (?:del rey|,? ca\b)|\bstore\s?#|barista|shift (?:leader|supervisor|manager)|hotel|hilton|marriott|physician|professionals needed|beach club|museum|clinical|closure|symposi|risk|forklift|material handler|\bcafe\b|architect|archaeolog|engineer(?!.{0,12}(?:trainee|helper))|program manager|project manager|defen[cs]e|software|coach|valet|commercial sales captain|store captain|support captain/i;
+const NOT_WATER = /boatwright|captain d'?s|\bferry (?:rd|road|ave|st)\b|reactor|pressure vessel|naval architect|marina (?:del rey|,? ca\b)|\bstore\s?#|barista|shift (?:leader|supervisor|manager)|hotel|hilton (?!head)|marriott|\b(?:bees|sneads|galivants|dobbs|harpers|martins|smiths) ferry\b|landfill|leadership team|physician|professionals needed|beach club|museum|clinical|closure|symposi|risk|forklift|material handler|\bcafe\b|architect|archaeolog|engineer(?!.{0,12}(?:trainee|helper))|program manager|project manager|defen[cs]e|software|coach|valet|commercial sales captain|store captain|support captain/i;
 const NOT_WATER_COMPANY = /starbucks|domino|burger king|macy|captain d|orangetheory|checkers|hospital|health|gxo|aviation|remote mechanic jobs/i;
 // Luke, 2026-12-30: no receptionist jobs.
 const NO_THANKS = /\breception(?:ist)?\b|front desk|\bfront office\b|\bphone operator\b/i;
 const LICENSED = /\b(?:technologist|radiolog\w*|sonograph\w*|paramedic|emt|phlebotom\w*|medication tech\w*|med tech|caregiver|resident care|patient care|personal care|pca|home health|behavior\w*|counselor|social worker|teacher|instructor|professor|faculty|attorney|paralegal|lawyer|cpa|electrician|plumber|hvac|welder|machinist|cdl|truck driver|class a|pilot|aircraft|notary|loan officer|mortgage loan|realtor|real estate (?:sales )?agent|underwriter|accountant|auditor|dent(?:al|ist)\w*|hygienist|surg\w*|therap\w*|pharmac\w*|psych\w*|rn|lpn|cna|registered nurse|nursing|hospitalist|midwife|doctor|cosmetolog\w*|nail tech\w*|esthetician|barber|stylist|massage|veterinar\w*|clinic\w*|medical|nurse|physician|engineers?|architect|scientist|surveyor|police|officer|chef|optometr\w*|optician|audiolog\w*|dietitian|chaplain|crna|apprn?|np|pa-c)\b/i;
+// A pharma or dental SALES job needs no licence; a nurse does.
+const FIELD_WORD = /\b(?:clinic\w*|medical|dent(?:al|ist)\w*|surg\w*|pharmac\w*|psych\w*|behavior\w*|therap\w*|veterinar\w*|home health|patient care|hvac|optometr\w*|optical|massage|aircraft|physician|nurse|nursing|officer|engineers?|architect|scientist)\b/gi;
 const JUNK_COMPANY = /symmetry financial|\bao central|globe life|american income|family first life|meron financial|destination planners|aisles & abroad|path arc|nogigiddy|careers in travel|homexpress|hexa ?life|senior life|primerica|luxuria vacations|triptastic|\bAIL\b|lunaagencies|\btravels?\b(?! ?port)|travelnow|worldvia|adventures travel/i;
 const JUNK_TITLE = /insurance (?:agent|sales|producer)|life insurance|travel (?:agent|advisor|consultant|planner)|travel (?:planning|support|booking|destination)|commission[ -]only|vacation ownership|timeshare|\b1099\b|talent (?:pool|community|network)|general application|future opening/i;
 
@@ -31,6 +33,8 @@ export function kindOf(title, company = '') {
   return null;
 }
 const SENIOR_RX = new RegExp(SENIOR, 'i');
+// Near home shift leads and supervisors are ordinary jobs; directors and general managers still are not.
+const LOCAL_LEAD = /\b(?:lead|supervisor)\b/gi;
 export function isTooSenior(title) {
   const t = String(title || '').replace(/\blead (?:generat\w*|brand ambassador)|\b(?:to|for) (?:the )?(?:ceo|vp|president|director)\b/gi, '');
   return SENIOR_RX.test(t) && !/\b(?:trainee|in training|assistant to|executive assistant|administrative assistant)\b/i.test(t);
@@ -47,13 +51,15 @@ export function statesIn(text) {
   return [...new Set([...names, ...codes])];
 }
 const escape = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// Names found nowhere else in the US, for postings that leave the state off ("Myrtle Beach area").
+const ONE_OF_A_KIND = /^(?:(?:North |N\.? )?Myrtle Beach|Surfside Beach|Murrells Inlet|Pawleys Island|Bald Head Island|Isle of Palms|Folly Beach|Kiawah Island|Moncks Corner|Holden Beach|Ocean Isle Beach|Carolina Forest)$/;
 export function townFinder(towns) {
   const list = ['SC', 'NC'].flatMap(state => Object.entries(towns[state] || {}).map(([name, at]) => ({ name, state, at, rx: new RegExp(`(?<![A-Za-z])${escape(name)}(?![A-Za-z])`, 'i') })))
     .sort((a, b) => b.name.length - a.name.length);
   return location => {
-    for (const part of String(location || '').split(/[;|]/)) {
+    for (const part of String(location || '').replace(/\s+/g, ' ').split(/[;|]/)) {
       const states = statesIn(part.replace(/\b(?:sc|nc)\b/g, s => s.toUpperCase()));
-      const hit = list.find(t => states.includes(t.state) && t.rx.test(part));
+      const hit = list.find(t => (states.length ? states.includes(t.state) : ONE_OF_A_KIND.test(t.name)) && t.rx.test(part));
       if (hit) return { name: `${hit.name.replace(/^Mt\.? /, 'Mount ').replace(/^N\.? /, 'North ').replace("Monck's", 'Moncks').replace(/^Ocean Isle$/, 'Ocean Isle Beach')}, ${hit.state}`, at: hit.at };
     }
     return null;
@@ -89,18 +95,21 @@ export function firstPass(row, { findTown, filters = {} }) {
   if (JUNK_COMPANY.test(company) || JUNK_TITLE.test(title) || isJunk({ title, company, url: row.url }, filters)) return { drop: 'junk' };
   if (isCruise({ title, company }, filters)) return { drop: 'cruise' };
   if ((filters.skipCompanies || []).some(c => company.toLowerCase().includes(c.name.toLowerCase()))) return { drop: 'skip-company' };
-  if (isTooSenior(title)) return { drop: 'senior' };
   if (needsOtherLanguage(title)) return { drop: 'language' };
   let kind = kindOf(title, company);
   const town = findTown(row.location), away = town ? miles(HOME, town.at) : Infinity;
+  if (isTooSenior(away <= 45 ? title.replace(LOCAL_LEAD, '') : title)) return { drop: 'senior' };
   const { remote, tied } = town ? { remote: false, tied: '' } : remoteInfo(row);
-  if (kind !== 'water' && LICENSED.test(title)) return { drop: 'needs-licence' };
+  const fields = kind && kind !== 'water' ? title.replace(FIELD_WORD, '') : title;
+  if (kind !== 'water' && LICENSED.test(fields)) return { drop: 'needs-licence' };
   // Near home Luke wants any job without a licence; elsewhere the other-careers list applies.
-  if (kind !== 'water' && away > 45 && OTHER_CAREER.test(title.replace(/accounts? (?:payable|receivable)|accounting/gi, ''))) return { drop: 'other-career' };
+  if (kind !== 'water' && away > 45 && OTHER_CAREER.test(fields.replace(/accounts? (?:payable|receivable)|accounting/gi, ''))) return { drop: 'other-career' };
   if (kind === 'water' && needsLicence({ title }, filters.profile)) return { drop: 'needs-licence' };
   // Near home, any job counts.
   if (!kind && away <= 45) kind = 'local';
   if (!kind) return { drop: 'off-track' };
+  // Down the coast past the radar, only boat jobs are worth it.
+  if (town && away > 110) return kind === 'water' ? { kind, town: null, remote: false, tied: '', far: true, coast: true } : { drop: 'too-far' };
   if (town) return { kind, town, remote: false, tied: '' };
   if (remote) return { kind, town: null, remote: true, tied };
   if (kind === 'water') return { kind, town: null, remote: false, tied: '', far: true };
@@ -166,10 +175,12 @@ export function finish(row, first, nowIso) {
   const aboard = first.kind === 'water' && (isLiveAboard(row.title) || hasHousing(probe));
   // Far boat jobs must be live-aboard, housed, or pay $24/hr or more (his distance rule).
   const onBoats = /deck|dock|captain|\bmate\b|crew|boat (?:operator|driver)|yacht|mariner|seaman|vessel operator|sailing|tug|barge/i.test(row.title);
-  if (first.far && !aboard && !(onBoats && yearly >= 24 * 2080)) return { drop: 'far-shore-job' };
+  if (first.far && !first.coast && !aboard && !(onBoats && yearly >= 24 * 2080)) return { drop: 'far-shore-job' };
   const years = requiredYears(text), posted = /^\d{4}-\d\d-\d\d/.test(row.posted_at || '') ? row.posted_at.slice(0, 10) : null;
   // A remote job pinned to another state that also wants years he doesn't have isn't worth his click.
   if (first.tied && years >= 5) return { drop: 'other-state-and-senior' };
+  // Last season's holiday help is over even when the ad is still up.
+  if (posted && /\b(?:seasonal|holiday)\b/i.test(row.title) && first.kind !== 'water' && Date.parse(nowIso) - Date.parse(posted) > 30 * 86400000) return { drop: 'season-over' };
   const age = posted ? (Date.parse(nowIso) - Date.parse(posted)) / 86400000 : 30;
   const easy = EASY.has(row.ats_type), away = first.town ? miles(HOME, first.town.at) : null;
   let score = first.kind === 'local' ? 40 : 55;
@@ -181,6 +192,7 @@ export function finish(row, first, nowIso) {
   if (/\b(?:entry|junior|trainee|no experience|will train|associate|coordinator|assistant|development rep\w*|sdr|bdr)\b/i.test(row.title)) score += 7;
   if (/\b(?:enterprise|strategic|global|national|key account|regional|principal|manager)\b/i.test(row.title) && !/customer success|account manager/i.test(row.title)) score -= 10;
   if (pay) score += 3;
+  if (row.viaBoard) score -= 6; // the employer's own page wins over a job-board copy
   const track = first.kind === 'water' ? (!first.town ? 'marine-national' : away <= 45 ? 'marine-local' : 'marine-chs') : TRACK[first.kind];
   return { id: makeId({ url: row.url }), title: cleanText(row.title, 110), company: cleanText(row.company, 60), location: cleanText(row.location, 70), track,
     town: first.town?.name || null, remote: first.remote, tied: first.tied, aboard, system: row.ats_type, easy, url: row.url, pay, yearly, posted, years, degree: degreeWanted(list), wants: experienceWanted(list), score: Math.max(0, Math.min(100, score)) };
@@ -200,4 +212,15 @@ export function dedupe(jobs) {
     if (!seen.has(key)) seen.set(key, job);
   }
   return [...seen.values()];
+}
+
+// Nearest town on the radar for sources that give a point on the map instead of a clean town name.
+export function nearestTown(towns, lat, lon, within = 12) {
+  if (lat == null || lon == null) return '';
+  let best = null;
+  for (const state of ['SC', 'NC']) for (const [name, at] of Object.entries(towns[state] || {})) {
+    const away = miles(at, [Number(lat), Number(lon)]);
+    if (away <= within && (!best || away < best.away)) best = { away, name: `${name}, ${state}` };
+  }
+  return best?.name || '';
 }

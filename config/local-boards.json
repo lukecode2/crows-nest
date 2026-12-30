@@ -1,0 +1,79 @@
+{
+  "_about": "Local job sources read once a day by scripts/lib/local-sources.mjs for the radar, on top of the big career-page file. Every site's robots.txt is checked on each run.",
+  "adzuna": [
+    {
+      "where": "Myrtle Beach, SC",
+      "distance": 80,
+      "pages": 16
+    },
+    {
+      "where": "Charleston, SC",
+      "distance": 40,
+      "pages": 5,
+      "what_or": "sales marketing account marina boat deckhand dock coordinator administrative"
+    },
+    {
+      "where": "Wilmington, NC",
+      "distance": 50,
+      "pages": 4,
+      "what_or": "sales marketing account marina boat deckhand dock coordinator administrative"
+    },
+    {
+      "where": "",
+      "pages": 2,
+      "what_or": "deckhand dockhand dockmaster boatswain"
+    }
+  ],
+  "usajobs": [
+    {
+      "where": "Myrtle Beach, South Carolina",
+      "radius": 75
+    },
+    {
+      "where": "Charleston, South Carolina",
+      "radius": 40
+    },
+    {
+      "where": "Wilmington, North Carolina",
+      "radius": 40
+    }
+  ],
+  "boards": [
+    {
+      "name": "Myrtle Beach Area Chamber",
+      "type": "chamber",
+      "url": "https://myrtlebeachareachamber.mcjobboard.net/jobs"
+    },
+    {
+      "name": "Elliott Realty / Elliott Beach Rentals",
+      "type": "elliott",
+      "url": "https://elliottjobs.com/",
+      "location": "North Myrtle Beach, SC"
+    },
+    {
+      "name": "HTC",
+      "type": "icims",
+      "url": "https://careers-htcinc.icims.com/jobs/search?ss=1",
+      "states": [
+        "SC"
+      ]
+    },
+    {
+      "name": "Lowes Foods",
+      "type": "icims",
+      "url": "https://careers-lowesfoods.icims.com/jobs/search?ss=1&searchLocation=12781-12824",
+      "states": [
+        "SC"
+      ],
+      "maxPages": 6
+    }
+  ],
+  "_checked": {
+    "SC Works / NC Works": "robots.txt disallows all robots. The same listings come through the national job-bank feed (CareerOneStop), which needs an access request.",
+    "Craigslist": "Blocks robots (403).",
+    "Horry County Schools, Broadway at the Beach, Barefoot Landing, Brookgreen Gardens": "Their sites refuse robots (403).",
+    "Already in the career-page file": "Bald Head Island ferry and marina, Suntex Marinas, West Marine, Kingston/EOS resorts, Travel + Leisure (Club Wyndham), Ocean Lakes, Horry County, North Myrtle Beach, Myrtle Beach, Tidelands, McLeod.",
+    "Coastal Carolina University": "robots.txt disallows all robots except search engines.",
+    "Not read": "Paycom, UKG and Santee Cooper pages are built by script. All of these are linked under 'Local places to check by hand' on the Radar page (js/config.js)."
+  }
+}

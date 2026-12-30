@@ -1,4 +1,4 @@
-import { RADAR_GROUPS } from '../config.js';
+import { RADAR_GROUPS, CHECK_BY_HAND } from '../config.js';
 import { safeUrl } from '../logic.js';
 import { h, button, pageHeading, empty, toast, field, trackChip } from '../ui.js';
 import { DEFAULT_CENTER, RANGES, RINGS, SWEEP_SECONDS, SORTS, blips, placeLabels, ringRadius, selectJobs, spread } from '../radar.js';
@@ -101,5 +101,7 @@ export function radar(store, viewState, rerender) {
     ui.mode === 'radar' && h('section', { class: 'radar-panel', 'aria-label': 'Radar' }, h('div', { class: 'radar-controls' }, field('Center on', spot), locate, range), scope(), h('p', { class: 'muted small radar-hint' }, 'Tap a town to see its jobs. Bigger dot, more jobs. Remote jobs are in their own tab.')),
     h('div', { class: 'search-row' }, field('Search', search, 'search-field'), field('Sort by', sort), check('Posted in the last 3 days', 'recent'), check('Usually no account needed', 'easyOnly'), check('No firm degree requirement', 'noDegree'), check('Include remote jobs tied to another state', 'showTied')),
     count, h('div', { class: 'feed-grid' }, ...found.slice(0, ui.limit).map(card), !found.length && empty('◎', 'Nothing on this heading', 'Widen the range or clear a filter.')),
-    found.length > ui.limit && button(`Show ${Math.min(PAGE, found.length - ui.limit)} more`, () => { ui.limit += PAGE; rerender(); }, 'button secondary show-more'));
+    found.length > ui.limit && button(`Show ${Math.min(PAGE, found.length - ui.limit)} more`, () => { ui.limit += PAGE; rerender(); }, 'button secondary show-more'),
+    h('details', { class: 'by-hand' }, h('summary', {}, `Local places to check by hand (${CHECK_BY_HAND.reduce((n, g) => n + g.links.length, 0)})`), h('p', { class: 'muted small' }, 'Their sites don’t let a robot read the jobs, so open these yourself about once a week.'),
+      h('div', { class: 'by-hand-groups' }, ...CHECK_BY_HAND.map(g => h('div', {}, h('h3', {}, g.group), h('ul', {}, ...g.links.map(([name, url]) => h('li', {}, h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, name)))))))));
 }

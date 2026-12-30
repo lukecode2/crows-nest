@@ -24,6 +24,33 @@ export const RADAR_GROUPS = [
   { id: 'web', label: 'Web & design', color: '#962C7C', tracks: ['ai-web'] },
   { id: 'local', label: 'Other local', color: '#A33B16', tracks: ['quick-cash'] }
 ];
+// Local places whose job pages a robot can't read (they refuse robots or build the page by script). Shown on the Radar page to open by hand.
+export const CHECK_BY_HAND = [
+  { group: 'Boats & water', links: [
+    ['Morningstar Marinas', 'https://www.morningstarmarinas.com/careers/'],
+    ['Safe Harbor Marinas', 'https://safeharbor.com/careers'],
+    ['SC boatbuilders (Boating & Fishing Alliance)', 'https://www.scbfa.com/careers/'],
+    ['SkyWheel Myrtle Beach', 'https://skywheelmb.com/employment/']] },
+  { group: 'Local job boards', links: [
+    ['SC Works (state job bank)', 'https://jobs.scworks.org/'],
+    ['Craigslist Myrtle Beach', 'https://myrtlebeach.craigslist.org/search/jjj'],
+    ['Myrtle Beach Chamber job board', 'https://myrtlebeachareachamber.mcjobboard.net/jobs']] },
+  { group: 'Big local employers', links: [
+    ['Coastal Carolina University', 'https://jobs.coastal.edu/postings/search'],
+    ['Horry County Schools', 'https://www.horrycountyschools.net/careers'],
+    ['Conway Medical Center', 'https://www.conwaymedicalcenter.com/careers/'],
+    ['Santee Cooper', 'https://www.santeecooper.com/careers/'],
+    ['Anderson Brothers Bank', 'https://www.abbank.com/about-abb/careers'],
+    ['Conway National Bank', 'https://conwaynationalbank.com/about-us/employment-opportunities/'],
+    ['Coastal Carolina National Bank', 'https://www.myccnb.com/about-us/careers/'],
+    ['South Atlantic Bank', 'https://southatlantic.bank/careers/'],
+    ['Burroughs & Chapin (Broadway at the Beach)', 'https://legacy.burroughschapin.com/career-opportunities/'],
+    ['Founders golf courses', 'https://foundersgroupinternational.com/myrtle-beach-golf-jobs/'],
+    ['Vacation Myrtle Beach', 'https://www.vacationmyrtlebeach.com/jobs/'],
+    ['The Carolina Opry', 'https://thecarolinaopry.com/careers/'],
+    ['WonderWorks', 'https://www.wonderworksonline.com/myrtle-beach/employment/'],
+    ['Coast RTA', 'https://coastrta.com/career-opportunities/']] }
+];
 export const BOAT_SHOW = { name: 'Fort Lauderdale International Boat Show', start: '2026-10-28', end: '2026-11-01' };
 export const DISMISS_REASONS = [
   { id: 'not-interested', label: 'Not interested' }, { id: 'too-far', label: 'Too far' },
