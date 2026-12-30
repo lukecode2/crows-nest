@@ -56,6 +56,8 @@ function render() {
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 window.addEventListener('online', () => store.retry());
+window.addEventListener('message', e => { if (e.source === window && e.origin === location.origin && e.data?.type === 'apply-desk') store.connectDesk(e.data); });
+window.postMessage({ type: 'apply-desk-hello' }, location.origin);
 const dayClock = createDayClock(render);
 document.addEventListener('visibilitychange', () => { if (document.hidden) store.flush(); else dayClock.check(); });
 store.subscribe(render); render(); store.load();

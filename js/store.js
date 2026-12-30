@@ -238,9 +238,15 @@ export function createStore(options = {}) {
     const role = (company, title) => `${company}|${title}`.toLowerCase().replace(/[^a-z0-9|]+/g, ' ').trim();
     const applied = new Set(state.tracker.jobs.filter(j => j.stage !== 'dockside').map(j => role(j.company, j.role)));
     const isUnseen = unseen();
-    return (state.careers?.jobs || []).filter(j => isUnseen(j) && !applied.has(role(j.company, j.title)));
+    return (state.careers?.jobs || []).filter(j => isUnseen(j) && !state.desk?.sent.has(j.id) && !applied.has(role(j.company, j.title)));
   }
   let careersLoad, asksLoad;
+  // Luke's private Apply Desk, announced by its Chrome extension. Held in memory only: this repo is public, so what he sent never goes in the tracker by itself.
+  function connectDesk({ desk, applied } = {}) {
+    let home; try { home = new URL(desk); } catch { return; }
+    if (home.protocol !== 'http:' || !/^(?:127\.0\.0\.1|100\.\d+\.\d+\.\d+)$/.test(home.hostname)) return;
+    state.desk = { home: home.origin, sent: new Set((Array.isArray(applied) ? applied : []).map(a => String(a?.id))) }; emit();
+  }
   function loadCareers() {
     if (!careersLoad) careersLoad = jsonFile(sample ? 'tests/app/fixtures/careers.sample.json' : 'data/career-jobs.json').then(data => {
       if (!Array.isArray(data?.jobs) || !data.towns) throw new Error('Invalid career list');
@@ -259,7 +265,7 @@ export function createStore(options = {}) {
       (safeUrl(employer.url) && job.link === employer.url));
   }
   return {
-    state, load, reloadFeed, refreshFeed, save, flush, updateJob, addJob, visibleFeed, visibleCareers, loadCareers, loadAsks, directoryJob,
+    state, load, reloadFeed, refreshFeed, save, flush, updateJob, addJob, visibleFeed, visibleCareers, loadCareers, loadAsks, connectDesk, directoryJob,
     updateDirectory(id, patch) {
       const previous = state.tracker.directory[id] || { status: 'not-yet', note: '' };
       const status = patch.status === undefined ? previous.status : patch.status;

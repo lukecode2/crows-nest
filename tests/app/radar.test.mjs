@@ -46,3 +46,8 @@ test('every range has rings, and the page opens on one of them', async () => {
   const opens = Number(readFileSync(new URL('../../js/views/radar.js', import.meta.url), 'utf8').match(/range: (\d+)/)[1]);
   assert.ok(RANGES.includes(opens)); for (const r of RANGES) assert.equal(RINGS[r].at(-1), r);
 });
+test('Apply Desk can only be a private address', async () => {
+  const { readFileSync } = await import('node:fs'), source = readFileSync(new URL('../../js/store.js', import.meta.url), 'utf8');
+  const rx = new RegExp(source.match(/!\/(\^\(\?:127.*?\$)\/\.test\(home\.hostname\)/)[1]);
+  assert.ok(rx.test('100.92.1.2') && rx.test('127.0.0.1')); assert.ok(!rx.test('evil.com') && !rx.test('100.evil.com'));
+});

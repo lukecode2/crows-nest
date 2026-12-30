@@ -27,7 +27,10 @@ sites and government feeds, filters them to what fits Luke, and publishes them t
   Local extras (`config/local-boards.json`, `scripts/lib/local-sources.mjs`): Adzuna within 50 miles (newest pages plus a moving slice, kept 3 weeks), federal jobs,
   local employer boards. Sites robots can't read are linked on the Radar page (`CHECK_BY_HAND` in `js/config.js`). Local postings count for a year, others 45 days.
   Runs daily from `.github/workflows/careers.yml`. For fast rule changes, save a local parquet and set `CAREER_SOURCE`.
-  Design and the next part (Apply): `docs/private/2026-12-30-career-finder-and-apply-design.md` (on the Mac mini only).
+  **Apply Desk** (private app, `~/Desktop/Projects/Personal/apply-desk`, own CLAUDE.md) does the applying. Its Chrome extension tells this site its address and what was sent; the Radar
+  then shows an Apply button and hides sent jobs. That stays in the browser: never write it into the tracker, this repo is public.
+  Indeed and Glassdoor come through JobSpy (`scripts/indeed-save.py`), run by the same workflow.
+  Design: `docs/private/2026-12-30-career-finder-and-apply-design.md` (on the Mac mini only).
 
 ## Run and test
 - `npm test` (node --test, ~200 tests). Must pass before pushing.

@@ -4,7 +4,7 @@
 - 2026-12-30: **Radar tab** built: jobs straight from company career pages (~9,800 a day's list), radar or sortable list, and the degree and
   experience each job wants. Receptionist jobs and Carahsoft are filtered out everywhere.
   Later that day the search was widened: year-old local postings, Adzuna's whole local list, federal jobs, boat wording fixes, check-by-hand list.
-  **Next: Part 2, Apply.** Plan in docs/private/ (Mac mini only).
+  **Part 2, Apply Desk, is built** (separate private project `apply-desk`). Next: Luke installs the extension and checks his first applications.
 - 2026-11-22: weekly check done. SimplyHired re-saved from the Mac (72 jobs). Hand-picked **top5.html** page (linked from
   the header): NPS Deckhand (closes 11/23), ARS NMB lead generator, RoadRunner SDR, HGV Ocean 22 valet, Zodiac boat assembly.
   Every link checked live. Ferguson MB has expired; FedEx/Ingram Learn4Good links are dead (410). Redo top5.html each week.
@@ -29,10 +29,5 @@
 - Can't watch: CDW (Cloudflare bot check), ThunderCat (Word docs + email to HR).
 - Carahsoft job pages list no city; the robot marks them "ask if remote".
 
-## Next idea: try JobSpy (Luke said to save it as a note, 2026-12-26. NOT installed, no OK to download yet)
-- **JobSpy** (github.com/speedyapply/JobSpy, MIT, 5,176 stars, updated Dec 25, 2026): one Python call searches Indeed, LinkedIn,
-  ZipRecruiter and Glassdoor. Might replace the SimplyHired Mac-save workaround (GitHub gets a 403) and add
-  LinkedIn jobs. It's Python and this repo is Node, so it would run as a small side script that writes JSON.
-- Luke has been told about it. **Ask him for a yes before downloading**, then: put it in a separate test folder on the Mac, run one
-  Myrtle Beach search, show him the jobs. If they're bad or the sites block it, delete the folder.
-- If the test is good: run it once from GitHub Actions to see whether Indeed blocks it there too.
+## JobSpy: done 2026-12-30
+- Luke said yes. Works from GitHub too: Indeed + Glassdoor, ~2,400 local jobs in a minute. LinkedIn (429) and ZipRecruiter (307) block it, so they are off.

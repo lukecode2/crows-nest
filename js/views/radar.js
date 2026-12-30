@@ -85,7 +85,8 @@ export function radar(store, viewState, rerender) {
     return h('article', { class: 'job-card radar-card' }, h('div', { class: 'section-top card-top' }, trackChip(job.track), h('span', { class: 'card-badges' }, job.aboard && h('span', { class: 'new-badge' }, 'LIVE ABOARD'), job.easy && h('span', { class: 'new-badge' }, 'USUALLY NO ACCOUNT'))),
       h('h2', {}, link ? h('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, job.title, h('span', { class: 'external-arrow', 'aria-hidden': 'true' }, '↗')) : job.title), h('p', { class: 'job-company' }, job.company), h('p', { class: 'muted small' }, facts), job.pay && h('p', { class: 'job-pay' }, job.pay),
       h('dl', { class: 'asks' }, h('div', {}, h('dt', {}, 'Degree they want'), h('dd', {}, degree)), h('div', {}, h('dt', {}, 'Experience they want'), h('dd', {}, years))), toggle, more,
-      h('div', { class: 'card-actions' }, link && h('a', { class: 'button primary', href: link, target: '_blank', rel: 'noopener noreferrer' }, 'Open'), button('I applied', save('castoff'), 'button secondary'), button('Save', save('dockside'), 'button secondary'),
+      h('div', { class: 'card-actions' }, store.state.desk && h('a', { class: 'button primary', href: `${store.state.desk.home}/#job=${encodeURIComponent(job.id)}`, target: '_blank', rel: 'noopener' }, 'Apply'),
+        link && h('a', { class: `button ${store.state.desk ? 'secondary' : 'primary'}`, href: link, target: '_blank', rel: 'noopener noreferrer' }, 'Open'), button('I applied', save('castoff'), 'button secondary'), button('Save', save('dockside'), 'button secondary'),
         button('Not for me', () => { store.dismiss(job, 'not-interested'); toast('Job hidden.', { label: 'Undo', run: () => store.undoDismiss(job.id) }); }, 'button quiet')));
   }
 
