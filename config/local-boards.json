@@ -4,18 +4,21 @@
     {
       "where": "Myrtle Beach, SC",
       "distance": 80,
-      "pages": 16
+      "pages": 10,
+      "deep": 14,
+      "depth": 140,
+      "what_exclude": "nurse rn lpn cna physician therapist surgical clinical hospice cdl locum caregiver medical pharmacist"
     },
     {
       "where": "Charleston, SC",
       "distance": 40,
-      "pages": 5,
+      "pages": 4,
       "what_or": "sales marketing account marina boat deckhand dock coordinator administrative"
     },
     {
       "where": "Wilmington, NC",
       "distance": 50,
-      "pages": 4,
+      "pages": 3,
       "what_or": "sales marketing account marina boat deckhand dock coordinator administrative"
     },
     {
@@ -74,6 +77,7 @@
     "Horry County Schools, Broadway at the Beach, Barefoot Landing, Brookgreen Gardens": "Their sites refuse robots (403).",
     "Already in the career-page file": "Bald Head Island ferry and marina, Suntex Marinas, West Marine, Kingston/EOS resorts, Travel + Leisure (Club Wyndham), Ocean Lakes, Horry County, North Myrtle Beach, Myrtle Beach, Tidelands, McLeod.",
     "Coastal Carolina University": "robots.txt disallows all robots except search engines.",
-    "Not read": "Paycom, UKG and Santee Cooper pages are built by script. All of these are linked under 'Local places to check by hand' on the Radar page (js/config.js)."
+    "Not read": "Paycom, UKG and Santee Cooper pages are built by script. All of these are linked under 'Local places to check by hand' on the Radar page (js/config.js).",
+    "HTC and Lowes Foods (iCIMS)": "icims.com did not answer from the Mac or from GitHub on 2026-12-30; retried on every run."
   }
 }

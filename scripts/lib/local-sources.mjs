@@ -12,22 +12,29 @@ export const politeHttp = Object.fromEntries(['getJson', 'getText'].map(m => [m,
 
 export function adzunaRow(j, towns) {
   const area = j.location?.area || [], state = area[1] === 'South Carolina' ? 'SC' : area[1] === 'North Carolina' ? 'NC' : area[1] || '';
-  const named = area.length > 3 ? `${area.at(-1)}, ${state}` : '';
+  const last = area.length > 2 ? area.at(-1) : '', known = towns[state]?.[last] ? `${last}, ${state}` : '';
   const guessed = String(j.salary_is_predicted) === '1';
-  return { title: plain(j.title), company: j.company?.display_name || '', location: named || nearestTown(towns, j.latitude, j.longitude) || [j.location?.display_name, state].filter(Boolean).join(', '),
-    posted_at: j.created || '', url: j.redirect_url, description: j.description || '', ats_type: 'adzuna', viaBoard: true, salary_min: guessed ? 0 : j.salary_min, salary_max: guessed ? 0 : j.salary_max };
+  return { title: plain(j.title), company: j.company?.display_name || '', location: known || nearestTown(towns, j.latitude, j.longitude) || [last || j.location?.display_name, state].filter(Boolean).join(', '),
+    posted_at: j.created || '', url: j.redirect_url, key: j.id ? `https://www.adzuna.com/ad/${j.id}` : '', description: j.description || '', ats_type: 'adzuna', viaBoard: true, salary_min: guessed ? 0 : j.salary_min, salary_max: guessed ? 0 : j.salary_max };
+}
+// The newest pages every day, plus a slice further down that moves along daily. The finder keeps Adzuna jobs for three weeks,
+// so the whole list fills in over about a week without going past the free plan (about 2,500 calls a month, shared with the feed).
+export function adzunaPages({ pages, deep = 0, depth = 0 }, env = {}, now = new Date()) {
+  const slice = Number(env.ADZUNA_DEEP) && deep ? Number(env.ADZUNA_DEEP) : deep;
+  const start = depth > pages && slice ? pages + (Math.floor(now.getTime() / 86400000) * slice) % (depth - pages) : 0;
+  return [...Array.from({ length: pages }, (_, i) => i + 1), ...(start ? Array.from({ length: slice }, (_, i) => pages + 1 + (start - pages + i) % (depth - pages)) : [])];
 }
 async function adzuna({ config, env, towns, api, pause = 2600, log }) {
   if (!env.ADZUNA_APP_ID || !env.ADZUNA_APP_KEY) throw new Error('missing key');
   const rows = [];
-  for (const search of config.adzuna || []) for (let page = 1; page <= search.pages; page++) {
-    const params = new URLSearchParams({ app_id: env.ADZUNA_APP_ID, app_key: env.ADZUNA_APP_KEY, results_per_page: '50', max_days_old: '45', sort_by: 'date', ...(search.where ? { where: search.where, distance: String(search.distance) } : {}), ...(search.what_or ? { what_or: search.what_or } : {}) });
+  for (const search of config.adzuna || []) for (const page of adzunaPages(search, env)) {
+    const params = new URLSearchParams({ app_id: env.ADZUNA_APP_ID, app_key: env.ADZUNA_APP_KEY, results_per_page: '50', max_days_old: '45', sort_by: 'date', ...(search.where ? { where: search.where, distance: String(search.distance) } : {}), ...(search.what_or ? { what_or: search.what_or } : {}), ...(search.what_exclude ? { what_exclude: search.what_exclude } : {}) });
     let data;
     // One failed page must not lose the rest.
     try { data = await api.getJson(`https://api.adzuna.com/v1/api/jobs/us/search/${page}?${params}`); } catch (error) { log(`adzuna ${search.where || 'US'} page ${page}: HTTP ${error.status || 'error'}`); break; }
     rows.push(...(data.results || []).map(j => adzunaRow(j, towns)));
     if (page === 1) log(`adzuna ${search.where || 'US'}: ${data.count} listed`);
-    if ((data.results || []).length < 50) break;
+    if (page <= search.pages && (data.results || []).length < 50) break;
     await wait(pause);
   }
   return rows;
@@ -41,7 +48,7 @@ async function usajobs({ config, env, api }) {
     for (const { MatchedObjectDescriptor: j } of data.SearchResult?.SearchResultItems || []) {
       const salary = j.PositionRemuneration?.[0] || {}, places = (j.PositionLocation || []).map(p => p.LocationName).filter(Boolean);
       const near = places.filter(p => /South Carolina|North Carolina/.test(p));
-      rows.push({ title: j.PositionTitle, company: j.OrganizationName || j.DepartmentName || '', location: (near.length ? near : [j.PositionLocationDisplay]).slice(0, 12).join('; '), posted_at: j.PublicationStartDate || '', url: j.PositionURI,
+      rows.push({ title: j.PositionTitle, company: j.OrganizationName || j.DepartmentName || '', location: (near.length ? near : [j.PositionLocationDisplay]).slice(0, 12).join('; '), posted_at: j.PublicationStartDate || '', url: String(j.PositionURI || '').replace(':443', ''),
         description: [j.UserArea?.Details?.JobSummary, j.QualificationSummary, ...[j.UserArea?.Details?.Requirements].flat()].filter(Boolean).join('\n'), ats_type: 'usajobs',
         ...(/PA|PH|Year|Hour/i.test(salary.RateIntervalCode || '') ? { salary_min: salary.MinimumRange, salary_max: salary.MaximumRange } : {}) });
     }

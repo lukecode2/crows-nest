@@ -170,7 +170,9 @@ export function finish(row, first, nowIso) {
   if (insuranceRecruiting({ ...probe, snippet: text.slice(0, 1500) })) return { drop: 'commission-insurance' };
   if (first.kind === 'water' && !marineFit({ ...probe, location: row.location }, t => isMarineTitle(t) || kindOf(t) === 'water')) return { drop: 'not-marine' };
   if (first.kind === 'water' && needsCredentialHeLacks({ ...probe }, {})) return { drop: 'needs-licence' };
-  const { pay, yearly } = payOf(row, text);
+  let { pay, yearly } = payOf(row, text);
+  // "$100/hr" on a shop or restaurant job is a misread bonus.
+  if (first.kind === 'local' && /\/hr$/.test(pay) && yearly > 75 * 2080) { pay = ''; yearly = 0; }
   if (yearly && yearly < 7.25 * 2080) return { drop: 'pay-too-low' };
   const aboard = first.kind === 'water' && (isLiveAboard(row.title) || hasHousing(probe));
   // Far boat jobs must be live-aboard, housed, or pay $24/hr or more (his distance rule).
@@ -194,7 +196,7 @@ export function finish(row, first, nowIso) {
   if (pay) score += 3;
   if (row.viaBoard) score -= 6; // the employer's own page wins over a job-board copy
   const track = first.kind === 'water' ? (!first.town ? 'marine-national' : away <= 45 ? 'marine-local' : 'marine-chs') : TRACK[first.kind];
-  return { id: makeId({ url: row.url }), title: cleanText(row.title, 110), company: cleanText(row.company, 60), location: cleanText(row.location, 70), track,
+  return { id: makeId({ url: row.key || row.url }), title: cleanText(row.title, 110), company: cleanText(row.company, 60), location: cleanText(row.location, 70), track,
     town: first.town?.name || null, remote: first.remote, tied: first.tied, aboard, system: row.ats_type, easy, url: row.url, pay, yearly, posted, years, degree: degreeWanted(list), wants: experienceWanted(list), score: Math.max(0, Math.min(100, score)) };
 }
 // Jobs the older feed already vetted (boat companies, local boards) join the radar with the same shape.

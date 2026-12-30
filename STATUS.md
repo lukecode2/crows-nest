@@ -3,6 +3,7 @@
 ## Where it stands
 - 2026-12-30: **Radar tab** built: jobs straight from company career pages (~9,800 a day's list), radar or sortable list, and the degree and
   experience each job wants. Receptionist jobs and Carahsoft are filtered out everywhere.
+  Later that day the search was widened: year-old local postings, Adzuna's whole local list, federal jobs, boat wording fixes, check-by-hand list.
   **Next: Part 2, Apply.** Plan in docs/private/ (Mac mini only).
 - 2026-11-22: weekly check done. SimplyHired re-saved from the Mac (72 jobs). Hand-picked **top5.html** page (linked from
   the header): NPS Deckhand (closes 11/23), ARS NMB lead generator, RoadRunner SDR, HGV Ocean 22 valet, Zodiac boat assembly.

@@ -39,6 +39,8 @@ export const CHECK_BY_HAND = [
     ['Coastal Carolina University', 'https://jobs.coastal.edu/postings/search'],
     ['Horry County Schools', 'https://www.horrycountyschools.net/careers'],
     ['Conway Medical Center', 'https://www.conwaymedicalcenter.com/careers/'],
+    ['HTC (Horry Telephone)', 'https://www.htcinc.net/careers/'],
+    ['Lowes Foods', 'https://www.lowesfoods.com/careers'],
     ['Santee Cooper', 'https://www.santeecooper.com/careers/'],
     ['Anderson Brothers Bank', 'https://www.abbank.com/about-abb/careers'],
     ['Conway National Bank', 'https://conwaynationalbank.com/about-us/employment-opportunities/'],

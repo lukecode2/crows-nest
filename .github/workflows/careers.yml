@@ -2,7 +2,9 @@ name: careers
 on:
   schedule:
     - cron: '40 16 * * *'   # once a day, about an hour after the career-page file is usually refreshed
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      adzuna_deep: { description: 'Extra Adzuna pages to read this once (free plan: 250 calls a day)', default: '' }
 permissions:
   contents: write
 concurrency:
@@ -20,6 +22,7 @@ jobs:
       - run: npm test
       - run: npm run careers
         env:
+          ADZUNA_DEEP: ${{ inputs.adzuna_deep }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}

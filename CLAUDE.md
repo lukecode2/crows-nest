@@ -24,6 +24,8 @@ sites and government feeds, filters them to what fits Luke, and publishes them t
 
 - **Radar / career-page finder** (2026-12-30): `npm ci`, then `npm run careers` reads the free ats-scrapers daily file (9M jobs from company
   career pages) with DuckDB and writes `data/career-jobs.json` + `data/career-asks.json`. Rules: `scripts/lib/career.mjs`; town spots: `config/towns.json`.
+  Local extras (`config/local-boards.json`, `scripts/lib/local-sources.mjs`): Adzuna within 50 miles (newest pages plus a moving slice, kept 3 weeks), federal jobs,
+  local employer boards. Sites robots can't read are linked on the Radar page (`CHECK_BY_HAND` in `js/config.js`). Local postings count for a year, others 45 days.
   Runs daily from `.github/workflows/careers.yml`. For fast rule changes, save a local parquet and set `CAREER_SOURCE`.
   Design and the next part (Apply): `docs/private/2026-12-30-career-finder-and-apply-design.md` (on the Mac mini only).
 
