@@ -10,6 +10,10 @@
     "feed": "node scripts/fetch-feed.mjs",
     "feed:dry": "node scripts/fetch-feed.mjs --dry",
     "directory": "node scripts/build-directory.mjs",
-    "simplyhired:save": "node scripts/simplyhired-save.mjs"
+    "simplyhired:save": "node scripts/simplyhired-save.mjs",
+    "careers": "node scripts/career-finder.mjs"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "2.0.1-r.2"
   }
 }

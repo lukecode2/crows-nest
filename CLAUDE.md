@@ -4,7 +4,7 @@ Luke's job-hunt dashboard. A robot (`scripts/fetch-feed.mjs`) pulls jobs from jo
 sites and government feeds, filters them to what fits Luke, and publishes them to a phone-friendly site.
 
 - Live site: https://lukecode2.github.io/crows-nest/ (GitHub Pages, from `master`)
-- Repo: github.com/lukecode2/crows-nest (private). **This project pushes to master** (Luke OK'd, 2026-11-13).
+- Repo: github.com/lukecode2/crows-nest (**public**, so nothing personal goes in it; use `docs/private/`, which git ignores). **This project pushes to master** (Luke OK'd, 2026-11-13).
 - Status / handoff: **STATUS.md**. Older fix-up list: CHECKLIST.md.
 
 ## How it works
@@ -22,6 +22,11 @@ sites and government feeds, filters them to what fits Luke, and publishes them t
   and `docs/office-report.md`.
 - `data/all-jobs.json` = every job seen, kept or not, with the drop reason. Use it to find good jobs wrongly dropped.
 
+- **Radar / career-page finder** (2026-12-30): `npm ci`, then `npm run careers` reads the free ats-scrapers daily file (9M jobs from company
+  career pages) with DuckDB and writes `data/career-jobs.json` + `data/career-asks.json`. Rules: `scripts/lib/career.mjs`; town spots: `config/towns.json`.
+  Runs daily from `.github/workflows/careers.yml`. For fast rule changes, save a local parquet and set `CAREER_SOURCE`.
+  Design and the next part (Apply): `docs/private/2026-12-30-career-finder-and-apply-design.md` (on the Mac mini only).
+
 ## Run and test
 - `npm test` (node --test, ~200 tests). Must pass before pushing.
 - `npm run feed:dry` = trial run without saving. API keys (Adzuna, USAJobs, RapidAPI/JSearch, ntfy) live
@@ -31,7 +36,7 @@ sites and government feeds, filters them to what fits Luke, and publishes them t
   which the robot uses when blocked (ignored once it is over 3 days old).
 
 ## Don't
-- Don't hand-edit `data/feed.json`, `data/all-jobs.json`, `data/pagewatch.json`, `data/office-watch.json`
+- Don't hand-edit `data/career-jobs.json`, `data/career-asks.json`, `data/feed.json`, `data/all-jobs.json`, `data/pagewatch.json`, `data/office-watch.json`
   or `docs/office-report.md`; the robot rewrites them.
 - Sites the robot can't read go in `_skipped` in `config/companies.json` with the reason.
 - Codex can't launch browsers on this Mac (crash dialogs); do browser checks with Claude in Chrome / Playwright.

@@ -1,0 +1,22 @@
+{
+  "_about": "Town centres (lat, lon) for the radar. Longest name wins, so North Myrtle Beach beats Myrtle Beach.",
+  "SC": {
+    "Myrtle Beach": [33.689, -78.887], "North Myrtle Beach": [33.816, -78.680], "Conway": [33.836, -79.048], "Carolina Forest": [33.770, -78.900],
+    "Surfside Beach": [33.606, -78.973], "Garden City": [33.593, -78.997], "Murrells Inlet": [33.551, -79.042], "Pawleys Island": [33.433, -79.122],
+    "Georgetown": [33.377, -79.294], "Little River": [33.873, -78.614], "Loris": [34.056, -78.890], "Longs": [33.937, -78.733], "Socastee": [33.684, -78.998],
+    "Aynor": [33.999, -79.198], "Marion": [34.178, -79.401], "Mullins": [34.206, -79.255], "Dillon": [34.417, -79.371], "Latta": [34.338, -79.431],
+    "Andrews": [33.451, -79.561], "Hemingway": [33.754, -79.447], "Johnsonville": [33.818, -79.449], "Kingstree": [33.668, -79.831], "Lake City": [33.871, -79.755],
+    "Florence": [34.195, -79.763], "Darlington": [34.300, -79.876], "Hartsville": [34.374, -80.073], "Manning": [33.695, -80.211],
+    "Charleston": [32.777, -79.931], "North Charleston": [32.885, -79.975], "Mount Pleasant": [32.794, -79.863], "Mt Pleasant": [32.794, -79.863], "Mt. Pleasant": [32.794, -79.863],
+    "Isle of Palms": [32.787, -79.795], "Daniel Island": [32.863, -79.908], "James Island": [32.738, -79.943], "Johns Island": [32.705, -80.053], "Folly Beach": [32.655, -79.940],
+    "Kiawah Island": [32.608, -80.085], "Summerville": [33.019, -80.176], "Goose Creek": [32.981, -80.033], "Moncks Corner": [33.196, -80.013], "Hanahan": [32.919, -80.022],
+    "Ladson": [32.986, -80.110], "Monck's Corner": [33.196, -80.013], "N Charleston": [32.885, -79.975], "N. Charleston": [32.885, -79.975], "N Myrtle Beach": [33.816, -78.680], "N. Myrtle Beach": [33.816, -78.680], "Sumter": [33.920, -80.341], "Walterboro": [32.905, -80.667], "Ridgeville": [33.096, -80.315], "McClellanville": [33.085, -79.461]
+  },
+  "NC": {
+    "Calabash": [33.891, -78.568], "Sunset Beach": [33.881, -78.512], "Ocean Isle Beach": [33.894, -78.427], "Ocean Isle": [33.894, -78.427], "Shallotte": [33.973, -78.386],
+    "Holden Beach": [33.913, -78.304], "Supply": [34.017, -78.267], "Bolivia": [34.068, -78.148], "Oak Island": [33.917, -78.161], "Southport": [33.922, -78.018],
+    "Leland": [34.256, -78.045], "Tabor City": [34.149, -78.877], "Whiteville": [34.339, -78.703], "Chadbourn": [34.322, -78.827], "Fair Bluff": [34.312, -79.034],
+    "Wilmington": [34.226, -77.945], "Wrightsville Beach": [34.209, -77.796], "Carolina Beach": [34.035, -77.894], "Hampstead": [34.368, -77.711], "Burgaw": [34.552, -77.926],
+    "Lumberton": [34.618, -79.009], "Elizabethtown": [34.629, -78.605]
+  }
+}

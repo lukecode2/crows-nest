@@ -1,0 +1,30 @@
+name: careers
+on:
+  schedule:
+    - cron: '40 16 * * *'   # once a day, about an hour after the career-page file is usually refreshed
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: feed
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '24' }
+      - run: npm ci
+      - run: npm test
+      - run: npm run careers
+      - name: Commit jobs
+        run: |
+          git config user.name "crows-nest-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/career-jobs.json data/career-asks.json
+          git diff --cached --quiet && exit 0
+          git commit -m "careers: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

@@ -35,7 +35,10 @@
     "barefoot queen",
     "military sealift command"
   ],
-  "excludeKeywords": [],
+  "excludeKeywords": [
+    "receptionist",
+    "front desk"
+  ],
   "junkSources": [
     "liveblog365.com",
     "66ghz.com",
@@ -72,6 +75,11 @@
       "name": "Not Disclosed",
       "reason": "hidden-employer",
       "why": "Repost with the employer hidden; cannot verify or apply directly (checked 2026-11-05)."
+    },
+    {
+      "name": "Carahsoft",
+      "reason": "already-applied",
+      "why": "Already applied (2026-12-30)."
     }
   ],
   "excludeJobs": [

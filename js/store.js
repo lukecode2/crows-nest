@@ -225,12 +225,33 @@ export function createStore(options = {}) {
     if (job.stage === 'castoff' && !job.dateApplied) job.dateApplied = localToday();
     state.tracker.jobs.push(job); state.tracker.updatedAt = now; changed('tracker'); return job;
   }
-  function visibleFeed() {
+  function unseen() {
     const saved = new Set(state.tracker.jobs.map(j => j.feedId).filter(Boolean));
     const dismissed = new Set(state.dismissed.items.map(j => j.id));
     const urls = new Set(state.dismissed.items.map(j => j.url).filter(Boolean));
     const companies = new Set(state.dismissed.items.filter(j => j.reason === 'company').map(j => j.company.toLowerCase()));
-    return state.feed.jobs.filter(j => !saved.has(j.id) && !dismissed.has(j.id) && !urls.has(j.url) && !companies.has((j.company || '').toLowerCase()));
+    return j => !saved.has(j.id) && !dismissed.has(j.id) && !urls.has(j.url) && !companies.has((j.company || '').toLowerCase());
+  }
+  function visibleFeed() { return state.feed.jobs.filter(unseen()); }
+  // Career-page jobs: also hide a role he already applied to when it is posted under another link.
+  function visibleCareers() {
+    const role = (company, title) => `${company}|${title}`.toLowerCase().replace(/[^a-z0-9|]+/g, ' ').trim();
+    const applied = new Set(state.tracker.jobs.filter(j => j.stage !== 'dockside').map(j => role(j.company, j.role)));
+    const isUnseen = unseen();
+    return (state.careers?.jobs || []).filter(j => isUnseen(j) && !applied.has(role(j.company, j.title)));
+  }
+  let careersLoad, asksLoad;
+  function loadCareers() {
+    if (!careersLoad) careersLoad = jsonFile(sample ? 'tests/app/fixtures/careers.sample.json' : 'data/career-jobs.json').then(data => {
+      if (!Array.isArray(data?.jobs) || !data.towns) throw new Error('Invalid career list');
+      state.careers = data; state.careersError = ''; emit();
+    }).catch(() => { careersLoad = null; state.careersError = 'Can’t load the career-page jobs right now. Reload to try again.'; emit(); });
+    return careersLoad;
+  }
+  // What each posting asks for is a big file, so it loads the first time a card is opened.
+  function loadAsks() {
+    if (!asksLoad) asksLoad = jsonFile(sample ? 'tests/app/fixtures/asks.sample.json' : 'data/career-asks.json').catch(error => { asksLoad = null; throw error; });
+    return asksLoad;
   }
   function directoryJob(employer) {
     return state.tracker.jobs.find(job => job.directoryId === employer.id ||
@@ -238,7 +259,7 @@ export function createStore(options = {}) {
       (safeUrl(employer.url) && job.link === employer.url));
   }
   return {
-    state, load, reloadFeed, refreshFeed, save, flush, updateJob, addJob, visibleFeed, directoryJob,
+    state, load, reloadFeed, refreshFeed, save, flush, updateJob, addJob, visibleFeed, visibleCareers, loadCareers, loadAsks, directoryJob,
     updateDirectory(id, patch) {
       const previous = state.tracker.directory[id] || { status: 'not-yet', note: '' };
       const status = patch.status === undefined ? previous.status : patch.status;

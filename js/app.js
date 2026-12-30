@@ -3,18 +3,19 @@ import { createDayClock } from './day-clock.js';
 import { h } from './ui.js';
 import { helm } from './views/helm.js';
 import { nest } from './views/nest.js';
+import { radar } from './views/radar.js';
 import { voyage } from './views/voyage.js';
 import { papers } from './views/papers.js';
 import { settings } from './views/settings.js';
 import { harbor } from './views/harbor.js';
 const routes = [
-  ['helm', '◉', 'Home', 'Home'], ['nest', '⚑', 'Jobs', 'Jobs'],
+  ['helm', '◉', 'Home', 'Home'], ['radar', '◎', 'Radar', 'Radar'], ['nest', '⚑', 'Jobs', 'Jobs'],
   ['voyage', '✓', 'My Jobs', 'My Jobs'], ['harbor', '☎', 'Places to Call', 'Call'], ['papers', '▤', 'Certificates', 'Certs'], ['settings', '⚙', 'Settings', 'Settings']
 ];
 const store = createStore({ sample: new URLSearchParams(location.search).get('sample') === '1' });
 const viewState = { track: 'all', search: '', sort: 'score', newOnly: false, fastOnly: false, top10: true };
 const main = document.getElementById('main');
-const renderers = { helm, nest, voyage, harbor, papers, settings };
+const renderers = { helm, radar, nest, voyage, harbor, papers, settings };
 let previousRoute;
 function render() {
   const route = location.hash.slice(1).split('?')[0];

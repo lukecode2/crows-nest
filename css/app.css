@@ -268,3 +268,34 @@ main { min-width: 0; min-height: 65vh; padding-top: 22px; }
 .alert-list a { color: var(--primary); }
 .alert-status { font-weight: 600; }
 .status-listed { color: var(--primary); } .status-gone { color: var(--danger); }
+
+/* Radar */
+.segmented { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--control-border); border-radius: 7px; overflow: hidden; background: var(--surface); }
+.segmented button { min-height: 44px; padding: 8px 14px; border: 0; border-radius: 0; background: transparent; color: var(--muted); font-size: 14px; font-weight: 600; }
+.segmented button + button { border-left: 1px solid var(--border); }
+.segmented button.selected { background: var(--primary); color: var(--surface); }
+.place-tabs { display: flex; margin-bottom: 14px; }.place-tabs button { flex: 1 1 auto; font-variant-numeric: tabular-nums; }
+.radar-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 20px; }
+.radar-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-bottom: 14px; }.radar-controls .field { margin: 0; flex: 1 1 180px; }
+.scope { position: relative; width: min(100%, 640px); aspect-ratio: 1; margin: 0 auto; }
+.scope-chart { position: relative; display: block; width: 100%; height: 100%; overflow: visible; }
+.scope-face { fill: none; stroke: var(--primary); stroke-width: .7; }
+.scope-ring { fill: none; stroke: var(--border); stroke-width: .5; }.scope-cross { stroke: var(--border); stroke-width: .35; }
+.scope-miles { font-size: 3.4px; fill: var(--muted); paint-order: stroke; stroke: var(--surface); stroke-width: 1.2; }.scope-compass { font-size: 5px; font-weight: 700; fill: var(--text); }
+.scope-you { fill: var(--highlight); stroke: var(--text); stroke-width: .7; pointer-events: none; }
+.scope-sweep { position: absolute; inset: 5.357%; border-radius: 50%; background: conic-gradient(from 0deg, transparent 0 290deg, rgb(29 78 216 / 4%) 290deg, rgb(29 78 216 / 32%) 360deg), var(--tint); background-blend-mode: normal; animation: scope-spin linear infinite; }
+.blip { cursor: pointer; outline: none; }.blip-hit { fill: transparent; }
+.blip-dot { fill: var(--blip); stroke: var(--surface); stroke-width: .7; }
+.blip-ping { fill: none; stroke: var(--blip); stroke-width: .8; opacity: 0; transform-box: fill-box; transform-origin: center; animation: blip-ping 8s ease-out infinite; animation-delay: var(--delay); pointer-events: none; }
+.blip-count { font-size: 4.2px; font-weight: 700; fill: #fff; pointer-events: none; }
+.blip-name { font-size: 4.4px; font-weight: 600; fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 1.4; pointer-events: none; }
+.blip:hover .blip-dot, .blip:focus-visible .blip-dot, .blip.chosen .blip-dot { stroke: var(--text); stroke-width: 1.2; }.blip.here .blip-dot { stroke: var(--highlight); stroke-width: 1.4; }.blip.chosen .blip-dot { stroke: var(--highlight); stroke-width: 2.4; }
+@keyframes scope-spin { to { transform: rotate(360deg); } }
+@keyframes blip-ping { 0% { opacity: .9; transform: scale(1); } 22% { opacity: 0; transform: scale(2.3); } 100% { opacity: 0; transform: scale(2.3); } }
+.radar-hint { text-align: center; margin-top: 10px; }.radar-count { display: flex; align-items: center; gap: 10px; font-weight: 600; margin-bottom: 14px; }
+.radar-card .card-actions { flex-wrap: wrap; }.asks { margin: 12px 0 4px; display: grid; gap: 8px; border-top: 1px solid var(--border); padding-top: 12px; }.asks > div { display: flex; justify-content: space-between; gap: 14px; font-size: 14px; }.asks dt { color: var(--muted); }.asks dd { margin: 0; font-weight: 600; text-align: right; }
+.asks-more { font-size: 14px; background: var(--tint); border-radius: 7px; padding: 12px 14px; margin: 4px 0 12px; }.asks-more ul { margin: 6px 0 0; padding-left: 18px; }.asks-more li { margin-bottom: 5px; }.asks-more[hidden] { display: none; }
+  .asks-toggle { align-self: flex-start; padding-left: 0; }
+.show-more { display: flex; margin: 0 auto 30px; }
+@media (max-width: 640px) { .radar-view .search-row { display: grid; grid-template-columns: 1fr; gap: 10px; }.segmented button { padding: 8px 10px; font-size: 13px; }.place-tabs { display: grid; grid-template-columns: 1fr 1fr; }.place-tabs button:nth-child(3) { border-left: 0; }.place-tabs button:nth-child(n+3) { border-top: 1px solid var(--border); }.blip-name { font-size: 6px; }.scope-miles { font-size: 5px; }.blip-count { font-size: 5px; }.radar-panel { padding: 12px 8px; } }
+@media (prefers-reduced-motion: reduce) { .scope-sweep { animation: none; }.blip-ping { animation: none; } }
