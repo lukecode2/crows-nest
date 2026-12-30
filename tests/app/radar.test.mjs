@@ -41,3 +41,8 @@ test('a role he applied to is hidden even under another link', async () => {
   assert.deepEqual(store.visibleCareers().map(j => j.id), ['s2']);
   store.dispose();
 });
+test('every range has rings, and the page opens on one of them', async () => {
+  const { RANGES, RINGS } = await import('../../js/radar.js'), { readFileSync } = await import('node:fs');
+  const opens = Number(readFileSync(new URL('../../js/views/radar.js', import.meta.url), 'utf8').match(/range: (\d+)/)[1]);
+  assert.ok(RANGES.includes(opens)); for (const r of RANGES) assert.equal(RINGS[r].at(-1), r);
+});

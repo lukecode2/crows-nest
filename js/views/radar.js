@@ -8,7 +8,7 @@ const svg = (tag, attrs = {}, ...children) => {
   Object.entries(attrs).forEach(([k, v]) => v !== null && el.setAttribute(k, v));
   children.flat().forEach(c => c && el.append(c)); return el;
 };
-const defaults = () => ({ mode: 'radar', range: 50, group: 'all', place: 'local', sort: 'closest', search: '', town: null, limit: PAGE, showTied: false, easyOnly: false, noDegree: false, recent: false });
+const defaults = () => ({ mode: 'radar', range: 60, group: 'all', place: 'local', sort: 'closest', search: '', town: null, limit: PAGE, showTied: false, easyOnly: false, noDegree: false, recent: false });
 // The spot stays on this device only. It is never saved to GitHub.
 function savedCenter() { try { const c = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(c?.at) && c.at.every(Number.isFinite) ? c : DEFAULT_CENTER; } catch (_) { return DEFAULT_CENTER; } }
 const since = date => { const d = Math.floor((Date.now() - Date.parse(date)) / 86400000); return d <= 0 ? 'Posted today' : d === 1 ? 'Posted yesterday' : `Posted ${d} days ago`; };

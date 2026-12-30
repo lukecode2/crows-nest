@@ -1,8 +1,8 @@
 // Radar maths, kept apart from the page so it can be tested without a browser.
 const rad = d => d * Math.PI / 180;
 export const DEFAULT_CENTER = { name: 'Myrtle Beach, SC', at: [33.689, -78.887] };
-export const RANGES = [10, 25, 50, 100];
-export const RINGS = { 10: [2, 5, 10], 25: [5, 10, 25], 50: [5, 15, 30, 50], 100: [10, 25, 50, 100] };
+export const RANGES = [10, 25, 60, 100];
+export const RINGS = { 10: [2, 5, 10], 25: [5, 10, 25], 60: [5, 15, 30, 60], 100: [10, 25, 50, 100] };
 export const SWEEP_SECONDS = 8;
 export function miles([a, b], [c, d]) {
   return 3959 * 2 * Math.asin(Math.sqrt(Math.sin(rad(c - a) / 2) ** 2 + Math.cos(rad(a)) * Math.cos(rad(c)) * Math.sin(rad(d - b) / 2) ** 2));
