@@ -4,7 +4,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { DuckDBInstance } from '@duckdb/node-api';
-import { localRows } from './lib/local-sources.mjs';
+import { localRows, indeedRow } from './lib/local-sources.mjs';
 import { TITLE, firstPass, finish, townFinder, dedupe, fromFeed } from './lib/career.mjs';
 const SOURCE = process.env.CAREER_SOURCE || 'https://storage.stapply.ai/jobs/v1/all.parquet';
 const root = new URL('../', import.meta.url), json = async p => JSON.parse(await readFile(new URL(p, root), 'utf8'));
@@ -51,7 +51,9 @@ for (const { url, description } of await rows(`select p.url, left(p.description,
 }
 // Same rules for the local boards. all-jobs.json holds local listings the older, stricter feed turned down.
 const older = await json('data/all-jobs.json').catch(() => ({ jobs: [] }));
-const extra = [...await localJobs, ...older.jobs.filter(j => !j.kept && ['off-track', 'generic-retail', 'not-marine', 'senior'].includes(j.dropReason)).map(j => ({ title: j.title, company: j.company, location: j.location, posted_at: j.postedAt || '', url: j.url, description: `${j.pay || ''}\n${j.snippet || ''}`, ats_type: j.source, viaBoard: true }))];
+const indeed = process.env.INDEED_FILE ? JSON.parse(await readFile(process.env.INDEED_FILE, 'utf8').catch(() => '[]')).filter(j => j.title && j.company && j.url).map(indeedRow) : [];
+log(`Indeed and Glassdoor: ${indeed.length}`);
+const extra = [...await localJobs, ...indeed, ...older.jobs.filter(j => !j.kept && ['off-track', 'generic-retail', 'not-marine', 'senior'].includes(j.dropReason)).map(j => ({ title: j.title, company: j.company, location: j.location, posted_at: j.postedAt || '', url: j.url, description: `${j.pay || ''}\n${j.snippet || ''}`, ats_type: j.source, viaBoard: true }))];
 const added = {};
 for (const row of extra) {
   const first = firstPass(row, { findTown, filters });
@@ -60,13 +62,13 @@ for (const row of extra) {
   if (job.drop) drop(job.drop); else { jobs.push(job); added[row.ats_type] = (added[row.ats_type] || 0) + 1; }
 }
 console.log('From local sources, before duplicates', added);
-// Adzuna is read a slice at a time, so its jobs from the last three weeks carry over.
+// Adzuna is read a slice at a time, so its jobs from the last three weeks carry over. Indeed's do too, in case it blocks a run.
 const oldAsks = await json('data/career-asks.json').catch(() => ({})), keepFrom = new Date(Date.now() - 21 * 86400000).toISOString().slice(0, 10);
 const have = new Set(jobs.map(j => j.id));
-const carried = previous.jobs.filter(j => j.system === 'adzuna' && !have.has(j.id) && j.firstSeen >= keepFrom && !firstPass({ ...j, location: j.town || j.location }, { findTown, filters }).drop)
+const carried = previous.jobs.filter(j => (j.system === 'adzuna' || j.board) && !have.has(j.id) && j.firstSeen >= keepFrom && !firstPass({ ...j, location: j.town || j.location }, { findTown, filters }).drop)
   .map(j => ({ ...j, degree: j.degree ? { level: j.degree[0], need: j.degree[1], text: oldAsks[j.id]?.d || '' } : null, wants: oldAsks[j.id]?.x || [] }));
 jobs.push(...carried);
-log(`${carried.length} Adzuna jobs carried over`);
+log(`${carried.length} job-board jobs carried over`);
 const feed = await json('data/feed.json').catch(() => ({ jobs: [] }));
 jobs.push(...feed.jobs.map(j => fromFeed(j, findTown)).filter(Boolean));
 const firstSeen = new Map(previous.jobs.map(j => [j.id, j.firstSeen]));

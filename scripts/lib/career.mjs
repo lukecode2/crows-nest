@@ -197,7 +197,7 @@ export function finish(row, first, nowIso) {
   if (row.viaBoard) score -= 6; // the employer's own page wins over a job-board copy
   const track = first.kind === 'water' ? (!first.town ? 'marine-national' : away <= 45 ? 'marine-local' : 'marine-chs') : TRACK[first.kind];
   return { id: makeId({ url: row.key || row.url }), title: cleanText(row.title, 110), company: cleanText(row.company, 60), location: cleanText(row.location, 70), track,
-    town: first.town?.name || null, remote: first.remote, tied: first.tied, aboard, system: row.ats_type, easy, url: row.url, pay, yearly, posted, years, degree: degreeWanted(list), wants: experienceWanted(list), score: Math.max(0, Math.min(100, score)) };
+    town: first.town?.name || null, remote: first.remote, tied: first.tied, aboard, system: row.ats_type, easy, url: row.url, pay, yearly, posted, years, degree: degreeWanted(list), wants: experienceWanted(list), score: Math.max(0, Math.min(100, score)), ...(/^(?:indeed|glassdoor):/.test(row.key || '') ? { board: row.key.split(':')[0] } : {}) };
 }
 // Jobs the older feed already vetted (boat companies, local boards) join the radar with the same shape.
 export function fromFeed(job, findTown) {

@@ -20,8 +20,15 @@ jobs:
         with: { node-version: '24' }
       - run: npm ci
       - run: npm test
+      # Indeed and Glassdoor through JobSpy. If they block this run, the rest still goes ahead.
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install -q --only-binary=:all: python-jobspy==1.5.1 && python scripts/indeed-save.py "$RUNNER_TEMP/indeed.json"
+        continue-on-error: true
+        timeout-minutes: 6
       - run: npm run careers
         env:
+          INDEED_FILE: ${{ runner.temp }}/indeed.json
           ADZUNA_DEEP: ${{ inputs.adzuna_deep }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}

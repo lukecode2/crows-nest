@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { adzunaPages, adzunaRow, parsers, localRows } from '../../scripts/lib/local-sources.mjs';
+import { indeedRow, systemOf, adzunaPages, adzunaRow, parsers, localRows } from '../../scripts/lib/local-sources.mjs';
 const towns = { SC: { 'Myrtle Beach': [33.689, -78.887] }, NC: {} };
 test('Adzuna rows get a town with a state, and guessed pay is left out', () => {
   const job = { title: 'Dock <strong>Hand</strong>', company: { display_name: 'Marina' }, redirect_url: 'https://a.co/1', created: '2026-12-29T00:00:00Z', salary_min: 30000, salary_max: 30000, salary_is_predicted: '1', location: { display_name: 'Conway, Horry County', area: ['US', 'South Carolina', 'Horry County', 'Conway'] } };
@@ -22,4 +22,9 @@ test('Adzuna reads the newest pages daily and a moving slice of the rest', () =>
   assert.deepEqual(day(0).slice(0, 2), [1, 2]);
   assert.deepEqual([...new Set([0, 1, 2].flatMap(day))].sort((a, b) => a - b), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
   assert.deepEqual(adzunaPages({ pages: 2 }), [1, 2]);
+});
+test('Indeed rows keep the company link and know its application system', () => {
+  const row = indeedRow({ id: 'in-1', site: 'indeed', direct: true, title: 'Dockhand', company: 'X', location: 'Beaufort, SC, USA', url: 'https://boards.greenhouse.io/x/jobs/1', remote: true, min: 0, max: 0, posted: '2026-12-15' });
+  assert.deepEqual([row.location, row.ats_type, row.is_remote, row.key], ['Beaufort, SC', 'greenhouse', false, 'indeed:in-1']);
+  assert.equal(systemOf('https://click.appcast.io/a'), '');
 });

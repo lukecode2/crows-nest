@@ -55,6 +55,17 @@ async function usajobs({ config, env, api }) {
   }
   return rows;
 }
+// Rows saved by scripts/indeed-save.py. Which application system a link belongs to is read from its address.
+const SYSTEMS = [['greenhouse', /greenhouse\.io/], ['lever', /lever\.co/], ['ashby', /ashbyhq\.com/], ['workable', /workable\.com/], ['workday', /myworkdayjobs/], ['smartrecruiters', /smartrecruiters/], ['bamboohr', /bamboohr/], ['paycom', /paycomonline/], ['paylocity', /paylocity/], ['adp', /adp\.com/],
+  ['ukg', /ultipro|ukg\./], ['icims', /icims/], ['jazzhr', /applytojob/], ['breezy', /breezy\.hr/], ['careerplug', /careerplug/], ['applicantpro', /applicantpro/], ['rippling', /rippling/], ['hireology', /hireology/], ['neogov', /governmentjobs/], ['oracle', /oraclecloud/], ['dayforce', /dayforce/]];
+export function systemOf(url) {
+  let host = ''; try { host = new URL(url).hostname; } catch { return ''; }
+  return SYSTEMS.find(([, rx]) => rx.test(host))?.[0] || '';
+}
+export function indeedRow(j) {
+  return { title: j.title, company: j.company, location: String(j.location || '').replace(/, USA?$/, ''), posted_at: j.posted, url: j.url, key: `${j.site}:${j.id}`, description: j.description, is_remote: j.remote && !/,\s*(?:SC|NC)\b/.test(j.location),
+    salary_min: j.min, salary_max: j.max, ats_type: j.direct && systemOf(j.url) || j.site, viaBoard: true };
+}
 export const parsers = {
   atom: (xml, board) => [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(([, e]) => {
     const tag = t => e.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`))?.[1] || '';
