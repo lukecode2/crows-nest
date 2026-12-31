@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-30T18:24:44.539Z",
+  "generatedAt": "2026-12-31T03:40:15.387Z",
   "sources": [
     {
       "name": "adzuna",
       "ok": true,
-      "count": 322,
+      "count": 310,
       "error": null
     },
     {
       "name": "usajobs",
       "ok": true,
-      "count": 31,
+      "count": 32,
       "error": null
     },
     {
       "name": "jsearch",
       "ok": true,
-      "count": 11,
+      "count": 1,
       "error": null
     },
     {
@@ -28,13 +28,13 @@
     {
       "name": "remoteok",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "jobicy",
       "ok": true,
-      "count": 112,
+      "count": 105,
       "error": null
     },
     {
@@ -46,19 +46,19 @@
     {
       "name": "wwr",
       "ok": true,
-      "count": 160,
+      "count": 148,
       "error": null
     },
     {
       "name": "ats",
       "ok": true,
-      "count": 202,
+      "count": 178,
       "error": null
     },
     {
       "name": "pagewatch",
       "ok": true,
-      "count": 4,
+      "count": 2,
       "error": null
     },
     {
@@ -76,7 +76,7 @@
     {
       "name": "direct",
       "ok": true,
-      "count": 94,
+      "count": 81,
       "error": null
     },
     {
@@ -158,6 +158,29 @@
       "linkCheckedAt": "2026-12-30T18:24:44.539Z"
     },
     {
+      "title": "Deckhand/Intern",
+      "company": "Vessel Zodiac Company",
+      "location": "Bellingham",
+      "remote": false,
+      "pay": "$200 to $400 Monthly tips",
+      "url": "https://tallshipsamerica.org/billet-bank/available-jobs/?job_id=156703",
+      "postedAt": "2026-12-11T00:00:00.000Z",
+      "snippet": "Posted By: Vessel Zodiac Company Category: Deck: Unlicensed Seasonality: Part Time, Seasonal Vessel(s): Zodiac Homeport(s): Bellingham Start Date: March 15, 2027 End Date: October 15, 2027 Job Description: Interns wanted! The Schooner Zodi…",
+      "source": "direct",
+      "id": "7a7a1f28d8f08ae8f394ecda00077ed4dd0fc8fa",
+      "track": "marine-national",
+      "firstSeenAt": "2026-12-12T04:08:30.278Z",
+      "score": 95,
+      "flags": [
+        "entry-level",
+        "starts-fast",
+        "far-away",
+        "live-aboard",
+        "housing"
+      ],
+      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+    },
+    {
       "title": "Deckhand",
       "company": "Inland Seas Education Assocation",
       "location": "Suttons Bay, Suttons Bay",
@@ -174,56 +197,11 @@
       "flags": [
         "entry-level",
         "starts-fast",
-        "drug-test",
         "far-away",
         "live-aboard",
         "housing"
       ],
       "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
-      "title": "Deckhand/Intern – no experience required",
-      "company": "Drummond Island Tall Ship Co.",
-      "location": "Drummond Island",
-      "remote": false,
-      "pay": "$500 to $750 equivalent weekly total of room and board, stipend, and tips when available.",
-      "url": "https://tallshipsamerica.org/billet-bank/available-jobs/?job_id=156438",
-      "postedAt": "2026-11-29T00:00:00.000Z",
-      "snippet": "Posted By: Drummond Island Tall Ship Co. Category: Deck: Unlicensed Seasonality: Full Time, Part Time, Seasonal Vessel(s): Huron Jewel Homeport(s): Drummond Island Start Date: April 12, 2027 Job Description: We’re looking for one person to…",
-      "source": "direct",
-      "id": "292b3bd3187ddac9ab1bdba757809738b713ab24",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-01T00:02:14.290Z",
-      "score": 95,
-      "flags": [
-        "entry-level",
-        "starts-fast",
-        "drug-test",
-        "far-away",
-        "live-aboard",
-        "housing"
-      ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
-      "title": "Junior Game Developer",
-      "company": "RealityJam",
-      "location": "Remote — United States",
-      "remote": true,
-      "pay": "$20–$21.25/hourly",
-      "url": "https://himalayas.app/companies/realityjam/jobs/junior-game-developer?utm_source=api",
-      "postedAt": "2026-12-28T00:31:37.000Z",
-      "snippet": "About the Role We are looking for a technically proficient Junior Game Developer to join our studio team as an apprentice, contributing to the development of the MMO game, 5th Dimension. This is a fully remote, US Department of Labor regis…",
-      "source": "himalayas",
-      "closesAt": "2027-02-26T00:31:37.000Z",
-      "id": "a6475253b21ae9403877923776fb17ec39d9e106",
-      "track": "ai-web",
-      "firstSeenAt": "2026-12-28T02:48:41.083Z",
-      "score": 85,
-      "flags": [
-        "entry-level",
-        "high-pay"
-      ]
     },
     {
       "title": "Experience Marketing Coordinator/Specialist",
@@ -243,7 +221,7 @@
         "entry-level",
         "starts-fast"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Freelance Weekend Event Crew across the Carolinas",
@@ -265,30 +243,6 @@
         "high-pay"
       ],
       "linkCheckedAt": "2026-12-22T03:52:47.959Z"
-    },
-    {
-      "title": "Deckhand/Intern",
-      "company": "Vessel Zodiac Company",
-      "location": "Bellingham",
-      "remote": false,
-      "pay": "$200 to $400 Monthly tips",
-      "url": "https://tallshipsamerica.org/billet-bank/available-jobs/?job_id=156703",
-      "postedAt": "2026-12-11T00:00:00.000Z",
-      "snippet": "Posted By: Vessel Zodiac Company Category: Deck: Unlicensed Seasonality: Part Time, Seasonal Vessel(s): Zodiac Homeport(s): Bellingham Start Date: March 15, 2027 End Date: October 15, 2027 Job Description: Interns wanted! The Schooner Zodi…",
-      "source": "direct",
-      "id": "7a7a1f28d8f08ae8f394ecda00077ed4dd0fc8fa",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-12T04:08:30.278Z",
-      "score": 85,
-      "flags": [
-        "entry-level",
-        "starts-fast",
-        "drug-test",
-        "far-away",
-        "live-aboard",
-        "housing"
-      ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
     },
     {
       "title": "Deckhand/Educator, Skipjack SIGSBEE",
@@ -331,7 +285,7 @@
         "starts-fast",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Entry-Level Marine Deckhand — TWIC Required",
@@ -354,7 +308,7 @@
         "live-aboard",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Entry-Level Deckhand: Dredge Maintenance & Rigging",
@@ -372,13 +326,11 @@
       "score": 80,
       "flags": [
         "entry-level",
-        "needs-twic",
-        "needs-mmc",
         "far-away",
         "live-aboard",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Associate Business Development Representative",
@@ -398,7 +350,27 @@
         "entry-level"
       ],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
+    },
+    {
+      "title": "Junior Game Developer",
+      "company": "RealityJam",
+      "location": "Remote — United States",
+      "remote": true,
+      "pay": "$20–$21.25/hourly",
+      "url": "https://himalayas.app/companies/realityjam/jobs/junior-game-developer?utm_source=api",
+      "postedAt": "2026-12-28T00:31:37.000Z",
+      "snippet": "About the Role We are looking for a technically proficient Junior Game Developer to join our studio team as an apprentice, contributing to the development of the MMO game, 5th Dimension. This is a fully remote, US Department of Labor regis…",
+      "source": "himalayas",
+      "closesAt": "2027-02-26T00:31:37.000Z",
+      "id": "a6475253b21ae9403877923776fb17ec39d9e106",
+      "track": "ai-web",
+      "firstSeenAt": "2026-12-28T02:48:41.083Z",
+      "score": 80,
+      "flags": [
+        "entry-level",
+        "high-pay"
+      ]
     },
     {
       "title": "Fleet Deckhand",
@@ -428,7 +400,7 @@
         "Alton, IL",
         "Granite City, IL"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Fleet Deckhand (Columbus, KY)",
@@ -452,7 +424,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Field Sales/ Brand Ambassador",
@@ -472,7 +444,7 @@
         "high-pay"
       ],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "DECKHAND",
@@ -494,7 +466,7 @@
         "live-aboard",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand - Ship Assist",
@@ -511,55 +483,11 @@
       "firstSeenAt": "2026-12-30T18:24:44.539Z",
       "score": 75,
       "flags": [
-        "needs-twic",
-        "needs-mmc",
-        "drug-test",
         "far-away",
         "live-aboard",
         "high-pay"
       ],
       "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
-      "title": "Deckhand - NOAA Research Vessel Support",
-      "company": "@Orchard",
-      "location": "",
-      "remote": true,
-      "pay": "",
-      "url": "https://www.ziprecruiter.com/c/@Orchard/Job/Deckhand-NOAA-Research-Vessel-Support/-in-Remote,US?jid=cad2e2f4e3f4d8fe",
-      "postedAt": "2026-12-27T00:00:00.000Z",
-      "snippet": "via ZipRecruiter. Deckhand – NOAA Research Vessel Support (Levels I & II) Remote/Offshore within Massachusetts or Rhode Island – accessible to Falmouth/Woods Hole, MA, and Narragansett RI (with assignments on NOAA and partner vessels throu…",
-      "source": "jsearch",
-      "id": "bcf8300ba9b4050b87c8f4f89bc2aeb9a5afda2f",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-30T18:24:44.539Z",
-      "score": 75,
-      "flags": [
-        "entry-level",
-        "drug-test",
-        "live-aboard"
-      ]
-    },
-    {
-      "title": "Deckhand, Marine",
-      "company": "Cypress Marine",
-      "location": "Galliano, Louisiana",
-      "remote": false,
-      "pay": "",
-      "url": "https://www.energyjobshop.com/job/deckhands-twic-no-experienced-needed-galliano-la/",
-      "postedAt": "2026-12-26T00:00:00.000Z",
-      "snippet": "via Energy Job Shop. Deckhands - TWIC - No Experienced Needed - Galliano, LA This company is seeking Deckhands to join their team in Galliano. The role is ideal for individuals interested in marine operations and offers an opportunity for …",
-      "source": "jsearch",
-      "id": "ba59aaf48a9facf66a62bcb2186cdf017f5a0317",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-30T18:24:44.539Z",
-      "score": 75,
-      "flags": [
-        "entry-level",
-        "needs-twic",
-        "far-away",
-        "live-aboard"
-      ]
     },
     {
       "title": "Data Center AI and Software Development Intern",
@@ -616,7 +544,7 @@
         "entry-level"
       ],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "AI Generalist (No Experience Required) (US Only) - Freelance AI Trainer Project",
@@ -695,7 +623,7 @@
         "entry-level",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "SDR",
@@ -859,7 +787,7 @@
         "live-aboard",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Marine Deckhand: 7/7 Schedule, Entry-Level Role",
@@ -881,7 +809,7 @@
         "live-aboard",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -924,27 +852,6 @@
       "linkCheckedAt": "2026-12-22T03:52:47.959Z"
     },
     {
-      "title": "Mate/Deckhand",
-      "company": "Appledore Marine Leasing",
-      "location": "Key West",
-      "remote": false,
-      "pay": "$130.00 to $180.00 Daily plus cash tips daily",
-      "url": "https://tallshipsamerica.org/billet-bank/available-jobs/?job_id=152404",
-      "postedAt": "2026-07-09T00:00:00.000Z",
-      "snippet": "Posted By: Appledore Marine Leasing Category: Deck: Unlicensed Seasonality: Full Time Location: Key West View on Google Maps Start Date: July 13, 2026 Job Description: Key West Schooners, LLC is seeking a motivated, energetic, and personab…",
-      "source": "direct",
-      "id": "c65f13e3e00abdafd4cd1fecee09ed5432f5fab2",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-13T02:48:55.139Z",
-      "score": 75,
-      "flags": [
-        "entry-level",
-        "far-away",
-        "live-aboard"
-      ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
       "title": "Deck Hand",
       "company": "Arabella",
       "location": "",
@@ -984,7 +891,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Maritime Training Program (Deckhand, Mate, Captain)",
@@ -1005,7 +912,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -1086,25 +993,21 @@
       "linkCheckedAt": "2026-12-22T03:52:47.959Z"
     },
     {
-      "title": "Deckhand (Ordinary Seaman)",
-      "company": "G&H Towing Company",
-      "location": "Galveston, Texas",
-      "remote": false,
+      "title": "Business Development Representative",
+      "company": "ActiveProspect",
+      "location": "Remote — United States",
+      "remote": true,
       "pay": "",
-      "url": "https://jooble.org/jdp/3968466194962504502",
-      "postedAt": "2026-12-28T00:00:00.000Z",
-      "snippet": "via Jooble. Harbor Day Crew MemberPay Rate: 12-hour harbor day $151.13 24-hour harbor day $302.26Job ResponsibilitiesAdhering to the provisions of the Certificate of Inspection (COI), Per 46 C.F.R 140.210 (1)Cleaning and scouring machinery…",
-      "source": "jsearch",
-      "id": "c5ccb4b383443262bd130e442d9959b6d859853a",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-30T18:24:44.539Z",
+      "url": "https://himalayas.app/companies/activeprospect/jobs/business-development-representative?utm_source=api",
+      "postedAt": "2026-12-31T01:41:35.000Z",
+      "snippet": "Company Overview ActiveProspect is on a mission to make consent-based marketing the best channel for online customer acquisition. We provide marketers the products they need to acquire qualified customers at scale. Our platform is trusted …",
+      "source": "himalayas",
+      "closesAt": "2027-03-01T01:41:34.000Z",
+      "id": "fe395a6ee367d44d02f28b8149dd7a531f072a05",
+      "track": "tech-sales",
+      "firstSeenAt": "2026-12-31T03:40:15.387Z",
       "score": 70,
-      "flags": [
-        "needs-twic",
-        "needs-mmc",
-        "far-away",
-        "live-aboard"
-      ]
+      "flags": []
     },
     {
       "title": "Sales Development Representative - Expansion",
@@ -1122,7 +1025,7 @@
       "score": 70,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative, Enterprise",
@@ -1156,7 +1059,7 @@
       "score": 70,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Digital Media Planning Specialist (Marketing)",
@@ -1192,7 +1095,7 @@
       "firstSeenAt": "2026-12-28T21:27:55.670Z",
       "score": 70,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Marketing Brand Ambassador",
@@ -1209,7 +1112,7 @@
       "firstSeenAt": "2026-12-28T21:27:55.670Z",
       "score": 70,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Social Media Specialist",
@@ -1226,25 +1129,7 @@
       "firstSeenAt": "2026-12-28T21:27:55.670Z",
       "score": 70,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
-      "title": "Marketing Coordinator, West Virginia",
-      "company": "ACCEL Schools",
-      "location": "Remote — USA",
-      "remote": true,
-      "pay": "",
-      "url": "https://jobicy.com/jobs/172275-marketing-coordinator-west-virginia",
-      "postedAt": "2026-12-27T21:02:07.000Z",
-      "snippet": "The Marketing Coordinator is a dynamic and results-driven professional responsible for driving enrollment growth at assigned schools in West Virginia. This role involves a collaborative and hands-on approach to executing school marketing p…",
-      "source": "jobicy",
-      "id": "fb914b99c4553a5bbd59c04c4bad6860640a6f76",
-      "track": "office",
-      "firstSeenAt": "2026-12-28T02:48:41.083Z",
-      "score": 70,
-      "flags": [],
-      "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Data Science AI Trainer (Urdu)",
@@ -1263,7 +1148,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Entry Level AI Model Evaluator - Remote, No Experience Necessary",
@@ -1282,7 +1167,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Entry Level AI Trainer - Work From Home, No Experience Necessary",
@@ -1301,7 +1186,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deck Hand - Offshore and Marine Experience Preferred",
@@ -1343,26 +1228,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
-      "title": "Data Annotator (AI Training)",
-      "company": "NoGigiddy",
-      "location": "",
-      "remote": true,
-      "pay": "$15–$20/hour",
-      "url": "https://www.nogigiddy.com/careers/data-annotator",
-      "postedAt": "2026-12-24T00:00:00.000Z",
-      "snippet": "via NoGigiddy. The future of AI is being built right now — and the humans labeling the data are the ones making it possible. NoGigiddy is hiring Data Annotators to help train the next generation of machine learning models. You'll review, t…",
-      "source": "jsearch",
-      "id": "7bc07083e64210037a34525e574b6725e974a60d",
-      "track": "ai-web",
-      "firstSeenAt": "2026-12-19T20:14:12.550Z",
-      "score": 70,
-      "flags": [
-        "high-pay"
-      ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Entry-Level Data Engineer/Entry-Level Application Developer - Remote",
@@ -1381,7 +1247,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand",
@@ -1420,7 +1286,7 @@
       "flags": [
         "starts-fast"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Entry Level Inland Deckhand at Kirby Corporation Channelview, TX",
@@ -1441,7 +1307,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative - HCM- Remote",
@@ -1518,7 +1384,7 @@
         "live-aboard",
         "housing"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -1559,7 +1425,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-08T22:20:33.417Z",
       "score": 70,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand/Mate",
@@ -1636,7 +1502,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Social Media & Marketing Assistant - Entry Level, Remote",
@@ -1655,7 +1521,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Junior QA Automation Engineer - Work From Home, Beginner Level",
@@ -1674,7 +1540,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand - Towboat Ops (Road Warrior)",
@@ -1695,7 +1561,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Junior Marketing Coordinator - Full Time",
@@ -1714,7 +1580,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Content Writer & Product Marketing Coordinator - Remote Entry Level",
@@ -1733,29 +1599,65 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
-      "title": "Title Entry Level Inland Deckhand",
-      "company": "Kirby Corporation",
-      "location": "",
+      "title": "Deckhand (Ordinary Seaman)",
+      "company": "G&H Towing Company",
+      "location": "Galveston, Texas",
       "remote": false,
       "pay": "",
-      "url": "https://maritimecareers-kirbycorp.icims.com/jobs/3717/entry-level-inland-deckhand/job",
-      "postedAt": null,
-      "snippet": "New link on careers page",
-      "source": "pagewatch",
+      "url": "https://jooble.org/jdp/3968466194962504502",
+      "postedAt": "2026-12-28T00:00:00.000Z",
+      "snippet": "via Jooble. Harbor Day Crew MemberPay Rate: 12-hour harbor day $151.13 24-hour harbor day $302.26Job ResponsibilitiesAdhering to the provisions of the Certificate of Inspection (COI), Per 46 C.F.R 140.210 (1)Cleaning and scouring machinery…",
+      "source": "jsearch",
+      "id": "c5ccb4b383443262bd130e442d9959b6d859853a",
+      "track": "marine-national",
+      "firstSeenAt": "2026-12-30T18:24:44.539Z",
+      "score": 65,
       "flags": [
-        "page-changed",
-        "entry-level",
+        "far-away",
+        "live-aboard"
+      ]
+    },
+    {
+      "title": "Deckhand - NOAA Research Vessel Support",
+      "company": "@Orchard",
+      "location": "",
+      "remote": true,
+      "pay": "",
+      "url": "https://www.ziprecruiter.com/c/@Orchard/Job/Deckhand-NOAA-Research-Vessel-Support/-in-Remote,US?jid=cad2e2f4e3f4d8fe",
+      "postedAt": "2026-12-27T00:00:00.000Z",
+      "snippet": "via ZipRecruiter. Deckhand – NOAA Research Vessel Support (Levels I & II) Remote/Offshore within Massachusetts or Rhode Island – accessible to Falmouth/Woods Hole, MA, and Narragansett RI (with assignments on NOAA and partner vessels throu…",
+      "source": "jsearch",
+      "id": "bcf8300ba9b4050b87c8f4f89bc2aeb9a5afda2f",
+      "track": "marine-national",
+      "firstSeenAt": "2026-12-30T18:24:44.539Z",
+      "score": 65,
+      "flags": [
+        "live-aboard"
+      ]
+    },
+    {
+      "title": "Deckhand, Marine",
+      "company": "Cypress Marine",
+      "location": "Galliano, Louisiana",
+      "remote": false,
+      "pay": "",
+      "url": "https://www.energyjobshop.com/job/deckhands-twic-no-experienced-needed-galliano-la/",
+      "postedAt": "2026-12-26T00:00:00.000Z",
+      "snippet": "via Energy Job Shop. Deckhands - TWIC - No Experienced Needed - Galliano, LA This company is seeking Deckhands to join their team in Galliano. The role is ideal for individuals interested in marine operations and offers an opportunity for …",
+      "source": "jsearch",
+      "id": "ba59aaf48a9facf66a62bcb2186cdf017f5a0317",
+      "track": "marine-national",
+      "firstSeenAt": "2026-12-30T18:24:44.539Z",
+      "score": 65,
+      "flags": [
+        "needs-twic",
         "far-away",
         "live-aboard"
       ],
-      "id": "e5b675e259c780208e9077b773401805e8213e9d",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-01T00:02:14.290Z",
-      "score": 70,
-      "linkCheckedAt": "2026-12-17T03:13:33.622Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Remote Sales Development Representative (SDR) Channel Distribution",
@@ -1772,7 +1674,7 @@
       "firstSeenAt": "2026-12-30T03:28:47.529Z",
       "score": 65,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Digital Marketing Associate - Work from home – Fedex",
@@ -1792,6 +1694,24 @@
       "linkCheckedAt": "2026-12-30T18:24:44.539Z"
     },
     {
+      "title": "Marketing Coordinator, West Virginia",
+      "company": "ACCEL Schools",
+      "location": "Remote — USA",
+      "remote": true,
+      "pay": "",
+      "url": "https://jobicy.com/jobs/172275-marketing-coordinator-west-virginia",
+      "postedAt": "2026-12-27T21:02:07.000Z",
+      "snippet": "The Marketing Coordinator is a dynamic and results-driven professional responsible for driving enrollment growth at assigned schools in West Virginia. This role involves a collaborative and hands-on approach to executing school marketing p…",
+      "source": "jobicy",
+      "id": "fb914b99c4553a5bbd59c04c4bad6860640a6f76",
+      "track": "office",
+      "firstSeenAt": "2026-12-28T02:48:41.083Z",
+      "score": 65,
+      "flags": [],
+      "otherLocations": [],
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
+    },
+    {
       "title": "Estágio Pré-vendas (SDR)",
       "company": "ListYojana27",
       "location": "",
@@ -1806,7 +1726,7 @@
       "firstSeenAt": "2026-12-26T20:49:18.473Z",
       "score": 65,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Outbound Sales Development Representative USA",
@@ -1843,7 +1763,7 @@
       "otherLocations": [
         "Myrtle Beach, Horry County"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Aerie - Brand Ambassador (Sales Associate)",
@@ -1861,7 +1781,7 @@
       "score": 65,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -1879,7 +1799,7 @@
       "score": 65,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand Steel Workboat",
@@ -1900,7 +1820,7 @@
         "live-aboard",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative (BDR/SDR), Automotive",
@@ -1951,7 +1871,7 @@
       "firstSeenAt": "2026-12-24T17:41:26.705Z",
       "score": 65,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative – Outdoor & Active Lifestyle Media",
@@ -1984,7 +1904,7 @@
       "firstSeenAt": "2026-12-24T17:41:26.705Z",
       "score": 65,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Growth Marketing Specialist (100% Remote - Chicago Area Preferred)",
@@ -2001,7 +1921,7 @@
       "firstSeenAt": "2026-12-24T17:41:26.705Z",
       "score": 65,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Valet - Evening/Overnight",
@@ -2098,7 +2018,7 @@
       "otherLocations": [
         "North Charleston, South Carolina"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Inside Sales Representative",
@@ -2137,7 +2057,26 @@
         "far-away",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
+    },
+    {
+      "title": "Data Annotator (AI Training)",
+      "company": "NoGigiddy",
+      "location": "",
+      "remote": true,
+      "pay": "$15–$20/hour",
+      "url": "https://www.nogigiddy.com/careers/data-annotator",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "snippet": "via NoGigiddy. The future of AI is being built right now — and the humans labeling the data are the ones making it possible. NoGigiddy is hiring Data Annotators to help train the next generation of machine learning models. You'll review, t…",
+      "source": "jsearch",
+      "id": "7bc07083e64210037a34525e574b6725e974a60d",
+      "track": "ai-web",
+      "firstSeenAt": "2026-12-19T20:14:12.550Z",
+      "score": 65,
+      "flags": [
+        "high-pay"
+      ],
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative (North America)",
@@ -2252,7 +2191,7 @@
         "far-away",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative (BDR)",
@@ -2272,7 +2211,7 @@
         "high-pay"
       ],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Trash Service Valet (TRUCK REQUIRED) - 1576",
@@ -2295,7 +2234,7 @@
       "otherLocations": [
         "Mount Pleasant, Charleston County"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Legal Operations Associate, Compliance & Automation",
@@ -2333,7 +2272,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Remote SDR: Uncapped Commissions & Elite Training",
@@ -2352,7 +2291,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative (SDR)",
@@ -2445,7 +2384,7 @@
         "high-pay"
       ],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Inside Sales Representative",
@@ -2598,7 +2537,7 @@
         "far-away",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand/AB",
@@ -2621,6 +2560,26 @@
         "far-away",
         "live-aboard"
       ],
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
+    },
+    {
+      "title": "Mate/Deckhand",
+      "company": "Appledore Marine Leasing",
+      "location": "Key West",
+      "remote": false,
+      "pay": "$130.00 to $180.00 Daily plus cash tips daily",
+      "url": "https://tallshipsamerica.org/billet-bank/available-jobs/?job_id=152404",
+      "postedAt": "2026-07-09T00:00:00.000Z",
+      "snippet": "Posted By: Appledore Marine Leasing Category: Deck: Unlicensed Seasonality: Full Time Location: Key West View on Google Maps Start Date: July 13, 2026 Job Description: Key West Schooners, LLC is seeking a motivated, energetic, and personab…",
+      "source": "direct",
+      "id": "c65f13e3e00abdafd4cd1fecee09ed5432f5fab2",
+      "track": "marine-national",
+      "firstSeenAt": "2026-12-13T02:48:55.139Z",
+      "score": 65,
+      "flags": [
+        "far-away",
+        "live-aboard"
+      ],
       "linkCheckedAt": "2026-12-30T18:24:44.539Z"
     },
     {
@@ -2640,7 +2599,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Backend Developer - Data Annotation Systems",
@@ -2659,7 +2618,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Brand Ambassador - Charleston",
@@ -2679,7 +2638,7 @@
         "far-away",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Boat Capper",
@@ -2699,7 +2658,7 @@
         "far-away",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "CBRNE AI Safety Evaluator",
@@ -2780,7 +2739,7 @@
         "starts-fast",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative, NimbleRx",
@@ -2953,7 +2912,7 @@
         "live-aboard",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "AI Conversation Evaluator",
@@ -2993,7 +2952,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-30T18:24:44.539Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Weekend Sign Installer - Longs, SC",
@@ -3012,7 +2971,8 @@
       "flags": [
         "starts-fast"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
+      "otherLocations": []
     },
     {
       "title": "Offshore, Deckhand, Oil & Gas, Marine, Able Bodied Seaman",
@@ -3031,7 +2991,8 @@
       "flags": [
         "far-away",
         "live-aboard"
-      ]
+      ],
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Inside Sales Representative - Enterprise",
@@ -3048,7 +3009,7 @@
       "firstSeenAt": "2026-12-25T17:41:17.652Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Mate--118 ft M/Y (Private/Charter)",
@@ -3089,7 +3050,7 @@
       "firstSeenAt": "2026-12-24T17:41:26.705Z",
       "score": 60,
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Valet",
@@ -3122,7 +3083,7 @@
       "firstSeenAt": "2026-12-23T17:52:30.770Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Freedom Boat Club - Systems Support Coordinator",
@@ -3245,7 +3206,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -3263,7 +3224,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand (Ordinary Seaman)",
@@ -3333,7 +3294,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative (SDR)",
@@ -3368,7 +3329,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Events Marketing Specialist",
@@ -3385,7 +3346,7 @@
       "firstSeenAt": "2026-12-19T15:52:12.845Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Paid Social Media Specialist",
@@ -3402,7 +3363,7 @@
       "firstSeenAt": "2026-12-19T02:02:47.959Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand",
@@ -3454,7 +3415,7 @@
       "firstSeenAt": "2026-12-18T21:07:13.682Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -3471,7 +3432,7 @@
       "firstSeenAt": "2026-12-18T16:45:04.850Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -3489,7 +3450,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative - Commercial",
@@ -3507,7 +3468,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand - 57m Private Sailing Yacht",
@@ -3529,7 +3490,7 @@
       "firstSeenAt": "2026-12-16T20:15:17.119Z",
       "score": 60,
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand - 40m Private Motor Yacht",
@@ -3550,7 +3511,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-16T20:15:17.119Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "3rd Steward(ess) - 50m Private/Charter Motor Yacht",
@@ -3571,7 +3532,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-16T20:15:17.119Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "SDR (Sales Development Representative)",
@@ -3589,7 +3550,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -3607,7 +3568,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Marketing Brand Ambassador",
@@ -3627,7 +3588,7 @@
       "otherLocations": [
         "Myrtle Beach, SC"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Inside Sales Support Representative",
@@ -3644,7 +3605,7 @@
       "firstSeenAt": "2026-12-14T18:07:09.699Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Mate - 40m Private/Charter Motor Yacht",
@@ -3665,7 +3626,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-14T18:07:09.699Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Able Bodied Seaman - Marine",
@@ -3793,7 +3754,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative | United States | Remote",
@@ -3826,7 +3787,7 @@
       "firstSeenAt": "2026-12-13T02:48:55.139Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -3844,7 +3805,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Oiler",
@@ -3864,7 +3825,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "ATB Ordinary Seaman",
@@ -3884,7 +3845,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "2027 Maritime School Graduates (Mate Trainees and Third Assistant Enginners) - Apply Here",
@@ -3904,7 +3865,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Proposal Coordinator (Remote Opportunity)",
@@ -3954,7 +3915,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Lifecycle Marketing Specialist",
@@ -3971,7 +3932,7 @@
       "firstSeenAt": "2026-12-11T04:21:35.506Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative, Outbound",
@@ -3989,7 +3950,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Founding Business Development Representative (BDR, Remote) @ CueBox, Performing Arts Software",
@@ -4007,7 +3968,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -4024,7 +3985,7 @@
       "firstSeenAt": "2026-12-11T04:21:35.506Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -4058,7 +4019,7 @@
       "firstSeenAt": "2026-12-10T01:27:31.055Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -4152,7 +4113,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-08T22:20:33.417Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand - 35m Private Motor Yacht",
@@ -4173,7 +4134,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-08T22:20:33.417Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Steward(ess) - 35m Private Motor Yacht",
@@ -4194,7 +4155,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-08T22:20:33.417Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Mate - 35m Private Motor Yacht",
@@ -4215,7 +4176,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-08T22:20:33.417Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Deckhand",
@@ -4255,7 +4216,7 @@
       "track": "marine-national",
       "firstSeenAt": "2026-12-08T00:28:37.054Z",
       "score": 60,
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Inside Sales Representative (Remote)",
@@ -4322,7 +4283,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative (SDR) Healthcare VBC",
@@ -4339,7 +4300,7 @@
       "firstSeenAt": "2026-12-06T19:15:20.034Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -4356,7 +4317,7 @@
       "firstSeenAt": "2026-12-06T19:15:20.034Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Channel Marketing Specialist, Pro Marketing & Events",
@@ -4407,7 +4368,7 @@
       "firstSeenAt": "2026-12-05T19:13:51.606Z",
       "score": 60,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Proposal Coordinator",
@@ -4477,7 +4438,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Steward",
@@ -4497,7 +4458,7 @@
         "far-away",
         "live-aboard"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative - USMC",
@@ -4515,7 +4476,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative - Navy",
@@ -4533,7 +4494,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -4551,7 +4512,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "AI Growth Specialist (BDR)",
@@ -4571,7 +4532,7 @@
       "otherLocations": [
         "Remote"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -4589,7 +4550,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -4607,7 +4568,7 @@
       "score": 60,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Digital Marketing Specialist",
@@ -4642,106 +4603,6 @@
       "flags": []
     },
     {
-      "title": "Title Fleet Boat Deckhand- Freeport, TX",
-      "company": "Kirby Corporation",
-      "location": "",
-      "remote": false,
-      "pay": "",
-      "url": "https://maritimecareers-kirbycorp.icims.com/jobs/4113/fleet-boat-deckhand--freeport%2c-tx/job",
-      "postedAt": null,
-      "snippet": "New link on careers page",
-      "source": "pagewatch",
-      "flags": [
-        "page-changed",
-        "far-away",
-        "live-aboard"
-      ],
-      "id": "fd9af2f1dead10a93c3f58007e2ae98f6a3af6f0",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-01T00:02:14.290Z",
-      "score": 60,
-      "linkCheckedAt": "2026-12-17T03:13:33.622Z"
-    },
-    {
-      "title": "Title Fleet Boat Deckhand- Houston",
-      "company": "Kirby Corporation",
-      "location": "",
-      "remote": false,
-      "pay": "",
-      "url": "https://maritimecareers-kirbycorp.icims.com/jobs/3722/fleet-boat-deckhand--houston/job",
-      "postedAt": null,
-      "snippet": "New link on careers page",
-      "source": "pagewatch",
-      "flags": [
-        "page-changed",
-        "far-away",
-        "live-aboard"
-      ],
-      "id": "c3a0735422f06b2df3ae573e3fedf6c6d906df4a",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-01T00:02:14.290Z",
-      "score": 60,
-      "linkCheckedAt": "2026-12-17T03:13:33.622Z"
-    },
-    {
-      "title": "Title Fleet Boat Deckhand- Baton Rouge, LA",
-      "company": "Kirby Corporation",
-      "location": "",
-      "remote": false,
-      "pay": "",
-      "url": "https://maritimecareers-kirbycorp.icims.com/jobs/3721/fleet-boat-deckhand--baton-rouge%2c-la/job",
-      "postedAt": null,
-      "snippet": "New link on careers page",
-      "source": "pagewatch",
-      "flags": [
-        "page-changed",
-        "far-away",
-        "live-aboard"
-      ],
-      "id": "f5f628490cf58efa30ba20a24bdd2a6d9e69a75e",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-01T00:02:14.290Z",
-      "score": 60,
-      "linkCheckedAt": "2026-12-17T03:13:33.622Z"
-    },
-    {
-      "title": "Title Fleet Boat Deckhand- Beaumont, TX",
-      "company": "Kirby Corporation",
-      "location": "",
-      "remote": false,
-      "pay": "",
-      "url": "https://maritimecareers-kirbycorp.icims.com/jobs/3719/fleet-boat-deckhand--beaumont%2c-tx/job",
-      "postedAt": null,
-      "snippet": "New link on careers page",
-      "source": "pagewatch",
-      "flags": [
-        "page-changed",
-        "far-away",
-        "live-aboard"
-      ],
-      "id": "876f03cef810c9c8e221f1679ef6efbb7acae95b",
-      "track": "marine-national",
-      "firstSeenAt": "2026-12-01T00:02:14.290Z",
-      "score": 60,
-      "linkCheckedAt": "2026-12-17T03:13:33.622Z"
-    },
-    {
-      "title": "Content Marketing Specialist",
-      "company": "TraceAir",
-      "location": "Remote",
-      "remote": true,
-      "pay": "",
-      "url": "https://weworkremotely.com/remote-jobs/traceair-content-marketing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "postedAt": "2026-11-30T08:20:42.000Z",
-      "snippet": "Headquarters: Miami, Florida, United States URL: https://traceair.net Location: Remote (US). Eastern Time Zone required; Florida / Southeast is a plus. About TraceAir TraceAir is a construction SaaS startup that provides data analytics to …",
-      "source": "wwr",
-      "id": "c475ebc83784676f1f4ca9fba0f1daa0a908133e",
-      "track": "office",
-      "firstSeenAt": "2026-12-01T00:02:14.290Z",
-      "score": 60,
-      "flags": []
-    },
-    {
       "title": "Design Consultant/Sales - Myrtle Beach",
       "company": "Art of Drawers Charleston",
       "location": "Myrtle Beach, Horry County",
@@ -4756,10 +4617,10 @@
       "firstSeenAt": "2026-12-30T18:24:44.539Z",
       "score": 55,
       "flags": [
-        "high-pay",
-        "degree-asked"
+        "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
+      "otherLocations": []
     },
     {
       "title": "Entry-Level Sales Rep (Remote Work)",
@@ -4814,7 +4675,7 @@
       "flags": [
         "starts-fast"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Remote Sales Opportunity | Career Growth | Flexible Schedule",
@@ -4834,7 +4695,7 @@
         "entry-level",
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Regional Sales Representative",
@@ -4949,24 +4810,7 @@
       "firstSeenAt": "2026-12-30T18:24:44.539Z",
       "score": 50,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
-      "title": "Territory Sales Representative",
-      "company": "Protect 1 Family",
-      "location": "Myrtle Beach, Horry County",
-      "remote": false,
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6024997849?se=tCXBIAEE8hGI87DNy_gAyQ&utm_medium=api&utm_source=ea9765bf&v=6F44F9BD0502162589B3CE19F1A7C93DF4351615",
-      "postedAt": "2026-12-29T22:19:13.000Z",
-      "snippet": "Job Description Job Description Territory Sales Representative | Myrtle Beach, SC Protect 1 Family is expanding in Myrtle Beach and we’re looking for someone who wants a long-term sales career where performance directly drives income, adva…",
-      "source": "adzuna",
-      "id": "98cb18cd6a92c6f57f96e1184bea3b5a0ea99219",
-      "track": "tech-sales",
-      "firstSeenAt": "2026-12-30T03:28:47.529Z",
-      "score": 50,
-      "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z",
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
       "otherLocations": []
     },
     {
@@ -4985,7 +4829,7 @@
       "score": 50,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Vacation Sales Ambassador",
@@ -5008,7 +4852,7 @@
       "otherLocations": [
         "Myrtle Beach, Horry County"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Associate, Affiliate Partnerships (Contract)",
@@ -5046,7 +4890,7 @@
       "flags": [
         "starts-fast"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Auto Detailer",
@@ -5084,7 +4928,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Technology Sales Representative (Entry Level) – SMB IT Solutions",
@@ -5103,7 +4947,7 @@
       "flags": [
         "entry-level"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Enterprise Sales Development Representative",
@@ -5123,25 +4967,7 @@
         "degree-asked"
       ],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
-    },
-    {
-      "title": "Business Development Representative",
-      "company": "Paul Davis Restoration of Myrtle Beach, Georgetown and Florence SC",
-      "location": "Conway, Horry County",
-      "remote": false,
-      "pay": "",
-      "url": "https://www.adzuna.com/land/ad/6019377413?se=nEEe9BkC8hGaa5boaxxBEg&utm_medium=api&utm_source=ea9765bf&v=CE16FC1BD7307949A7477EFA15D7567F9C28FE3F",
-      "postedAt": "2026-12-24T00:16:10.000Z",
-      "snippet": "Job Description Job Description Paul Davis Restoration provides professional residential, commercial and industrial emergency restoration services for disasters of all sizes. From water and flood damage to fire damage and mold remediation,…",
-      "source": "adzuna",
-      "id": "f36f9dd815a2a93fc04a365585c4acaa5a11d417",
-      "track": "quick-cash",
-      "firstSeenAt": "2026-12-27T17:21:28.333Z",
-      "score": 45,
-      "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z",
-      "otherLocations": []
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Former Athletes looking to get into Sales",
@@ -5160,7 +4986,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Remote Sales Representative",
@@ -5179,7 +5005,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Representative",
@@ -5254,7 +5080,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -5290,7 +5116,7 @@
       "firstSeenAt": "2026-12-19T15:52:12.845Z",
       "score": 45,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Dog Image Data Labeler",
@@ -5309,7 +5135,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Part-Time Sales Development Rep",
@@ -5346,7 +5172,7 @@
       "flags": [
         "high-pay"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Part-Time Sales Representative",
@@ -5438,7 +5264,25 @@
       "score": 40,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
+    },
+    {
+      "title": "Business Development Representative",
+      "company": "Paul Davis Restoration of Myrtle Beach, Georgetown and Florence SC",
+      "location": "Conway, Horry County",
+      "remote": false,
+      "pay": "",
+      "url": "https://www.adzuna.com/land/ad/6019377413?se=nEEe9BkC8hGaa5boaxxBEg&utm_medium=api&utm_source=ea9765bf&v=CE16FC1BD7307949A7477EFA15D7567F9C28FE3F",
+      "postedAt": "2026-12-24T00:16:10.000Z",
+      "snippet": "Job Description Job Description Paul Davis Restoration provides professional residential, commercial and industrial emergency restoration services for disasters of all sizes. From water and flood damage to fire damage and mold remediation,…",
+      "source": "adzuna",
+      "id": "f36f9dd815a2a93fc04a365585c4acaa5a11d417",
+      "track": "quick-cash",
+      "firstSeenAt": "2026-12-27T17:21:28.333Z",
+      "score": 40,
+      "flags": [],
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
+      "otherLocations": []
     },
     {
       "title": "Verizon Sales Consultant",
@@ -5459,7 +5303,7 @@
         "Surfside, Horry County",
         "Murrells Inlet, Horry County"
       ],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -5492,7 +5336,7 @@
       "firstSeenAt": "2026-12-21T20:12:10.819Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -5510,7 +5354,7 @@
       "score": 40,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "In House Marketing Agent",
@@ -5527,7 +5371,7 @@
       "firstSeenAt": "2026-12-20T16:05:40.795Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z",
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
       "otherLocations": [
         "Carolina Forest, Horry County"
       ]
@@ -5547,7 +5391,7 @@
       "firstSeenAt": "2026-12-20T16:05:40.795Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Enterprise Business Development Representative",
@@ -5565,7 +5409,7 @@
       "score": 40,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Development Representative",
@@ -5583,7 +5427,7 @@
       "score": 40,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Marketing & Promotions Coordinator",
@@ -5600,7 +5444,7 @@
       "firstSeenAt": "2026-12-19T15:52:12.845Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Business Development Representative",
@@ -5650,7 +5494,7 @@
       "firstSeenAt": "2026-12-17T17:11:43.068Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z",
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
       "otherLocations": []
     },
     {
@@ -5684,7 +5528,7 @@
       "firstSeenAt": "2026-12-15T08:35:04.056Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Events and Ministry Coordinator (Onsite)",
@@ -5701,7 +5545,7 @@
       "firstSeenAt": "2026-12-15T08:35:04.056Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Sales Inside",
@@ -5752,7 +5596,7 @@
       "score": 40,
       "flags": [],
       "otherLocations": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Parking Payment Taker",
@@ -5769,7 +5613,7 @@
       "firstSeenAt": "2026-12-11T04:21:35.506Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Parking Attendant",
@@ -5786,7 +5630,7 @@
       "firstSeenAt": "2026-12-11T04:21:35.506Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Promotions Crew",
@@ -5803,7 +5647,7 @@
       "firstSeenAt": "2026-12-11T04:21:35.506Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Remote Sales Representative",
@@ -5820,7 +5664,7 @@
       "firstSeenAt": "2026-12-11T04:21:35.506Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T03:28:47.529Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Product Demonstrator PT",
@@ -5837,7 +5681,7 @@
       "firstSeenAt": "2026-12-10T01:27:31.055Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z",
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
       "otherLocations": []
     },
     {
@@ -5855,7 +5699,7 @@
       "firstSeenAt": "2026-12-09T07:39:01.826Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     },
     {
       "title": "Discovery Sales Representative",
@@ -5872,7 +5716,7 @@
       "firstSeenAt": "2026-12-05T04:15:37.298Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z",
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z",
       "otherLocations": []
     },
     {
@@ -5890,7 +5734,7 @@
       "firstSeenAt": "2026-12-02T08:55:28.731Z",
       "score": 40,
       "flags": [],
-      "linkCheckedAt": "2026-12-30T18:24:44.539Z"
+      "linkCheckedAt": "2026-12-31T03:40:15.387Z"
     }
   ],
   "alerts": [
