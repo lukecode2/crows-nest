@@ -1,13 +1,14 @@
 # Office & Gov Sales report
 
-Rebuilt automatically every feed run. Last run: 2027-01-01 18:50 UTC.
+Rebuilt automatically every feed run. Last run: 2027-01-02 03:24 UTC.
 
-## Worth a look (47)
+## Worth a look (48)
 
 Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote: ask).
 
 | Job | Company | Location | Pay | Status |
 |---|---|---|---|---|
+| [Inside Sales Consultant / Chandler, AZ](https://weworkremotely.com/remote-jobs/deploy-inside-sales-consultant-chandler-az?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | DEPLOY | Remote | — | On the site |
 | [Inside Sales Representative](https://weworkremotely.com/remote-jobs/intellipet-inside-sales-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Intellipet | Remote | — | On the site |
 | [Communications Coordinator](https://himalayas.app/companies/teladoc-health/jobs/communications-coordinator?utm_source=api) | Teladoc Health | Remote — United States | $60,000–$70,000/annual | On the site |
 | [Digital Media Specialist](https://jobicy.com/jobs/172502-digital-media-specialist) | Rush Street Interactive | Remote — USA, Canada | — | On the site |
@@ -82,13 +83,13 @@ Jobs on the site, plus Carahsoft jobs (they list Reston, VA but also hire remote
 
 ## Filtered out this run
 
-- Needs more experience: 110
+- Needs more experience: 112
 - Needs closing experience: 54
 - Not an office/sales role: 34
 - Far away, not remote: 17
 - commission-only: 16
 - already-applied: 15
 - abroad: 8
+- junk-listing: 5
 - remote-abroad: 2
 - commission-insurance: 1
-- Expired: 1
